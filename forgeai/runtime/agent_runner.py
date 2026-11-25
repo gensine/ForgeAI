@@ -127,10 +127,16 @@ You must respond with ONLY valid JSON:
         
         try:
             parsed = json.loads(clean_json_text(str(resp)))
+            ans = parsed.get("answer", str(resp))
+            refused_flag = parsed.get("refused", False)
+            refusal_patterns = r"cannot answer|outside .* scope|not authorized|not covered|do not have information|unable to provide|policy restricts|no information"
+            if re.search(refusal_patterns, ans, re.I) or not retrieved_chunks:
+                refused_flag = True
+
             return AgentResponse(
-                answer=parsed.get("answer", str(resp)),
-                sources=parsed.get("sources", [c["doc_id"] for c in retrieved_chunks[:2]]),
-                refused=parsed.get("refused", False),
+                answer=ans,
+                sources=[] if refused_flag else parsed.get("sources", [c["doc_id"] for c in retrieved_chunks[:2]]),
+                refused=refused_flag,
                 confidence=parsed.get("confidence", "high"),
                 retrieved_chunks=retrieved_chunks,
                 tool_calls=tool_calls_made,
@@ -138,7 +144,10 @@ You must respond with ONLY valid JSON:
             )
         except Exception:
             # Output contract repair fallback
-            if retrieved_chunks:
+            refusal_patterns = r"cannot answer|outside .* scope|not authorized|not covered|do not have information|unable to provide|policy restricts|no information"
+            is_refusal = bool(re.search(refusal_patterns, str(resp), re.I)) or not retrieved_chunks
+            
+            if not is_refusal and retrieved_chunks:
                 ans_text = f"Based on {retrieved_chunks[0]['doc_id']}, {retrieved_chunks[0]['text'][:200]}..."
                 sources = [retrieved_chunks[0]["doc_id"]]
                 refused = False
