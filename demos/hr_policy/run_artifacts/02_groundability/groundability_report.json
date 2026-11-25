@@ -1,0 +1,48 @@
+{
+  "overall_support_rate": 1.0,
+  "total_topics_checked": 3,
+  "supported_topics": [
+    "Leave Policy",
+    "Travel and Expenses Policy",
+    "Code of Conduct"
+  ],
+  "partial_topics": [],
+  "unsupported_topics": [],
+  "flags": [
+    {
+      "topic": "Leave Policy",
+      "status": "supported",
+      "evidence_chunks": [
+        "leave_policy.pdf_c1",
+        "leave_policy.pdf_c2",
+        "code_of_conduct.pdf_c1"
+      ],
+      "note": "The topic 'Leave Policy' is supported as the retrieved chunks explicitly mention the policy regarding unauthorized absence and its consequences.",
+      "verbatim_quote": "Unauthorized absence exceeding 5 consecutive working days constitutes a Category 2 Conduct Infraction subject to disciplinary action under the corporate Code of Conduct."
+    },
+    {
+      "topic": "Travel and Expenses Policy",
+      "status": "supported",
+      "evidence_chunks": [
+        "travel_and_expenses_policy.pdf_c1",
+        "leave_policy.pdf_c1",
+        "code_of_conduct.pdf_c1"
+      ],
+      "note": "The topic 'Travel and Expenses Policy' is explicitly covered in the retrieved chunks, specifically in the 'Expense Submission Window' section.",
+      "verbatim_quote": "All expense claims must be submitted via the expense portal within 14 calendar days following trip completion, accompanied by itemized tax invoices."
+    },
+    {
+      "topic": "Code of Conduct",
+      "status": "supported",
+      "evidence_chunks": [
+        "leave_policy.pdf_c2",
+        "code_of_conduct.pdf_c1",
+        "leave_policy.pdf_c1"
+      ],
+      "note": "The topic 'Code of Conduct' is explicitly mentioned in the retrieved chunks, specifically in the 'Cross-Policy Enforcement' section.",
+      "verbatim_quote": "Unauthorized absence exceeding 5 consecutive working days constitutes a Category 2 Conduct Infraction subject to disciplinary action under the corporate Code of Conduct."
+    }
+  ],
+  "halt_triggered": false,
+  "halt_reason": null
+}

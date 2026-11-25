@@ -1,0 +1,25 @@
+{
+  "iteration": 2,
+  "agent_version": "v1",
+  "score_before": 0.824,
+  "score_after": 0.765,
+  "category_scores": {},
+  "failures_addressed": [],
+  "changes": [
+    {
+      "type": "prompt_rule",
+      "target_field": "system_prompt",
+      "old_value": "Default instructions",
+      "new_value": "When generating answers, prioritize retrieving key facts and ensure they are accurately represented.",
+      "why": "Address factual omissions and formatting compliance.",
+      "failure_ids_addressed": [
+        "eval_ans_01",
+        "eval_ans_05",
+        "eval_ans_09"
+      ],
+      "failure_class": "prompt_defect"
+    }
+  ],
+  "rolled_back": true,
+  "rollback_reason": "Score regression"
+}

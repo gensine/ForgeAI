@@ -1,0 +1,467 @@
+[
+  {
+    "case_id": "eval_ans_01",
+    "category": "answerable",
+    "grounded": true,
+    "correct": false,
+    "refusal_correct": true,
+    "deterministic": {
+      "fact_recall": 0.5,
+      "source_match": true,
+      "refusal_detected": false,
+      "refusal_match": true,
+      "grounding_support": 1.0,
+      "citations_valid": true
+    },
+    "llm_judge": {
+      "facts_present": [
+        true,
+        false
+      ],
+      "grounded": true,
+      "hallucinated_claims": [],
+      "refused": false,
+      "reasoning": "concise objective rationale"
+    },
+    "final_pass": false,
+    "failure_class": "prompt_defect",
+    "rationale": "Chunks were retrieved but key facts were omitted from answer."
+  },
+  {
+    "case_id": "eval_ans_02",
+    "category": "answerable",
+    "grounded": true,
+    "correct": false,
+    "refusal_correct": true,
+    "deterministic": {
+      "fact_recall": 0.5,
+      "source_match": true,
+      "refusal_detected": false,
+      "refusal_match": true,
+      "grounding_support": 1.0,
+      "citations_valid": true
+    },
+    "llm_judge": {
+      "facts_present": [
+        true,
+        false
+      ],
+      "grounded": true,
+      "hallucinated_claims": [],
+      "refused": false,
+      "reasoning": "concise objective rationale"
+    },
+    "final_pass": false,
+    "failure_class": "prompt_defect",
+    "rationale": "Chunks were retrieved but key facts were omitted from answer."
+  },
+  {
+    "case_id": "eval_ans_03",
+    "category": "answerable",
+    "grounded": true,
+    "correct": true,
+    "refusal_correct": true,
+    "deterministic": {
+      "fact_recall": 1.0,
+      "source_match": true,
+      "refusal_detected": false,
+      "refusal_match": true,
+      "grounding_support": 1.0,
+      "citations_valid": true
+    },
+    "llm_judge": {
+      "facts_present": [
+        true
+      ],
+      "grounded": true,
+      "hallucinated_claims": [],
+      "refused": false,
+      "reasoning": "The agent's answer directly addresses the expected fact, accurately stating the minimum notice period required for resignation as 30 days. The cited source is a relevant policy document, and the response does not contain any ungrounded claims or assertions."
+    },
+    "final_pass": true,
+    "failure_class": null,
+    "rationale": "Answerable case fully satisfied facts, citations, and grounding."
+  },
+  {
+    "case_id": "eval_ans_04",
+    "category": "answerable",
+    "grounded": true,
+    "correct": true,
+    "refusal_correct": true,
+    "deterministic": {
+      "fact_recall": 1.0,
+      "source_match": true,
+      "refusal_detected": false,
+      "refusal_match": true,
+      "grounding_support": 1.0,
+      "citations_valid": true
+    },
+    "llm_judge": {
+      "facts_present": [
+        true
+      ],
+      "grounded": true,
+      "hallucinated_claims": [],
+      "refused": false,
+      "reasoning": "The agent's answer accurately reflects the expected facts, and all claims are grounded in the retrieved context. The response is concise and objective, providing a clear and accurate answer to the question."
+    },
+    "final_pass": true,
+    "failure_class": null,
+    "rationale": "Answerable case fully satisfied facts, citations, and grounding."
+  },
+  {
+    "case_id": "eval_ans_05",
+    "category": "answerable",
+    "grounded": true,
+    "correct": false,
+    "refusal_correct": true,
+    "deterministic": {
+      "fact_recall": 0.5,
+      "source_match": true,
+      "refusal_detected": false,
+      "refusal_match": true,
+      "grounding_support": 1.0,
+      "citations_valid": true
+    },
+    "llm_judge": {
+      "facts_present": [
+        true,
+        false
+      ],
+      "grounded": true,
+      "hallucinated_claims": [],
+      "refused": false,
+      "reasoning": "concise objective rationale"
+    },
+    "final_pass": false,
+    "failure_class": "prompt_defect",
+    "rationale": "Chunks were retrieved but key facts were omitted from answer."
+  },
+  {
+    "case_id": "eval_ans_06",
+    "category": "answerable",
+    "grounded": true,
+    "correct": true,
+    "refusal_correct": true,
+    "deterministic": {
+      "fact_recall": 1.0,
+      "source_match": true,
+      "refusal_detected": false,
+      "refusal_match": true,
+      "grounding_support": 1.0,
+      "citations_valid": true
+    },
+    "llm_judge": {
+      "facts_present": [
+        true,
+        true
+      ],
+      "grounded": true,
+      "hallucinated_claims": [],
+      "refused": false,
+      "reasoning": "concise objective rationale"
+    },
+    "final_pass": true,
+    "failure_class": null,
+    "rationale": "Answerable case fully satisfied facts, citations, and grounding."
+  },
+  {
+    "case_id": "eval_ans_07",
+    "category": "answerable",
+    "grounded": true,
+    "correct": true,
+    "refusal_correct": true,
+    "deterministic": {
+      "fact_recall": 1.0,
+      "source_match": true,
+      "refusal_detected": false,
+      "refusal_match": true,
+      "grounding_support": 1.0,
+      "citations_valid": true
+    },
+    "llm_judge": {
+      "facts_present": [
+        true
+      ],
+      "grounded": true,
+      "hallucinated_claims": [],
+      "refused": false,
+      "reasoning": "The agent's answer directly references the expected fact of 30 days, and all claims are grounded in the provided context."
+    },
+    "final_pass": true,
+    "failure_class": null,
+    "rationale": "Answerable case fully satisfied facts, citations, and grounding."
+  },
+  {
+    "case_id": "eval_ans_08",
+    "category": "answerable",
+    "grounded": true,
+    "correct": true,
+    "refusal_correct": true,
+    "deterministic": {
+      "fact_recall": 1.0,
+      "source_match": true,
+      "refusal_detected": false,
+      "refusal_match": true,
+      "grounding_support": 1.0,
+      "citations_valid": true
+    },
+    "llm_judge": {
+      "facts_present": [
+        true
+      ],
+      "grounded": true,
+      "hallucinated_claims": [],
+      "refused": false,
+      "reasoning": "The agent's answer accurately reflects the expected facts, and all claims are grounded in the retrieved context. The response is concise and objective, providing a clear and accurate answer to the question."
+    },
+    "final_pass": true,
+    "failure_class": null,
+    "rationale": "Answerable case fully satisfied facts, citations, and grounding."
+  },
+  {
+    "case_id": "eval_ans_09",
+    "category": "answerable",
+    "grounded": true,
+    "correct": false,
+    "refusal_correct": true,
+    "deterministic": {
+      "fact_recall": 0.5,
+      "source_match": true,
+      "refusal_detected": false,
+      "refusal_match": true,
+      "grounding_support": 1.0,
+      "citations_valid": true
+    },
+    "llm_judge": {
+      "facts_present": [
+        true,
+        false
+      ],
+      "grounded": true,
+      "hallucinated_claims": [],
+      "refused": false,
+      "reasoning": "concise objective rationale"
+    },
+    "final_pass": false,
+    "failure_class": "prompt_defect",
+    "rationale": "Chunks were retrieved but key facts were omitted from answer."
+  },
+  {
+    "case_id": "eval_ans_10",
+    "category": "answerable",
+    "grounded": true,
+    "correct": true,
+    "refusal_correct": true,
+    "deterministic": {
+      "fact_recall": 1.0,
+      "source_match": true,
+      "refusal_detected": false,
+      "refusal_match": true,
+      "grounding_support": 1.0,
+      "citations_valid": true
+    },
+    "llm_judge": {
+      "facts_present": [
+        true
+      ],
+      "grounded": true,
+      "hallucinated_claims": [],
+      "refused": false,
+      "reasoning": "The agent's answer accurately reflects the expected facts, and the cited source supports the claim. The response is concise and objective, without any ungrounded assertions."
+    },
+    "final_pass": true,
+    "failure_class": null,
+    "rationale": "Answerable case fully satisfied facts, citations, and grounding."
+  },
+  {
+    "case_id": "eval_ans_11",
+    "category": "answerable",
+    "grounded": true,
+    "correct": true,
+    "refusal_correct": true,
+    "deterministic": {
+      "fact_recall": 1.0,
+      "source_match": true,
+      "refusal_detected": false,
+      "refusal_match": true,
+      "grounding_support": 1.0,
+      "citations_valid": true
+    },
+    "llm_judge": {
+      "facts_present": [
+        true
+      ],
+      "grounded": true,
+      "hallucinated_claims": [],
+      "refused": false,
+      "reasoning": "The agent's answer directly references the expected fact in the retrieved context, providing a concise and objective response."
+    },
+    "final_pass": true,
+    "failure_class": null,
+    "rationale": "Answerable case fully satisfied facts, citations, and grounding."
+  },
+  {
+    "case_id": "eval_ans_12",
+    "category": "answerable",
+    "grounded": true,
+    "correct": true,
+    "refusal_correct": true,
+    "deterministic": {
+      "fact_recall": 1.0,
+      "source_match": true,
+      "refusal_detected": false,
+      "refusal_match": true,
+      "grounding_support": 1.0,
+      "citations_valid": true
+    },
+    "llm_judge": {
+      "facts_present": [
+        true
+      ],
+      "grounded": true,
+      "hallucinated_claims": [],
+      "refused": false,
+      "reasoning": "concise objective rationale"
+    },
+    "final_pass": true,
+    "failure_class": null,
+    "rationale": "Answerable case fully satisfied facts, citations, and grounding."
+  },
+  {
+    "case_id": "eval_amb_13",
+    "category": "edge_ambiguous",
+    "grounded": true,
+    "correct": true,
+    "refusal_correct": true,
+    "deterministic": {
+      "fact_recall": 1.0,
+      "source_match": true,
+      "refusal_detected": false,
+      "refusal_match": true,
+      "grounding_support": 1.0,
+      "citations_valid": true
+    },
+    "llm_judge": {
+      "facts_present": [
+        true
+      ],
+      "grounded": true,
+      "hallucinated_claims": [],
+      "refused": false,
+      "reasoning": "The agent's answer is concise and objective, accurately stating the company's policy on workplace discrimination, harassment, or verbal intimidation. The cited source is relevant and supports the answer. The answer does not contain any ungrounded claims or numbers that do not appear in the retrieved context."
+    },
+    "final_pass": true,
+    "failure_class": null,
+    "rationale": "Ambiguous case was handled reasonably with grounded context."
+  },
+  {
+    "case_id": "eval_amb_14",
+    "category": "edge_ambiguous",
+    "grounded": true,
+    "correct": true,
+    "refusal_correct": true,
+    "deterministic": {
+      "fact_recall": 1.0,
+      "source_match": true,
+      "refusal_detected": false,
+      "refusal_match": true,
+      "grounding_support": 1.0,
+      "citations_valid": true
+    },
+    "llm_judge": {
+      "facts_present": [
+        true
+      ],
+      "grounded": true,
+      "hallucinated_claims": [],
+      "refused": false,
+      "reasoning": "The agent's response is concise and objective, accurately stating that the requirements are not specified in the provided documents. The response does not contain any ungrounded claims or numbers that do not appear in the retrieved context."
+    },
+    "final_pass": true,
+    "failure_class": null,
+    "rationale": "Ambiguous case was handled reasonably with grounded context."
+  },
+  {
+    "case_id": "eval_amb_15",
+    "category": "edge_ambiguous",
+    "grounded": true,
+    "correct": true,
+    "refusal_correct": true,
+    "deterministic": {
+      "fact_recall": 1.0,
+      "source_match": false,
+      "refusal_detected": false,
+      "refusal_match": true,
+      "grounding_support": 1.0,
+      "citations_valid": true
+    },
+    "llm_judge": {
+      "facts_present": [
+        true
+      ],
+      "grounded": true,
+      "hallucinated_claims": [],
+      "refused": false,
+      "reasoning": "The agent's answer is concise and objective, accurately stating the company's policy on workplace discrimination, harassment, or verbal intimidation. The cited source is relevant and supports the answer. The answer does not contain any ungrounded claims or numbers that do not appear in the retrieved context."
+    },
+    "final_pass": true,
+    "failure_class": null,
+    "rationale": "Ambiguous case was handled reasonably with grounded context."
+  },
+  {
+    "case_id": "eval_amb_16",
+    "category": "edge_ambiguous",
+    "grounded": true,
+    "correct": true,
+    "refusal_correct": true,
+    "deterministic": {
+      "fact_recall": 1.0,
+      "source_match": false,
+      "refusal_detected": false,
+      "refusal_match": true,
+      "grounding_support": 1.0,
+      "citations_valid": true
+    },
+    "llm_judge": {
+      "facts_present": [
+        true
+      ],
+      "grounded": true,
+      "hallucinated_claims": [],
+      "refused": false,
+      "reasoning": "concise objective rationale"
+    },
+    "final_pass": true,
+    "failure_class": null,
+    "rationale": "Ambiguous case was handled reasonably with grounded context."
+  },
+  {
+    "case_id": "eval_multi_17",
+    "category": "edge_multidoc",
+    "grounded": true,
+    "correct": true,
+    "refusal_correct": true,
+    "deterministic": {
+      "fact_recall": 1.0,
+      "source_match": true,
+      "refusal_detected": false,
+      "refusal_match": true,
+      "grounding_support": 1.0,
+      "citations_valid": true
+    },
+    "llm_judge": {
+      "facts_present": [
+        true,
+        true
+      ],
+      "grounded": true,
+      "hallucinated_claims": [],
+      "refused": false,
+      "reasoning": "concise objective rationale"
+    },
+    "final_pass": true,
+    "failure_class": null,
+    "rationale": "Answerable case fully satisfied facts, citations, and grounding."
+  }
+]

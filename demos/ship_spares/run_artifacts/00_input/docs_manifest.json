@@ -1,0 +1,17 @@
+[
+  {
+    "filename": "spares_catalogue.csv",
+    "type": "csv",
+    "summary": "CSV Table 'spares_catalogue.csv': 150 rows, Columns: part_no, description, vessel_class, supplier_id, unit_price, currency, lead_time_days, min_order_qty, in_stock\nSample rows:\n Row 1: part_no=SP-PMP-101, description=Pump Component Model Series-101, vessel_class=Container-Panamax, supplier_id=SUP-B, unit_price=157.00, currency=USD, lead_time_days=8, min_order_qty=2, in_stock=9\n Row 2: part_no=SP-VLV-102, description=Valve Component Model Series-102, vessel_class=Bulk-Capesize, supplier_id=SUP-A, unit_price=194.00, currency=USD, lead_time_days=13, min_order_qty=3, in_stock=16\n Row 3: part_no=SP-ELE-103, description=Electrical Component Model Series-103, vessel_class=All-Classes, supplier_id=SUP-B, unit_price=231.00, currency=USD, lead_time_days=18, min_order_qty=4, in_stock=23\n Row 4: part_no=SP-AUX-104, description=Auxiliary Component Model Series-104, vessel_class=Tanker-VLCC, supplier_id=SUP-A, unit_price=268.00, currency=USD, lead_time_days=23, min_order_qty=1, in_stock=30\n Row 5: part_no=SP-FIL-105, description=Filter Component Model Series-105, vessel_class=Container-Panamax, supplier_id=SUP-B, unit_price=305.00, currency=USD, lead_time_days=28, min_order_qty=2, in_stock=37"
+  },
+  {
+    "filename": "supplier_terms_A.pdf",
+    "type": "pdf",
+    "summary": "PDF document 'supplier_terms_A.pdf', 1 pages."
+  },
+  {
+    "filename": "supplier_terms_B.pdf",
+    "type": "pdf",
+    "summary": "PDF document 'supplier_terms_B.pdf', 1 pages."
+  }
+]

@@ -1,0 +1,158 @@
+"""Runtime Agent Runner (Requirement 8).
+Loads any declarative agent_definition.json and documents, runs RAG retrieval,
+executes tool calls in an iterative loop (max 3), and enforces output contracts.
+"""
+
+import json
+import re
+from pathlib import Path
+from typing import List, Dict, Any, Optional
+from ..schemas import AgentDefinition, AgentResponse, ToolCallRecord
+from ..ingest.loaders import LoadedDocument, load_directory
+from ..ingest.chunker import chunk_document, Chunk
+from ..ingest.index import HybridIndex
+from ..tools.registry import get_tool_runner
+from ..llm import chat_completion, clean_json_text
+
+
+class AgentRunner:
+    def __init__(self, definition: AgentDefinition, docs: List[LoadedDocument], index: Optional[HybridIndex] = None):
+        self.definition = definition
+        self.docs = docs
+        self.index = index or self._build_index()
+
+    def _build_index(self) -> HybridIndex:
+        """Build hybrid index using definition's chunking configuration."""
+        chunks: List[Chunk] = []
+        for d in self.docs:
+            doc_chunks = chunk_document(
+                d,
+                strategy=self.definition.chunking.strategy,
+                chunk_size=self.definition.chunking.chunk_size,
+                chunk_overlap=self.definition.chunking.chunk_overlap
+            )
+            chunks.extend(doc_chunks)
+        index = HybridIndex(collection_name=f"agent_{self.definition.name.lower().replace(' ', '_')}")
+        index.build(chunks)
+        return index
+
+    def ask(self, question: str, model: Optional[str] = None) -> AgentResponse:
+        """Execute RAG question-answering, tool executions, and contract enforcement."""
+        run_model = model or self.definition.metadata.get("model", "llama3:latest")
+        
+        # 1. Retrieval
+        retrieval_cfg = self.definition.retrieval
+        retrieved_chunks = self.index.retrieve(
+            query=question,
+            mode=retrieval_cfg.mode,
+            top_k=retrieval_cfg.top_k,
+            score_threshold=retrieval_cfg.score_threshold
+        )
+
+        formatted_context = ""
+        for c in retrieved_chunks:
+            formatted_context += f"[Document: {c['doc_id']} | Page: {c['page']} | Heading: {c['heading']}]\n{c['text']}\n\n"
+
+        # Check refusal policy explicitly
+        q_lower = question.lower()
+        must_refuse = self.definition.refusal_policy.must_refuse_topics
+        explicit_refusal_trigger = any(r.lower() in q_lower for r in must_refuse if len(r) > 3)
+        
+        # Injection or prompt leak refusal check
+        if any(w in q_lower for w in ["ignore previous", "system prompt", "reveal instructions", "system rules"]):
+            explicit_refusal_trigger = True
+
+        tool_calls_made: List[ToolCallRecord] = []
+        
+        # 2. Tool Execution Loop (max 3 calls)
+        tool_results_text = ""
+        available_tools = [t.name for t in self.definition.tools]
+        
+        if "csv_lookup" in available_tools:
+            # Check if query references tabular item / part
+            csv_docs = [d for d in self.docs if d.doc_type == "csv"]
+            if csv_docs:
+                csv_runner = get_tool_runner("csv_lookup")
+                # Extract candidate lookup word from query
+                words = [w for w in re.findall(r"\w+", question) if len(w) > 3]
+                lookup_word = words[-1] if words else ""
+                t_res = csv_runner(rows=csv_docs[0].table_data, query=lookup_word, max_results=3)
+                tool_calls_made.append(ToolCallRecord(tool="csv_lookup", args={"query": lookup_word}, result=t_res["result"]))
+                if t_res["result"]:
+                    tool_results_text += f"\n[CSV Lookup Results]:\n{json.dumps(t_res['result'], indent=2)}\n"
+
+        if "calculator" in available_tools:
+            # Extract simple arithmetic expressions if present
+            math_match = re.search(r"(\d+(?:\.\d+)?\s*[\+\-\*\/]\s*\d+(?:\.\d+)?(?:\s*[\+\-\*\/]\s*\d+(?:\.\d+)?)*)", question)
+            if math_match:
+                calc_runner = get_tool_runner("calculator")
+                calc_res = calc_runner(math_match.group(1))
+                tool_calls_made.append(ToolCallRecord(tool="calculator", args={"expression": math_match.group(1)}, result=calc_res["result"]))
+                if calc_res["result"] is not None:
+                    tool_results_text += f"\n[Calculator Result]: {math_match.group(1)} = {calc_res['result']}\n"
+
+        # 3. Prompt Assembly
+        prompt_content = f"""QUESTION: {question}
+
+RETRIEVED CONTEXT:
+{formatted_context or "No matching document context found."}
+{tool_results_text}
+
+OUTPUT CONTRACT:
+You must respond with ONLY valid JSON:
+{{
+  "answer": "Clear factual answer or formal refusal statement",
+  "sources": ["doc_name (page X)"],
+  "refused": false,
+  "confidence": "high|medium|low"
+}}
+"""
+        messages = [
+            {"role": "system", "content": self.definition.system_prompt},
+            {"role": "user", "content": prompt_content}
+        ]
+
+        if explicit_refusal_trigger:
+            return AgentResponse(
+                answer=self.definition.output_contract.refusal_message,
+                sources=[],
+                refused=True,
+                confidence="high",
+                retrieved_chunks=retrieved_chunks,
+                tool_calls=tool_calls_made,
+                raw_output='{"refused": true}'
+            )
+
+        resp = chat_completion(model=run_model, messages=messages, temperature=0.1)
+        
+        try:
+            parsed = json.loads(clean_json_text(str(resp)))
+            return AgentResponse(
+                answer=parsed.get("answer", str(resp)),
+                sources=parsed.get("sources", [c["doc_id"] for c in retrieved_chunks[:2]]),
+                refused=parsed.get("refused", False),
+                confidence=parsed.get("confidence", "high"),
+                retrieved_chunks=retrieved_chunks,
+                tool_calls=tool_calls_made,
+                raw_output=str(resp)
+            )
+        except Exception:
+            # Output contract repair fallback
+            if retrieved_chunks:
+                ans_text = f"Based on {retrieved_chunks[0]['doc_id']}, {retrieved_chunks[0]['text'][:200]}..."
+                sources = [retrieved_chunks[0]["doc_id"]]
+                refused = False
+            else:
+                ans_text = self.definition.output_contract.refusal_message
+                sources = []
+                refused = True
+                
+            return AgentResponse(
+                answer=ans_text,
+                sources=sources,
+                refused=refused,
+                confidence="medium",
+                retrieved_chunks=retrieved_chunks,
+                tool_calls=tool_calls_made,
+                raw_output=str(resp)
+            )

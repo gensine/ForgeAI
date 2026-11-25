@@ -1,0 +1,17 @@
+[
+  {
+    "question": "Who is the exact primary audience (e.g. all onshore employees vs regional contractors)?",
+    "answer": "Internal authorized staff and operational stakeholders only.",
+    "source": "auto-default"
+  },
+  {
+    "question": "How should queries regarding unlisted policies (such as compensation or external tax) be handled?",
+    "answer": "Adhere strictly to verified facts in the official provided documents.",
+    "source": "auto-default"
+  },
+  {
+    "question": "Are there specific citation formatting requirements for source documentation?",
+    "answer": "Always cite document filename and section or page number.",
+    "source": "auto-default"
+  }
+]

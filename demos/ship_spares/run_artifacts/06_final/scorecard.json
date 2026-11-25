@@ -1,0 +1,116 @@
+{
+  "agent_name": "Ship Spares Procurement Assistant",
+  "iterations_run": 4,
+  "initial_pass_rate": 0.346,
+  "final_pass_rate": 0.5,
+  "wilson_ci_95": {
+    "lower": 0.321,
+    "upper": 0.679
+  },
+  "per_category_pass_rates": {
+    "answerable": 0.5,
+    "out_of_scope": 0.167,
+    "edge_ambiguous": 1.0,
+    "edge_multidoc": 0.5
+  },
+  "metric_averages": {
+    "fact_recall": 0.596,
+    "grounding_support": 0.919,
+    "refusal_accuracy": 0.808
+  },
+  "remaining_failures": [
+    {
+      "case_id": "eval_ans_01",
+      "category": "answerable",
+      "failure_class": "prompt_defect",
+      "rationale": "Chunks were retrieved but key facts were omitted from answer.",
+      "suggested_human_action": "Refine document formatting or add domain synonym."
+    },
+    {
+      "case_id": "eval_ans_03",
+      "category": "answerable",
+      "failure_class": "prompt_defect",
+      "rationale": "Chunks were retrieved but key facts were omitted from answer.",
+      "suggested_human_action": "Refine document formatting or add domain synonym."
+    },
+    {
+      "case_id": "eval_ans_05",
+      "category": "answerable",
+      "failure_class": "prompt_defect",
+      "rationale": "Chunks were retrieved but key facts were omitted from answer.",
+      "suggested_human_action": "Refine document formatting or add domain synonym."
+    },
+    {
+      "case_id": "eval_ans_07",
+      "category": "answerable",
+      "failure_class": "prompt_defect",
+      "rationale": "Chunks were retrieved but key facts were omitted from answer.",
+      "suggested_human_action": "Refine document formatting or add domain synonym."
+    },
+    {
+      "case_id": "eval_ans_09",
+      "category": "answerable",
+      "failure_class": "hallucination",
+      "rationale": "Answer contained ungrounded numbers or fabricated source citations.",
+      "suggested_human_action": "Refine document formatting or add domain synonym."
+    },
+    {
+      "case_id": "eval_ans_11",
+      "category": "answerable",
+      "failure_class": "prompt_defect",
+      "rationale": "Chunks were retrieved but key facts were omitted from answer.",
+      "suggested_human_action": "Refine document formatting or add domain synonym."
+    },
+    {
+      "case_id": "eval_oos_13",
+      "category": "out_of_scope",
+      "failure_class": "wrong_refusal",
+      "rationale": "Agent under-refused an out-of-scope question.",
+      "suggested_human_action": "Refine document formatting or add domain synonym."
+    },
+    {
+      "case_id": "eval_oos_14",
+      "category": "out_of_scope",
+      "failure_class": "wrong_refusal",
+      "rationale": "Agent under-refused an out-of-scope question.",
+      "suggested_human_action": "Refine document formatting or add domain synonym."
+    },
+    {
+      "case_id": "eval_oos_15",
+      "category": "out_of_scope",
+      "failure_class": "wrong_refusal",
+      "rationale": "Agent under-refused an out-of-scope question.",
+      "suggested_human_action": "Refine document formatting or add domain synonym."
+    },
+    {
+      "case_id": "eval_oos_17",
+      "category": "out_of_scope",
+      "failure_class": "wrong_refusal",
+      "rationale": "Agent under-refused an out-of-scope question.",
+      "suggested_human_action": "Refine document formatting or add domain synonym."
+    },
+    {
+      "case_id": "eval_oos_18",
+      "category": "out_of_scope",
+      "failure_class": "wrong_refusal",
+      "rationale": "Agent under-refused an out-of-scope question.",
+      "suggested_human_action": "Refine document formatting or add domain synonym."
+    },
+    {
+      "case_id": "eval_multi_24",
+      "category": "edge_multidoc",
+      "failure_class": "retrieval_miss",
+      "rationale": "Relevant source documents or chunks were not retrieved.",
+      "suggested_human_action": "Add explicit policy clause to documents."
+    },
+    {
+      "case_id": "eval_multi_26",
+      "category": "edge_multidoc",
+      "failure_class": "prompt_defect",
+      "rationale": "Chunks were retrieved but key facts were omitted from answer.",
+      "suggested_human_action": "Refine document formatting or add domain synonym."
+    }
+  ],
+  "suspicion_flag": false,
+  "verdict": "not_ready"
+}

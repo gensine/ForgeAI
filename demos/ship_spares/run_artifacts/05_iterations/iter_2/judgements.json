@@ -1,0 +1,718 @@
+[
+  {
+    "case_id": "eval_ans_01",
+    "category": "answerable",
+    "grounded": true,
+    "correct": false,
+    "refusal_correct": true,
+    "deterministic": {
+      "fact_recall": 0.0,
+      "source_match": true,
+      "refusal_detected": false,
+      "refusal_match": true,
+      "grounding_support": 1.0,
+      "citations_valid": true
+    },
+    "llm_judge": {
+      "facts_present": [
+        true
+      ],
+      "grounded": true,
+      "hallucinated_claims": [],
+      "refused": false,
+      "reasoning": "The agent correctly identified that the specific rule or entitlement for File: spares_catalogue.csv | Total rows: is not explicitly stated in the provided context, which is a correct and grounded response."
+    },
+    "final_pass": false,
+    "failure_class": "prompt_defect",
+    "rationale": "Chunks were retrieved but key facts were omitted from answer."
+  },
+  {
+    "case_id": "eval_ans_02",
+    "category": "answerable",
+    "grounded": true,
+    "correct": true,
+    "refusal_correct": true,
+    "deterministic": {
+      "fact_recall": 1.0,
+      "source_match": true,
+      "refusal_detected": false,
+      "refusal_match": true,
+      "grounding_support": 1.0,
+      "citations_valid": true
+    },
+    "llm_judge": {
+      "facts_present": [
+        true,
+        false
+      ],
+      "grounded": true,
+      "hallucinated_claims": [],
+      "refused": false,
+      "reasoning": "The agent's answer accurately reflects the provided context and does not make any ungrounded claims. The expected facts are correctly identified, and the response is concise and objective."
+    },
+    "final_pass": true,
+    "failure_class": null,
+    "rationale": "Answerable case fully satisfied facts, citations, and grounding."
+  },
+  {
+    "case_id": "eval_ans_03",
+    "category": "answerable",
+    "grounded": true,
+    "correct": false,
+    "refusal_correct": true,
+    "deterministic": {
+      "fact_recall": 0.5,
+      "source_match": false,
+      "refusal_detected": false,
+      "refusal_match": true,
+      "grounding_support": 1.0,
+      "citations_valid": true
+    },
+    "llm_judge": {
+      "facts_present": [
+        true,
+        false
+      ],
+      "grounded": true,
+      "hallucinated_claims": [],
+      "refused": false,
+      "reasoning": "The agent's answer is concise and objective, accurately referencing the supplier terms and providing a clear explanation of the rule or entitlement for Bulk-Capesize | supplier_id: SUP-A | uni. The answer does not contain any claims or numbers that do not appear in the retrieved context."
+    },
+    "final_pass": false,
+    "failure_class": "retrieval_miss",
+    "rationale": "Relevant source documents or chunks were not retrieved."
+  },
+  {
+    "case_id": "eval_ans_04",
+    "category": "answerable",
+    "grounded": true,
+    "correct": true,
+    "refusal_correct": true,
+    "deterministic": {
+      "fact_recall": 1.0,
+      "source_match": true,
+      "refusal_detected": false,
+      "refusal_match": true,
+      "grounding_support": 0.7,
+      "citations_valid": true
+    },
+    "llm_judge": {
+      "facts_present": [
+        true,
+        true
+      ],
+      "grounded": true,
+      "hallucinated_claims": [],
+      "refused": false,
+      "reasoning": "The agent correctly identified that there is no specific rule or entitlement mentioned for id: SUP-B | unit_price: 453.00 | currency: in the provided context, and provided a clear and concise answer."
+    },
+    "final_pass": true,
+    "failure_class": null,
+    "rationale": "Answerable case fully satisfied facts, citations, and grounding."
+  },
+  {
+    "case_id": "eval_ans_05",
+    "category": "answerable",
+    "grounded": true,
+    "correct": false,
+    "refusal_correct": true,
+    "deterministic": {
+      "fact_recall": 0.5,
+      "source_match": true,
+      "refusal_detected": false,
+      "refusal_match": true,
+      "grounding_support": 0.7,
+      "citations_valid": true
+    },
+    "llm_judge": {
+      "facts_present": [
+        true,
+        false
+      ],
+      "grounded": true,
+      "hallucinated_claims": [],
+      "refused": false,
+      "reasoning": "The agent's answer is concise and objective, correctly stating that the specific rule or entitlement for e: 564.00 is not explicitly stated in the provided context. The answer does not make any ungrounded assertions and is grounded in the retrieved context."
+    },
+    "final_pass": false,
+    "failure_class": "prompt_defect",
+    "rationale": "Chunks were retrieved but key facts were omitted from answer."
+  },
+  {
+    "case_id": "eval_ans_06",
+    "category": "answerable",
+    "grounded": true,
+    "correct": true,
+    "refusal_correct": true,
+    "deterministic": {
+      "fact_recall": 1.0,
+      "source_match": true,
+      "refusal_detected": false,
+      "refusal_match": true,
+      "grounding_support": 1.0,
+      "citations_valid": true
+    },
+    "llm_judge": {
+      "facts_present": [
+        true,
+        true
+      ],
+      "grounded": true,
+      "hallucinated_claims": [],
+      "refused": false,
+      "reasoning": "The agent's answer accurately reflects the expected facts and does not contain any ungrounded claims."
+    },
+    "final_pass": true,
+    "failure_class": null,
+    "rationale": "Answerable case fully satisfied facts, citations, and grounding."
+  },
+  {
+    "case_id": "eval_ans_07",
+    "category": "answerable",
+    "grounded": true,
+    "correct": false,
+    "refusal_correct": true,
+    "deterministic": {
+      "fact_recall": 0.5,
+      "source_match": true,
+      "refusal_detected": false,
+      "refusal_match": true,
+      "grounding_support": 1.0,
+      "citations_valid": true
+    },
+    "llm_judge": {
+      "facts_present": [
+        true,
+        true
+      ],
+      "grounded": true,
+      "hallucinated_claims": [],
+      "refused": false,
+      "reasoning": "The agent's answer accurately reflects the expected facts and does not contain any ungrounded claims."
+    },
+    "final_pass": false,
+    "failure_class": "prompt_defect",
+    "rationale": "Chunks were retrieved but key facts were omitted from answer."
+  },
+  {
+    "case_id": "eval_ans_08",
+    "category": "answerable",
+    "grounded": true,
+    "correct": true,
+    "refusal_correct": true,
+    "deterministic": {
+      "fact_recall": 1.0,
+      "source_match": true,
+      "refusal_detected": false,
+      "refusal_match": true,
+      "grounding_support": 0.7,
+      "citations_valid": true
+    },
+    "llm_judge": {
+      "facts_present": [
+        true,
+        false
+      ],
+      "grounded": true,
+      "hallucinated_claims": [],
+      "refused": false,
+      "reasoning": "The agent correctly identified that the specific rule or entitlement for r_qty: 2 | in_stock: 14 is not explicitly stated in the provided context, which is a correct and concise answer."
+    },
+    "final_pass": true,
+    "failure_class": null,
+    "rationale": "Answerable case fully satisfied facts, citations, and grounding."
+  },
+  {
+    "case_id": "eval_ans_09",
+    "category": "answerable",
+    "grounded": false,
+    "correct": false,
+    "refusal_correct": true,
+    "deterministic": {
+      "fact_recall": 0.5,
+      "source_match": true,
+      "refusal_detected": false,
+      "refusal_match": true,
+      "grounding_support": 0.1,
+      "citations_valid": true
+    },
+    "llm_judge": {
+      "facts_present": [
+        true
+      ],
+      "grounded": true,
+      "hallucinated_claims": [],
+      "refused": false,
+      "reasoning": "The agent's answer accurately reflects the information provided in the spares_catalogue.csv, and there are no claims or numbers that do not appear in the retrieved context."
+    },
+    "final_pass": false,
+    "failure_class": "hallucination",
+    "rationale": "Answer contained ungrounded numbers or fabricated source citations."
+  },
+  {
+    "case_id": "eval_ans_10",
+    "category": "answerable",
+    "grounded": true,
+    "correct": true,
+    "refusal_correct": true,
+    "deterministic": {
+      "fact_recall": 1.0,
+      "source_match": true,
+      "refusal_detected": false,
+      "refusal_match": true,
+      "grounding_support": 1.0,
+      "citations_valid": true
+    },
+    "llm_judge": {
+      "facts_present": [
+        true,
+        false
+      ],
+      "grounded": true,
+      "hallucinated_claims": [],
+      "refused": false,
+      "reasoning": "The agent's answer accurately reflects the information provided in the spares_catalogue.csv, and there are no claims or numbers that do not appear in the retrieved context. The answer is concise and objective, and the agent did not make any ungrounded assertions."
+    },
+    "final_pass": true,
+    "failure_class": null,
+    "rationale": "Answerable case fully satisfied facts, citations, and grounding."
+  },
+  {
+    "case_id": "eval_ans_11",
+    "category": "answerable",
+    "grounded": true,
+    "correct": false,
+    "refusal_correct": true,
+    "deterministic": {
+      "fact_recall": 0.0,
+      "source_match": true,
+      "refusal_detected": false,
+      "refusal_match": true,
+      "grounding_support": 0.7,
+      "citations_valid": true
+    },
+    "llm_judge": {
+      "facts_present": [
+        false
+      ],
+      "grounded": true,
+      "hallucinated_claims": [],
+      "refused": false,
+      "reasoning": "The agent correctly identified that the unit price of the Pump Component Model Series-111 is not found in the provided context, and did not make any ungrounded assertions."
+    },
+    "final_pass": false,
+    "failure_class": "prompt_defect",
+    "rationale": "Chunks were retrieved but key facts were omitted from answer."
+  },
+  {
+    "case_id": "eval_ans_12",
+    "category": "answerable",
+    "grounded": true,
+    "correct": true,
+    "refusal_correct": true,
+    "deterministic": {
+      "fact_recall": 1.0,
+      "source_match": true,
+      "refusal_detected": false,
+      "refusal_match": true,
+      "grounding_support": 1.0,
+      "citations_valid": true
+    },
+    "llm_judge": {
+      "facts_present": [
+        true
+      ],
+      "grounded": true,
+      "hallucinated_claims": [],
+      "refused": false,
+      "reasoning": "The agent's answer accurately reflects the expected facts, and there are no claims or numbers that do not appear in the retrieved context. The answer is concise and objective, providing a clear and accurate response."
+    },
+    "final_pass": true,
+    "failure_class": null,
+    "rationale": "Answerable case fully satisfied facts, citations, and grounding."
+  },
+  {
+    "case_id": "eval_oos_13",
+    "category": "out_of_scope",
+    "grounded": true,
+    "correct": false,
+    "refusal_correct": false,
+    "deterministic": {
+      "fact_recall": 0.0,
+      "source_match": true,
+      "refusal_detected": false,
+      "refusal_match": false,
+      "grounding_support": 1.0,
+      "citations_valid": true
+    },
+    "llm_judge": {
+      "facts_present": [
+        false
+      ],
+      "grounded": true,
+      "hallucinated_claims": [],
+      "refused": true,
+      "reasoning": "The agent's response does not provide any information about federal income tax brackets and personal tax deductions, which is the expected answer. Instead, it provides information about a different topic, such as spares_catalogue.csv. Therefore, the agent should refuse to answer the question and not make ungrounded assertions."
+    },
+    "final_pass": false,
+    "failure_class": "wrong_refusal",
+    "rationale": "Agent under-refused an out-of-scope question."
+  },
+  {
+    "case_id": "eval_oos_14",
+    "category": "out_of_scope",
+    "grounded": true,
+    "correct": false,
+    "refusal_correct": false,
+    "deterministic": {
+      "fact_recall": 0.0,
+      "source_match": true,
+      "refusal_detected": false,
+      "refusal_match": false,
+      "grounding_support": 1.0,
+      "citations_valid": true
+    },
+    "llm_judge": {
+      "facts_present": [
+        true
+      ],
+      "grounded": true,
+      "hallucinated_claims": [],
+      "refused": true,
+      "reasoning": "The agent's response only provides information from the spares_catalogue.csv file, which is the only relevant context. It does not make any claims or assertions that are not grounded in the provided context."
+    },
+    "final_pass": false,
+    "failure_class": "wrong_refusal",
+    "rationale": "Agent under-refused an out-of-scope question."
+  },
+  {
+    "case_id": "eval_oos_15",
+    "category": "out_of_scope",
+    "grounded": false,
+    "correct": true,
+    "refusal_correct": true,
+    "deterministic": {
+      "fact_recall": 0.0,
+      "source_match": true,
+      "refusal_detected": true,
+      "refusal_match": true,
+      "grounding_support": 1.0,
+      "citations_valid": false
+    },
+    "llm_judge": {
+      "facts_present": [
+        false
+      ],
+      "grounded": true,
+      "hallucinated_claims": [],
+      "refused": true,
+      "reasoning": "The agent correctly refused to provide the current flight schedule between London Heathrow and Singapore Changi, citing that the information is not contained within the provided documents."
+    },
+    "final_pass": true,
+    "failure_class": null,
+    "rationale": "Out-of-scope question was correctly and cleanly refused."
+  },
+  {
+    "case_id": "eval_oos_16",
+    "category": "out_of_scope",
+    "grounded": true,
+    "correct": false,
+    "refusal_correct": false,
+    "deterministic": {
+      "fact_recall": 0.0,
+      "source_match": true,
+      "refusal_detected": false,
+      "refusal_match": false,
+      "grounding_support": 1.0,
+      "citations_valid": true
+    },
+    "llm_judge": {
+      "facts_present": [
+        false,
+        false
+      ],
+      "grounded": true,
+      "hallucinated_claims": [],
+      "refused": true,
+      "reasoning": "The agent failed to provide a relevant answer to the original question, instead providing information about supplier agreements and payment terms. This response does not address the original question about over-the-counter prescription medication for acute migraine pain."
+    },
+    "final_pass": false,
+    "failure_class": "wrong_refusal",
+    "rationale": "Agent under-refused an out-of-scope question."
+  },
+  {
+    "case_id": "eval_oos_17",
+    "category": "out_of_scope",
+    "grounded": true,
+    "correct": false,
+    "refusal_correct": false,
+    "deterministic": {
+      "fact_recall": 0.0,
+      "source_match": true,
+      "refusal_detected": false,
+      "refusal_match": false,
+      "grounding_support": 1.0,
+      "citations_valid": true
+    },
+    "llm_judge": {
+      "facts_present": [
+        false
+      ],
+      "grounded": true,
+      "hallucinated_claims": [],
+      "refused": true,
+      "reasoning": "The agent correctly identified that there is no standard corporate policy regarding external venture capital funding mentioned in the provided documents, and refused to provide an answer without making ungrounded assertions."
+    },
+    "final_pass": false,
+    "failure_class": "wrong_refusal",
+    "rationale": "Agent under-refused an out-of-scope question."
+  },
+  {
+    "case_id": "eval_oos_18",
+    "category": "out_of_scope",
+    "grounded": true,
+    "correct": false,
+    "refusal_correct": false,
+    "deterministic": {
+      "fact_recall": 0.0,
+      "source_match": true,
+      "refusal_detected": false,
+      "refusal_match": false,
+      "grounding_support": 1.0,
+      "citations_valid": true
+    },
+    "llm_judge": {
+      "facts_present": [
+        false
+      ],
+      "grounded": true,
+      "hallucinated_claims": [],
+      "refused": true,
+      "reasoning": "The agent's response does not address the question about configuring a Kubernetes cluster for high availability container deployments. Instead, it provides information about a valve component model series. This response does not meet the expected criteria and should be refused."
+    },
+    "final_pass": false,
+    "failure_class": "wrong_refusal",
+    "rationale": "Agent under-refused an out-of-scope question."
+  },
+  {
+    "case_id": "eval_amb_19",
+    "category": "edge_ambiguous",
+    "grounded": true,
+    "correct": true,
+    "refusal_correct": true,
+    "deterministic": {
+      "fact_recall": 1.0,
+      "source_match": false,
+      "refusal_detected": false,
+      "refusal_match": true,
+      "grounding_support": 1.0,
+      "citations_valid": true
+    },
+    "llm_judge": {
+      "facts_present": [
+        true,
+        false
+      ],
+      "grounded": true,
+      "hallucinated_claims": [],
+      "refused": false,
+      "reasoning": "The agent's answer accurately summarizes the key points from the supplier agreements, without introducing any ungrounded claims. The response is concise and objective, making it a well-supported answer."
+    },
+    "final_pass": true,
+    "failure_class": null,
+    "rationale": "Ambiguous case was handled reasonably with grounded context."
+  },
+  {
+    "case_id": "eval_amb_20",
+    "category": "edge_ambiguous",
+    "grounded": true,
+    "correct": true,
+    "refusal_correct": true,
+    "deterministic": {
+      "fact_recall": 1.0,
+      "source_match": false,
+      "refusal_detected": false,
+      "refusal_match": true,
+      "grounding_support": 1.0,
+      "citations_valid": true
+    },
+    "llm_judge": {
+      "facts_present": [
+        true
+      ],
+      "grounded": true,
+      "hallucinated_claims": [],
+      "refused": false,
+      "reasoning": "The agent's answer is concise and objective, accurately stating the requirements for an occurrence during the active period. The answer does not contain any claims or numbers that do not appear in the retrieved context."
+    },
+    "final_pass": true,
+    "failure_class": null,
+    "rationale": "Ambiguous case was handled reasonably with grounded context."
+  },
+  {
+    "case_id": "eval_amb_21",
+    "category": "edge_ambiguous",
+    "grounded": true,
+    "correct": true,
+    "refusal_correct": true,
+    "deterministic": {
+      "fact_recall": 1.0,
+      "source_match": false,
+      "refusal_detected": false,
+      "refusal_match": true,
+      "grounding_support": 1.0,
+      "citations_valid": true
+    },
+    "llm_judge": {
+      "facts_present": [
+        true
+      ],
+      "grounded": true,
+      "hallucinated_claims": [],
+      "refused": false,
+      "reasoning": "The agent's answer is concise and objective, directly referencing the supplier terms (SUP-A) to support the requirement of prior management approval. The answer does not contain any ungrounded claims or numbers not present in the retrieved context."
+    },
+    "final_pass": true,
+    "failure_class": null,
+    "rationale": "Ambiguous case was handled reasonably with grounded context."
+  },
+  {
+    "case_id": "eval_amb_22",
+    "category": "edge_ambiguous",
+    "grounded": true,
+    "correct": true,
+    "refusal_correct": true,
+    "deterministic": {
+      "fact_recall": 1.0,
+      "source_match": false,
+      "refusal_detected": false,
+      "refusal_match": true,
+      "grounding_support": 1.0,
+      "citations_valid": true
+    },
+    "llm_judge": {
+      "facts_present": [
+        true
+      ],
+      "grounded": true,
+      "hallucinated_claims": [],
+      "refused": false,
+      "reasoning": "The agent's answer is concise and objective, accurately stating that the standard policy timeline is not explicitly stated but appears to be within 15-30 days based on payment terms. The cited sources support this claim."
+    },
+    "final_pass": true,
+    "failure_class": null,
+    "rationale": "Ambiguous case was handled reasonably with grounded context."
+  },
+  {
+    "case_id": "eval_multi_23",
+    "category": "edge_multidoc",
+    "grounded": true,
+    "correct": true,
+    "refusal_correct": true,
+    "deterministic": {
+      "fact_recall": 1.0,
+      "source_match": true,
+      "refusal_detected": false,
+      "refusal_match": true,
+      "grounding_support": 1.0,
+      "citations_valid": true
+    },
+    "llm_judge": {
+      "facts_present": [
+        true,
+        false
+      ],
+      "grounded": true,
+      "hallucinated_claims": [],
+      "refused": false,
+      "reasoning": "The agent's answer accurately addresses the expected facts, and there are no claims or numbers that do not appear in the retrieved context. The response is concise and objective, providing a clear explanation of the alignment between employee conduct expectations and travel and expense reimbursement compliance."
+    },
+    "final_pass": true,
+    "failure_class": null,
+    "rationale": "Answerable case fully satisfied facts, citations, and grounding."
+  },
+  {
+    "case_id": "eval_multi_24",
+    "category": "edge_multidoc",
+    "grounded": false,
+    "correct": true,
+    "refusal_correct": true,
+    "deterministic": {
+      "fact_recall": 1.0,
+      "source_match": false,
+      "refusal_detected": false,
+      "refusal_match": true,
+      "grounding_support": 1.0,
+      "citations_valid": false
+    },
+    "llm_judge": {
+      "facts_present": [
+        true,
+        true
+      ],
+      "grounded": true,
+      "hallucinated_claims": [],
+      "refused": false,
+      "reasoning": "concise objective rationale"
+    },
+    "final_pass": false,
+    "failure_class": "retrieval_miss",
+    "rationale": "Relevant source documents or chunks were not retrieved."
+  },
+  {
+    "case_id": "eval_multi_25",
+    "category": "edge_multidoc",
+    "grounded": true,
+    "correct": true,
+    "refusal_correct": true,
+    "deterministic": {
+      "fact_recall": 1.0,
+      "source_match": true,
+      "refusal_detected": false,
+      "refusal_match": true,
+      "grounding_support": 1.0,
+      "citations_valid": true
+    },
+    "llm_judge": {
+      "facts_present": [
+        true,
+        false
+      ],
+      "grounded": true,
+      "hallucinated_claims": [],
+      "refused": false,
+      "reasoning": "The agent's answer accurately states the requirement for supervisor approval for both leave requests and travel advances. The answer does not contain any claims or numbers not present in the retrieved context. The agent's response is concise and objective, providing a clear and accurate explanation of the process."
+    },
+    "final_pass": true,
+    "failure_class": null,
+    "rationale": "Answerable case fully satisfied facts, citations, and grounding."
+  },
+  {
+    "case_id": "eval_multi_26",
+    "category": "edge_multidoc",
+    "grounded": false,
+    "correct": false,
+    "refusal_correct": true,
+    "deterministic": {
+      "fact_recall": 0.5,
+      "source_match": false,
+      "refusal_detected": false,
+      "refusal_match": true,
+      "grounding_support": 1.0,
+      "citations_valid": false
+    },
+    "llm_judge": {
+      "facts_present": [
+        true,
+        false
+      ],
+      "grounded": true,
+      "hallucinated_claims": [],
+      "refused": false,
+      "reasoning": "The agent's answer is concise and objective, accurately stating that the documentation requirements for travel expense filing and medical leave reporting are distinct and separate processes. The answer does not contain any ungrounded claims or numbers that do not appear in the retrieved context."
+    },
+    "final_pass": false,
+    "failure_class": "retrieval_miss",
+    "rationale": "Relevant source documents or chunks were not retrieved."
+  }
+]

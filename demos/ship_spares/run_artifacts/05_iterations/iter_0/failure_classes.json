@@ -1,0 +1,6 @@
+{
+  "retrieval_miss": 3,
+  "prompt_defect": 7,
+  "hallucination": 1,
+  "wrong_refusal": 6
+}

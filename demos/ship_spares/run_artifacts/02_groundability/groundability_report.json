@@ -1,0 +1,74 @@
+{
+  "overall_support_rate": 0.7,
+  "total_topics_checked": 5,
+  "supported_topics": [
+    "Part unit pricing and lead times",
+    "Supplier terms, warranty, and return policies",
+    "Order calculations and minimum order thresholds"
+  ],
+  "partial_topics": [
+    "Real-time port congestion and weather conditions"
+  ],
+  "unsupported_topics": [
+    "Spare parts catalog and inventory availability"
+  ],
+  "flags": [
+    {
+      "topic": "Spare parts catalog and inventory availability",
+      "status": "unsupported",
+      "evidence_chunks": [
+        "supplier_terms_A.pdf_c1",
+        "spares_catalogue.csv_c19",
+        "supplier_terms_B.pdf_c1"
+      ],
+      "note": "Core topic keywords for 'Spare parts catalog and inventory availability' absent from retrieved chunks.",
+      "verbatim_quote": null
+    },
+    {
+      "topic": "Part unit pricing and lead times",
+      "status": "supported",
+      "evidence_chunks": [
+        "spares_catalogue.csv_c19",
+        "supplier_terms_B.pdf_c1",
+        "spares_catalogue.csv_c5"
+      ],
+      "note": "Verified via lexical context grounding.",
+      "verbatim_quote": null
+    },
+    {
+      "topic": "Supplier terms, warranty, and return policies",
+      "status": "supported",
+      "evidence_chunks": [
+        "supplier_terms_A.pdf_c1",
+        "supplier_terms_B.pdf_c1",
+        "spares_catalogue.csv_c31"
+      ],
+      "note": "Verified via lexical context grounding.",
+      "verbatim_quote": null
+    },
+    {
+      "topic": "Order calculations and minimum order thresholds",
+      "status": "supported",
+      "evidence_chunks": [
+        "spares_catalogue.csv_c31",
+        "supplier_terms_A.pdf_c1",
+        "spares_catalogue.csv_c20"
+      ],
+      "note": "Verified via lexical context grounding.",
+      "verbatim_quote": null
+    },
+    {
+      "topic": "Real-time port congestion and weather conditions",
+      "status": "partial",
+      "evidence_chunks": [
+        "supplier_terms_A.pdf_c1",
+        "supplier_terms_B.pdf_c1",
+        "spares_catalogue.csv_c20"
+      ],
+      "note": "Verified via lexical context grounding.",
+      "verbatim_quote": null
+    }
+  ],
+  "halt_triggered": false,
+  "halt_reason": null
+}

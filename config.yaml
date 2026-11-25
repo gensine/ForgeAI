@@ -1,0 +1,28 @@
+models:
+  generator: "llama3:latest"
+  judge: "llama3:latest"
+  embeddings: "all-MiniLM-L6-v2"
+  ollama_url: "http://localhost:11434"
+
+parameters:
+  temperature_generator: 0.2
+  temperature_judge: 0.0
+  max_iterations: 3
+  max_questions: 5
+  eval_min_cases: 20
+  target_pass_rate: 0.90
+  ground_min_score: 0.35
+  timeout_seconds: 60
+
+retrieval_defaults:
+  chunk_size: 800
+  chunk_overlap: 120
+  top_k: 4
+  mode: "hybrid" # dense | bm25 | hybrid
+
+tools:
+  enabled:
+    - "csv_lookup"
+    - "calculator"
+    - "http_api"
+    - "current_date"

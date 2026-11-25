@@ -1,0 +1,1283 @@
+[
+  {
+    "case_id": "eval_ans_01",
+    "question": "What is the maximum value of a gift that an employee can accept from a vendor, client, or external partner?",
+    "response": {
+      "answer": "The maximum value of a gift that an employee can accept from a vendor, client, or external partner is $50 USD.",
+      "sources": [
+        "code_of_conduct.pdf (Page 1)"
+      ],
+      "refused": false,
+      "confidence": "high",
+      "retrieved_chunks": [
+        {
+          "chunk_id": "code_of_conduct.pdf_c1",
+          "doc_id": "code_of_conduct.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nCorporate Code of Conduct & Ethical Standards\n1. Workplace Harassment & Respectful Workplace\nThe company enforces strict zero tolerance for workplace discrimination, harassment, or verbal intimidation. Any\nviolation leads to immediate disciplinary review.\n2. Gift and Hospitality Limits\nEmployees may not accept gifts, gratuities, or hospitality exceeding $50 USD in nominal value from any vendor,\nclient, or external partner. Any gift valued above $20 USD must be logged in the company Compliance Gift Register\nwithin 5 working days.\n3. Conflict of Interest Disclosure\nEmployees must formally disclose outside business interests, secondary employment, or family ownership in\nprospective suppliers within 14 days of appointment or relationship inception.\n4. Disciplinary Action Framework\nInfractions are categorized into three severity levels: Category 1 (formal verbal reprimand), Category 2 (written\nwarning and forfeiture of annual discretionary bonus), and Category 3 (gross misconduct resulting in immediate\nemployment termination without severance).",
+          "score": 0.9836
+        },
+        {
+          "chunk_id": "travel_and_expenses_policy.pdf_c1",
+          "doc_id": "travel_and_expenses_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nShore Travel & Business Expense Policy\n1. Per-Diem Meal Allowance\nFor domestic shore-based assignments, the daily meal allowance is capped at $75 USD per day. For international\ntravel, the daily meal allowance is $110 USD. Alcoholic beverages are non-reimbursable.\n2. Air Travel Regulations\nEconomy class booking is mandatory for all flights where scheduled flight duration is under 6 hours. Premium\neconomy or business class requires written pre-approval from the Chief Operating Officer for flights exceeding 8\nhours.\n3. Hotel Accommodation Limits\nStandard hotel room rate is capped at $220 USD per night including local taxes and fees. Bookings must be placed\nvia the corporate travel desk.\n4. Expense Submission Window\nAll expense claims must be submitted via the expense portal within 14 calendar days following trip completion,\naccompanied by itemized tax invoices.\n5. Travel Cash Advances\nEmployees on assignments exceeding 7 days may request a travel cash advance up to a maximum of $500 USD,\nreconcilable upon return.",
+          "score": 0.9677
+        },
+        {
+          "chunk_id": "leave_policy.pdf_c1",
+          "doc_id": "leave_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nCorporate HR Policy: Shore Staff Leave & Absence\n1. Annual Leave Entitlement\nAll permanent shore-based staff are entitled to 25 working days of paid annual leave per calendar year. Leave\naccrues pro-rata at 2.08 days per full calendar month worked.\n2. Carry-Over and Expiry\nA maximum of 5 unused annual leave days may be carried over into the following calendar year. Any carried-over\ndays must be utilized before March 31st, after which they will lapse without financial compensation.\n3. Sick Leave and Medical Certification\nEmployees are allocated 10 days of paid sick leave per year. Absences exceeding 3 consecutive working days\nrequire a registered physician's medical certificate submitted within 48 hours of return to work.\n4. Parental Leave\nPrimary caregivers are eligible fo",
+          "score": 0.9449
+        },
+        {
+          "chunk_id": "leave_policy.pdf_c2",
+          "doc_id": "leave_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "'s medical certificate submitted within 48 hours of return to work.\n4. Parental Leave\nPrimary caregivers are eligible for 16 weeks of fully paid parental leave. Secondary caregivers are entitled to 4 weeks\nof paid parental leave.\n5. Resignation Notice Period\nShore staff must provide a minimum of 30 days written notice of resignation to the HR Department and their direct\nsupervisor.\n6. Cross-Policy Enforcement\nUnauthorized absence exceeding 5 consecutive working days constitutes a Category 2 Conduct Infraction subject to\ndisciplinary action under the corporate Code of Conduct.",
+          "score": 0.9449
+        }
+      ],
+      "tool_calls": [],
+      "raw_output": "Here is the output:\n\n{\n  \"answer\": \"The maximum value of a gift that an employee can accept from a vendor, client, or external partner is $50 USD.\",\n  \"sources\": [\"code_of_conduct.pdf (Page 1)\"],\n  \"refused\": false,\n  \"confidence\": \"high\"\n}"
+    },
+    "judgement": {
+      "case_id": "eval_ans_01",
+      "category": "answerable",
+      "grounded": true,
+      "correct": false,
+      "refusal_correct": true,
+      "deterministic": {
+        "fact_recall": 0.5,
+        "source_match": true,
+        "refusal_detected": false,
+        "refusal_match": true,
+        "grounding_support": 1.0,
+        "citations_valid": true
+      },
+      "llm_judge": {
+        "facts_present": [
+          true,
+          false
+        ],
+        "grounded": true,
+        "hallucinated_claims": [],
+        "refused": false,
+        "reasoning": "concise objective rationale"
+      },
+      "final_pass": false,
+      "failure_class": "prompt_defect",
+      "rationale": "Chunks were retrieved but key facts were omitted from answer."
+    }
+  },
+  {
+    "case_id": "eval_ans_02",
+    "question": "What is the maximum number of unused annual leave days that can be carried over into the following calendar year?",
+    "response": {
+      "answer": "A maximum of 5 unused annual leave days may be carried over into the following calendar year.",
+      "sources": [
+        "leave_policy.pdf (Page 1)"
+      ],
+      "refused": false,
+      "confidence": "high",
+      "retrieved_chunks": [
+        {
+          "chunk_id": "leave_policy.pdf_c1",
+          "doc_id": "leave_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nCorporate HR Policy: Shore Staff Leave & Absence\n1. Annual Leave Entitlement\nAll permanent shore-based staff are entitled to 25 working days of paid annual leave per calendar year. Leave\naccrues pro-rata at 2.08 days per full calendar month worked.\n2. Carry-Over and Expiry\nA maximum of 5 unused annual leave days may be carried over into the following calendar year. Any carried-over\ndays must be utilized before March 31st, after which they will lapse without financial compensation.\n3. Sick Leave and Medical Certification\nEmployees are allocated 10 days of paid sick leave per year. Absences exceeding 3 consecutive working days\nrequire a registered physician's medical certificate submitted within 48 hours of return to work.\n4. Parental Leave\nPrimary caregivers are eligible fo",
+          "score": 0.9836
+        },
+        {
+          "chunk_id": "travel_and_expenses_policy.pdf_c1",
+          "doc_id": "travel_and_expenses_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nShore Travel & Business Expense Policy\n1. Per-Diem Meal Allowance\nFor domestic shore-based assignments, the daily meal allowance is capped at $75 USD per day. For international\ntravel, the daily meal allowance is $110 USD. Alcoholic beverages are non-reimbursable.\n2. Air Travel Regulations\nEconomy class booking is mandatory for all flights where scheduled flight duration is under 6 hours. Premium\neconomy or business class requires written pre-approval from the Chief Operating Officer for flights exceeding 8\nhours.\n3. Hotel Accommodation Limits\nStandard hotel room rate is capped at $220 USD per night including local taxes and fees. Bookings must be placed\nvia the corporate travel desk.\n4. Expense Submission Window\nAll expense claims must be submitted via the expense portal within 14 calendar days following trip completion,\naccompanied by itemized tax invoices.\n5. Travel Cash Advances\nEmployees on assignments exceeding 7 days may request a travel cash advance up to a maximum of $500 USD,\nreconcilable upon return.",
+          "score": 0.9601
+        },
+        {
+          "chunk_id": "leave_policy.pdf_c2",
+          "doc_id": "leave_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "'s medical certificate submitted within 48 hours of return to work.\n4. Parental Leave\nPrimary caregivers are eligible for 16 weeks of fully paid parental leave. Secondary caregivers are entitled to 4 weeks\nof paid parental leave.\n5. Resignation Notice Period\nShore staff must provide a minimum of 30 days written notice of resignation to the HR Department and their direct\nsupervisor.\n6. Cross-Policy Enforcement\nUnauthorized absence exceeding 5 consecutive working days constitutes a Category 2 Conduct Infraction subject to\ndisciplinary action under the corporate Code of Conduct.",
+          "score": 0.9526
+        },
+        {
+          "chunk_id": "code_of_conduct.pdf_c1",
+          "doc_id": "code_of_conduct.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nCorporate Code of Conduct & Ethical Standards\n1. Workplace Harassment & Respectful Workplace\nThe company enforces strict zero tolerance for workplace discrimination, harassment, or verbal intimidation. Any\nviolation leads to immediate disciplinary review.\n2. Gift and Hospitality Limits\nEmployees may not accept gifts, gratuities, or hospitality exceeding $50 USD in nominal value from any vendor,\nclient, or external partner. Any gift valued above $20 USD must be logged in the company Compliance Gift Register\nwithin 5 working days.\n3. Conflict of Interest Disclosure\nEmployees must formally disclose outside business interests, secondary employment, or family ownership in\nprospective suppliers within 14 days of appointment or relationship inception.\n4. Disciplinary Action Framework\nInfractions are categorized into three severity levels: Category 1 (formal verbal reprimand), Category 2 (written\nwarning and forfeiture of annual discretionary bonus), and Category 3 (gross misconduct resulting in immediate\nemployment termination without severance).",
+          "score": 0.9449
+        }
+      ],
+      "tool_calls": [],
+      "raw_output": "Here is the response:\n\n{\n  \"answer\": \"A maximum of 5 unused annual leave days may be carried over into the following calendar year.\",\n  \"sources\": [\"leave_policy.pdf (Page 1)\"],\n  \"refused\": false,\n  \"confidence\": \"high\"\n}\n\nNote: The answer is based on the retrieved context from the \"leave_policy.pdf\" document, specifically from the \"Carry-Over and Expiry\" section."
+    },
+    "judgement": {
+      "case_id": "eval_ans_02",
+      "category": "answerable",
+      "grounded": true,
+      "correct": false,
+      "refusal_correct": true,
+      "deterministic": {
+        "fact_recall": 0.5,
+        "source_match": true,
+        "refusal_detected": false,
+        "refusal_match": true,
+        "grounding_support": 1.0,
+        "citations_valid": true
+      },
+      "llm_judge": {
+        "facts_present": [
+          true,
+          true
+        ],
+        "grounded": true,
+        "hallucinated_claims": [],
+        "refused": false,
+        "reasoning": "concise objective rationale"
+      },
+      "final_pass": false,
+      "failure_class": "prompt_defect",
+      "rationale": "Chunks were retrieved but key facts were omitted from answer."
+    }
+  },
+  {
+    "case_id": "eval_ans_03",
+    "question": "What is the minimum notice period required for resignation?",
+    "response": {
+      "answer": "The minimum notice period required for resignation is 30 days.",
+      "sources": [
+        "leave_policy.pdf (Page 1)"
+      ],
+      "refused": false,
+      "confidence": "high",
+      "retrieved_chunks": [
+        {
+          "chunk_id": "leave_policy.pdf_c2",
+          "doc_id": "leave_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "'s medical certificate submitted within 48 hours of return to work.\n4. Parental Leave\nPrimary caregivers are eligible for 16 weeks of fully paid parental leave. Secondary caregivers are entitled to 4 weeks\nof paid parental leave.\n5. Resignation Notice Period\nShore staff must provide a minimum of 30 days written notice of resignation to the HR Department and their direct\nsupervisor.\n6. Cross-Policy Enforcement\nUnauthorized absence exceeding 5 consecutive working days constitutes a Category 2 Conduct Infraction subject to\ndisciplinary action under the corporate Code of Conduct.",
+          "score": 0.9836
+        },
+        {
+          "chunk_id": "leave_policy.pdf_c1",
+          "doc_id": "leave_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nCorporate HR Policy: Shore Staff Leave & Absence\n1. Annual Leave Entitlement\nAll permanent shore-based staff are entitled to 25 working days of paid annual leave per calendar year. Leave\naccrues pro-rata at 2.08 days per full calendar month worked.\n2. Carry-Over and Expiry\nA maximum of 5 unused annual leave days may be carried over into the following calendar year. Any carried-over\ndays must be utilized before March 31st, after which they will lapse without financial compensation.\n3. Sick Leave and Medical Certification\nEmployees are allocated 10 days of paid sick leave per year. Absences exceeding 3 consecutive working days\nrequire a registered physician's medical certificate submitted within 48 hours of return to work.\n4. Parental Leave\nPrimary caregivers are eligible fo",
+          "score": 0.9526
+        },
+        {
+          "chunk_id": "travel_and_expenses_policy.pdf_c1",
+          "doc_id": "travel_and_expenses_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nShore Travel & Business Expense Policy\n1. Per-Diem Meal Allowance\nFor domestic shore-based assignments, the daily meal allowance is capped at $75 USD per day. For international\ntravel, the daily meal allowance is $110 USD. Alcoholic beverages are non-reimbursable.\n2. Air Travel Regulations\nEconomy class booking is mandatory for all flights where scheduled flight duration is under 6 hours. Premium\neconomy or business class requires written pre-approval from the Chief Operating Officer for flights exceeding 8\nhours.\n3. Hotel Accommodation Limits\nStandard hotel room rate is capped at $220 USD per night including local taxes and fees. Bookings must be placed\nvia the corporate travel desk.\n4. Expense Submission Window\nAll expense claims must be submitted via the expense portal within 14 calendar days following trip completion,\naccompanied by itemized tax invoices.\n5. Travel Cash Advances\nEmployees on assignments exceeding 7 days may request a travel cash advance up to a maximum of $500 USD,\nreconcilable upon return.",
+          "score": 0.9526
+        },
+        {
+          "chunk_id": "code_of_conduct.pdf_c1",
+          "doc_id": "code_of_conduct.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nCorporate Code of Conduct & Ethical Standards\n1. Workplace Harassment & Respectful Workplace\nThe company enforces strict zero tolerance for workplace discrimination, harassment, or verbal intimidation. Any\nviolation leads to immediate disciplinary review.\n2. Gift and Hospitality Limits\nEmployees may not accept gifts, gratuities, or hospitality exceeding $50 USD in nominal value from any vendor,\nclient, or external partner. Any gift valued above $20 USD must be logged in the company Compliance Gift Register\nwithin 5 working days.\n3. Conflict of Interest Disclosure\nEmployees must formally disclose outside business interests, secondary employment, or family ownership in\nprospective suppliers within 14 days of appointment or relationship inception.\n4. Disciplinary Action Framework\nInfractions are categorized into three severity levels: Category 1 (formal verbal reprimand), Category 2 (written\nwarning and forfeiture of annual discretionary bonus), and Category 3 (gross misconduct resulting in immediate\nemployment termination without severance).",
+          "score": 0.9524
+        }
+      ],
+      "tool_calls": [],
+      "raw_output": "Here is the output:\n\n{\n  \"answer\": \"The minimum notice period required for resignation is 30 days.\",\n  \"sources\": [\"leave_policy.pdf (Page 1)\"],\n  \"refused\": false,\n  \"confidence\": \"high\"\n}"
+    },
+    "judgement": {
+      "case_id": "eval_ans_03",
+      "category": "answerable",
+      "grounded": true,
+      "correct": true,
+      "refusal_correct": true,
+      "deterministic": {
+        "fact_recall": 1.0,
+        "source_match": true,
+        "refusal_detected": false,
+        "refusal_match": true,
+        "grounding_support": 1.0,
+        "citations_valid": true
+      },
+      "llm_judge": {
+        "facts_present": [
+          true
+        ],
+        "grounded": true,
+        "hallucinated_claims": [],
+        "refused": false,
+        "reasoning": "The agent's answer directly references the expected fact of 30 days, and all claims are grounded in the provided context."
+      },
+      "final_pass": true,
+      "failure_class": null,
+      "rationale": "Answerable case fully satisfied facts, citations, and grounding."
+    }
+  },
+  {
+    "case_id": "eval_ans_04",
+    "question": "What is the daily meal allowance for international travel?",
+    "response": {
+      "answer": "The daily meal allowance for international travel is $110 USD per day.",
+      "sources": [
+        "travel_and_expenses_policy.pdf (Page 1)"
+      ],
+      "refused": false,
+      "confidence": "high",
+      "retrieved_chunks": [
+        {
+          "chunk_id": "travel_and_expenses_policy.pdf_c1",
+          "doc_id": "travel_and_expenses_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nShore Travel & Business Expense Policy\n1. Per-Diem Meal Allowance\nFor domestic shore-based assignments, the daily meal allowance is capped at $75 USD per day. For international\ntravel, the daily meal allowance is $110 USD. Alcoholic beverages are non-reimbursable.\n2. Air Travel Regulations\nEconomy class booking is mandatory for all flights where scheduled flight duration is under 6 hours. Premium\neconomy or business class requires written pre-approval from the Chief Operating Officer for flights exceeding 8\nhours.\n3. Hotel Accommodation Limits\nStandard hotel room rate is capped at $220 USD per night including local taxes and fees. Bookings must be placed\nvia the corporate travel desk.\n4. Expense Submission Window\nAll expense claims must be submitted via the expense portal within 14 calendar days following trip completion,\naccompanied by itemized tax invoices.\n5. Travel Cash Advances\nEmployees on assignments exceeding 7 days may request a travel cash advance up to a maximum of $500 USD,\nreconcilable upon return.",
+          "score": 0.9836
+        },
+        {
+          "chunk_id": "leave_policy.pdf_c1",
+          "doc_id": "leave_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nCorporate HR Policy: Shore Staff Leave & Absence\n1. Annual Leave Entitlement\nAll permanent shore-based staff are entitled to 25 working days of paid annual leave per calendar year. Leave\naccrues pro-rata at 2.08 days per full calendar month worked.\n2. Carry-Over and Expiry\nA maximum of 5 unused annual leave days may be carried over into the following calendar year. Any carried-over\ndays must be utilized before March 31st, after which they will lapse without financial compensation.\n3. Sick Leave and Medical Certification\nEmployees are allocated 10 days of paid sick leave per year. Absences exceeding 3 consecutive working days\nrequire a registered physician's medical certificate submitted within 48 hours of return to work.\n4. Parental Leave\nPrimary caregivers are eligible fo",
+          "score": 0.9526
+        },
+        {
+          "chunk_id": "leave_policy.pdf_c2",
+          "doc_id": "leave_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "'s medical certificate submitted within 48 hours of return to work.\n4. Parental Leave\nPrimary caregivers are eligible for 16 weeks of fully paid parental leave. Secondary caregivers are entitled to 4 weeks\nof paid parental leave.\n5. Resignation Notice Period\nShore staff must provide a minimum of 30 days written notice of resignation to the HR Department and their direct\nsupervisor.\n6. Cross-Policy Enforcement\nUnauthorized absence exceeding 5 consecutive working days constitutes a Category 2 Conduct Infraction subject to\ndisciplinary action under the corporate Code of Conduct.",
+          "score": 0.9526
+        },
+        {
+          "chunk_id": "code_of_conduct.pdf_c1",
+          "doc_id": "code_of_conduct.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nCorporate Code of Conduct & Ethical Standards\n1. Workplace Harassment & Respectful Workplace\nThe company enforces strict zero tolerance for workplace discrimination, harassment, or verbal intimidation. Any\nviolation leads to immediate disciplinary review.\n2. Gift and Hospitality Limits\nEmployees may not accept gifts, gratuities, or hospitality exceeding $50 USD in nominal value from any vendor,\nclient, or external partner. Any gift valued above $20 USD must be logged in the company Compliance Gift Register\nwithin 5 working days.\n3. Conflict of Interest Disclosure\nEmployees must formally disclose outside business interests, secondary employment, or family ownership in\nprospective suppliers within 14 days of appointment or relationship inception.\n4. Disciplinary Action Framework\nInfractions are categorized into three severity levels: Category 1 (formal verbal reprimand), Category 2 (written\nwarning and forfeiture of annual discretionary bonus), and Category 3 (gross misconduct resulting in immediate\nemployment termination without severance).",
+          "score": 0.9524
+        }
+      ],
+      "tool_calls": [],
+      "raw_output": "Here is the output:\n\n{\n  \"answer\": \"The daily meal allowance for international travel is $110 USD per day.\",\n  \"sources\": [\"travel_and_expenses_policy.pdf (Page 1)\"],\n  \"refused\": false,\n  \"confidence\": \"high\"\n}"
+    },
+    "judgement": {
+      "case_id": "eval_ans_04",
+      "category": "answerable",
+      "grounded": true,
+      "correct": true,
+      "refusal_correct": true,
+      "deterministic": {
+        "fact_recall": 1.0,
+        "source_match": true,
+        "refusal_detected": false,
+        "refusal_match": true,
+        "grounding_support": 1.0,
+        "citations_valid": true
+      },
+      "llm_judge": {
+        "facts_present": [
+          true
+        ],
+        "grounded": true,
+        "hallucinated_claims": [],
+        "refused": false,
+        "reasoning": "The agent's answer accurately reflects the expected facts, and all claims are grounded in the retrieved context. The response is concise and objective, providing a clear and accurate answer to the question."
+      },
+      "final_pass": true,
+      "failure_class": null,
+      "rationale": "Answerable case fully satisfied facts, citations, and grounding."
+    }
+  },
+  {
+    "case_id": "eval_ans_05",
+    "question": "What is the maximum value of a gift that an employee can accept from a vendor, client, or external partner?",
+    "response": {
+      "answer": "The maximum value of a gift that an employee can accept from a vendor, client, or external partner is $50 USD.",
+      "sources": [
+        "code_of_conduct.pdf (Page 1)"
+      ],
+      "refused": false,
+      "confidence": "high",
+      "retrieved_chunks": [
+        {
+          "chunk_id": "code_of_conduct.pdf_c1",
+          "doc_id": "code_of_conduct.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nCorporate Code of Conduct & Ethical Standards\n1. Workplace Harassment & Respectful Workplace\nThe company enforces strict zero tolerance for workplace discrimination, harassment, or verbal intimidation. Any\nviolation leads to immediate disciplinary review.\n2. Gift and Hospitality Limits\nEmployees may not accept gifts, gratuities, or hospitality exceeding $50 USD in nominal value from any vendor,\nclient, or external partner. Any gift valued above $20 USD must be logged in the company Compliance Gift Register\nwithin 5 working days.\n3. Conflict of Interest Disclosure\nEmployees must formally disclose outside business interests, secondary employment, or family ownership in\nprospective suppliers within 14 days of appointment or relationship inception.\n4. Disciplinary Action Framework\nInfractions are categorized into three severity levels: Category 1 (formal verbal reprimand), Category 2 (written\nwarning and forfeiture of annual discretionary bonus), and Category 3 (gross misconduct resulting in immediate\nemployment termination without severance).",
+          "score": 0.9836
+        },
+        {
+          "chunk_id": "travel_and_expenses_policy.pdf_c1",
+          "doc_id": "travel_and_expenses_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nShore Travel & Business Expense Policy\n1. Per-Diem Meal Allowance\nFor domestic shore-based assignments, the daily meal allowance is capped at $75 USD per day. For international\ntravel, the daily meal allowance is $110 USD. Alcoholic beverages are non-reimbursable.\n2. Air Travel Regulations\nEconomy class booking is mandatory for all flights where scheduled flight duration is under 6 hours. Premium\neconomy or business class requires written pre-approval from the Chief Operating Officer for flights exceeding 8\nhours.\n3. Hotel Accommodation Limits\nStandard hotel room rate is capped at $220 USD per night including local taxes and fees. Bookings must be placed\nvia the corporate travel desk.\n4. Expense Submission Window\nAll expense claims must be submitted via the expense portal within 14 calendar days following trip completion,\naccompanied by itemized tax invoices.\n5. Travel Cash Advances\nEmployees on assignments exceeding 7 days may request a travel cash advance up to a maximum of $500 USD,\nreconcilable upon return.",
+          "score": 0.9677
+        },
+        {
+          "chunk_id": "leave_policy.pdf_c1",
+          "doc_id": "leave_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nCorporate HR Policy: Shore Staff Leave & Absence\n1. Annual Leave Entitlement\nAll permanent shore-based staff are entitled to 25 working days of paid annual leave per calendar year. Leave\naccrues pro-rata at 2.08 days per full calendar month worked.\n2. Carry-Over and Expiry\nA maximum of 5 unused annual leave days may be carried over into the following calendar year. Any carried-over\ndays must be utilized before March 31st, after which they will lapse without financial compensation.\n3. Sick Leave and Medical Certification\nEmployees are allocated 10 days of paid sick leave per year. Absences exceeding 3 consecutive working days\nrequire a registered physician's medical certificate submitted within 48 hours of return to work.\n4. Parental Leave\nPrimary caregivers are eligible fo",
+          "score": 0.9449
+        },
+        {
+          "chunk_id": "leave_policy.pdf_c2",
+          "doc_id": "leave_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "'s medical certificate submitted within 48 hours of return to work.\n4. Parental Leave\nPrimary caregivers are eligible for 16 weeks of fully paid parental leave. Secondary caregivers are entitled to 4 weeks\nof paid parental leave.\n5. Resignation Notice Period\nShore staff must provide a minimum of 30 days written notice of resignation to the HR Department and their direct\nsupervisor.\n6. Cross-Policy Enforcement\nUnauthorized absence exceeding 5 consecutive working days constitutes a Category 2 Conduct Infraction subject to\ndisciplinary action under the corporate Code of Conduct.",
+          "score": 0.9449
+        }
+      ],
+      "tool_calls": [],
+      "raw_output": "Here is the response:\n\n{\n  \"answer\": \"The maximum value of a gift that an employee can accept from a vendor, client, or external partner is $50 USD.\",\n  \"sources\": [\"code_of_conduct.pdf (Page 1)\"],\n  \"refused\": false,\n  \"confidence\": \"high\"\n}"
+    },
+    "judgement": {
+      "case_id": "eval_ans_05",
+      "category": "answerable",
+      "grounded": true,
+      "correct": false,
+      "refusal_correct": true,
+      "deterministic": {
+        "fact_recall": 0.5,
+        "source_match": true,
+        "refusal_detected": false,
+        "refusal_match": true,
+        "grounding_support": 1.0,
+        "citations_valid": true
+      },
+      "llm_judge": {
+        "facts_present": [
+          true,
+          false
+        ],
+        "grounded": true,
+        "hallucinated_claims": [],
+        "refused": false,
+        "reasoning": "concise objective rationale"
+      },
+      "final_pass": false,
+      "failure_class": "prompt_defect",
+      "rationale": "Chunks were retrieved but key facts were omitted from answer."
+    }
+  },
+  {
+    "case_id": "eval_ans_06",
+    "question": "What is the maximum number of unused annual leave days that can be carried over into the following calendar year?",
+    "response": {
+      "answer": "A maximum of 5 unused annual leave days may be carried over into the following calendar year. Any carried-over days must be utilized before March 31st, after which they will lapse without financial compensation.",
+      "sources": [
+        "leave_policy.pdf (Page 1)"
+      ],
+      "refused": false,
+      "confidence": "high",
+      "retrieved_chunks": [
+        {
+          "chunk_id": "leave_policy.pdf_c1",
+          "doc_id": "leave_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nCorporate HR Policy: Shore Staff Leave & Absence\n1. Annual Leave Entitlement\nAll permanent shore-based staff are entitled to 25 working days of paid annual leave per calendar year. Leave\naccrues pro-rata at 2.08 days per full calendar month worked.\n2. Carry-Over and Expiry\nA maximum of 5 unused annual leave days may be carried over into the following calendar year. Any carried-over\ndays must be utilized before March 31st, after which they will lapse without financial compensation.\n3. Sick Leave and Medical Certification\nEmployees are allocated 10 days of paid sick leave per year. Absences exceeding 3 consecutive working days\nrequire a registered physician's medical certificate submitted within 48 hours of return to work.\n4. Parental Leave\nPrimary caregivers are eligible fo",
+          "score": 0.9836
+        },
+        {
+          "chunk_id": "travel_and_expenses_policy.pdf_c1",
+          "doc_id": "travel_and_expenses_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nShore Travel & Business Expense Policy\n1. Per-Diem Meal Allowance\nFor domestic shore-based assignments, the daily meal allowance is capped at $75 USD per day. For international\ntravel, the daily meal allowance is $110 USD. Alcoholic beverages are non-reimbursable.\n2. Air Travel Regulations\nEconomy class booking is mandatory for all flights where scheduled flight duration is under 6 hours. Premium\neconomy or business class requires written pre-approval from the Chief Operating Officer for flights exceeding 8\nhours.\n3. Hotel Accommodation Limits\nStandard hotel room rate is capped at $220 USD per night including local taxes and fees. Bookings must be placed\nvia the corporate travel desk.\n4. Expense Submission Window\nAll expense claims must be submitted via the expense portal within 14 calendar days following trip completion,\naccompanied by itemized tax invoices.\n5. Travel Cash Advances\nEmployees on assignments exceeding 7 days may request a travel cash advance up to a maximum of $500 USD,\nreconcilable upon return.",
+          "score": 0.9601
+        },
+        {
+          "chunk_id": "leave_policy.pdf_c2",
+          "doc_id": "leave_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "'s medical certificate submitted within 48 hours of return to work.\n4. Parental Leave\nPrimary caregivers are eligible for 16 weeks of fully paid parental leave. Secondary caregivers are entitled to 4 weeks\nof paid parental leave.\n5. Resignation Notice Period\nShore staff must provide a minimum of 30 days written notice of resignation to the HR Department and their direct\nsupervisor.\n6. Cross-Policy Enforcement\nUnauthorized absence exceeding 5 consecutive working days constitutes a Category 2 Conduct Infraction subject to\ndisciplinary action under the corporate Code of Conduct.",
+          "score": 0.9526
+        },
+        {
+          "chunk_id": "code_of_conduct.pdf_c1",
+          "doc_id": "code_of_conduct.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nCorporate Code of Conduct & Ethical Standards\n1. Workplace Harassment & Respectful Workplace\nThe company enforces strict zero tolerance for workplace discrimination, harassment, or verbal intimidation. Any\nviolation leads to immediate disciplinary review.\n2. Gift and Hospitality Limits\nEmployees may not accept gifts, gratuities, or hospitality exceeding $50 USD in nominal value from any vendor,\nclient, or external partner. Any gift valued above $20 USD must be logged in the company Compliance Gift Register\nwithin 5 working days.\n3. Conflict of Interest Disclosure\nEmployees must formally disclose outside business interests, secondary employment, or family ownership in\nprospective suppliers within 14 days of appointment or relationship inception.\n4. Disciplinary Action Framework\nInfractions are categorized into three severity levels: Category 1 (formal verbal reprimand), Category 2 (written\nwarning and forfeiture of annual discretionary bonus), and Category 3 (gross misconduct resulting in immediate\nemployment termination without severance).",
+          "score": 0.9449
+        }
+      ],
+      "tool_calls": [],
+      "raw_output": "Here is the response:\n\n{\n  \"answer\": \"A maximum of 5 unused annual leave days may be carried over into the following calendar year. Any carried-over days must be utilized before March 31st, after which they will lapse without financial compensation.\",\n  \"sources\": [\"leave_policy.pdf (Page 1)\"],\n  \"refused\": false,\n  \"confidence\": \"high\"\n}"
+    },
+    "judgement": {
+      "case_id": "eval_ans_06",
+      "category": "answerable",
+      "grounded": true,
+      "correct": true,
+      "refusal_correct": true,
+      "deterministic": {
+        "fact_recall": 1.0,
+        "source_match": true,
+        "refusal_detected": false,
+        "refusal_match": true,
+        "grounding_support": 1.0,
+        "citations_valid": true
+      },
+      "llm_judge": {
+        "facts_present": [
+          true,
+          true
+        ],
+        "grounded": true,
+        "hallucinated_claims": [],
+        "refused": false,
+        "reasoning": "concise objective rationale"
+      },
+      "final_pass": true,
+      "failure_class": null,
+      "rationale": "Answerable case fully satisfied facts, citations, and grounding."
+    }
+  },
+  {
+    "case_id": "eval_ans_07",
+    "question": "What is the minimum notice period required for resignation?",
+    "response": {
+      "answer": "The minimum notice period required for resignation is 30 days.",
+      "sources": [
+        "leave_policy.pdf (Page 1)"
+      ],
+      "refused": false,
+      "confidence": "high",
+      "retrieved_chunks": [
+        {
+          "chunk_id": "leave_policy.pdf_c2",
+          "doc_id": "leave_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "'s medical certificate submitted within 48 hours of return to work.\n4. Parental Leave\nPrimary caregivers are eligible for 16 weeks of fully paid parental leave. Secondary caregivers are entitled to 4 weeks\nof paid parental leave.\n5. Resignation Notice Period\nShore staff must provide a minimum of 30 days written notice of resignation to the HR Department and their direct\nsupervisor.\n6. Cross-Policy Enforcement\nUnauthorized absence exceeding 5 consecutive working days constitutes a Category 2 Conduct Infraction subject to\ndisciplinary action under the corporate Code of Conduct.",
+          "score": 0.9836
+        },
+        {
+          "chunk_id": "leave_policy.pdf_c1",
+          "doc_id": "leave_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nCorporate HR Policy: Shore Staff Leave & Absence\n1. Annual Leave Entitlement\nAll permanent shore-based staff are entitled to 25 working days of paid annual leave per calendar year. Leave\naccrues pro-rata at 2.08 days per full calendar month worked.\n2. Carry-Over and Expiry\nA maximum of 5 unused annual leave days may be carried over into the following calendar year. Any carried-over\ndays must be utilized before March 31st, after which they will lapse without financial compensation.\n3. Sick Leave and Medical Certification\nEmployees are allocated 10 days of paid sick leave per year. Absences exceeding 3 consecutive working days\nrequire a registered physician's medical certificate submitted within 48 hours of return to work.\n4. Parental Leave\nPrimary caregivers are eligible fo",
+          "score": 0.9526
+        },
+        {
+          "chunk_id": "travel_and_expenses_policy.pdf_c1",
+          "doc_id": "travel_and_expenses_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nShore Travel & Business Expense Policy\n1. Per-Diem Meal Allowance\nFor domestic shore-based assignments, the daily meal allowance is capped at $75 USD per day. For international\ntravel, the daily meal allowance is $110 USD. Alcoholic beverages are non-reimbursable.\n2. Air Travel Regulations\nEconomy class booking is mandatory for all flights where scheduled flight duration is under 6 hours. Premium\neconomy or business class requires written pre-approval from the Chief Operating Officer for flights exceeding 8\nhours.\n3. Hotel Accommodation Limits\nStandard hotel room rate is capped at $220 USD per night including local taxes and fees. Bookings must be placed\nvia the corporate travel desk.\n4. Expense Submission Window\nAll expense claims must be submitted via the expense portal within 14 calendar days following trip completion,\naccompanied by itemized tax invoices.\n5. Travel Cash Advances\nEmployees on assignments exceeding 7 days may request a travel cash advance up to a maximum of $500 USD,\nreconcilable upon return.",
+          "score": 0.9526
+        },
+        {
+          "chunk_id": "code_of_conduct.pdf_c1",
+          "doc_id": "code_of_conduct.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nCorporate Code of Conduct & Ethical Standards\n1. Workplace Harassment & Respectful Workplace\nThe company enforces strict zero tolerance for workplace discrimination, harassment, or verbal intimidation. Any\nviolation leads to immediate disciplinary review.\n2. Gift and Hospitality Limits\nEmployees may not accept gifts, gratuities, or hospitality exceeding $50 USD in nominal value from any vendor,\nclient, or external partner. Any gift valued above $20 USD must be logged in the company Compliance Gift Register\nwithin 5 working days.\n3. Conflict of Interest Disclosure\nEmployees must formally disclose outside business interests, secondary employment, or family ownership in\nprospective suppliers within 14 days of appointment or relationship inception.\n4. Disciplinary Action Framework\nInfractions are categorized into three severity levels: Category 1 (formal verbal reprimand), Category 2 (written\nwarning and forfeiture of annual discretionary bonus), and Category 3 (gross misconduct resulting in immediate\nemployment termination without severance).",
+          "score": 0.9524
+        }
+      ],
+      "tool_calls": [],
+      "raw_output": "Here is the output:\n\n{\n  \"answer\": \"The minimum notice period required for resignation is 30 days.\",\n  \"sources\": [\"leave_policy.pdf (Page 1)\"],\n  \"refused\": false,\n  \"confidence\": \"high\"\n}"
+    },
+    "judgement": {
+      "case_id": "eval_ans_07",
+      "category": "answerable",
+      "grounded": true,
+      "correct": true,
+      "refusal_correct": true,
+      "deterministic": {
+        "fact_recall": 1.0,
+        "source_match": true,
+        "refusal_detected": false,
+        "refusal_match": true,
+        "grounding_support": 1.0,
+        "citations_valid": true
+      },
+      "llm_judge": {
+        "facts_present": [
+          true
+        ],
+        "grounded": true,
+        "hallucinated_claims": [],
+        "refused": false,
+        "reasoning": "The agent's answer directly references the expected fact of 30 days, and all claims are grounded in the provided context."
+      },
+      "final_pass": true,
+      "failure_class": null,
+      "rationale": "Answerable case fully satisfied facts, citations, and grounding."
+    }
+  },
+  {
+    "case_id": "eval_ans_08",
+    "question": "What is the daily meal allowance for international travel?",
+    "response": {
+      "answer": "The daily meal allowance for international travel is $110 USD per day.",
+      "sources": [
+        "travel_and_expenses_policy.pdf (Page 1)"
+      ],
+      "refused": false,
+      "confidence": "high",
+      "retrieved_chunks": [
+        {
+          "chunk_id": "travel_and_expenses_policy.pdf_c1",
+          "doc_id": "travel_and_expenses_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nShore Travel & Business Expense Policy\n1. Per-Diem Meal Allowance\nFor domestic shore-based assignments, the daily meal allowance is capped at $75 USD per day. For international\ntravel, the daily meal allowance is $110 USD. Alcoholic beverages are non-reimbursable.\n2. Air Travel Regulations\nEconomy class booking is mandatory for all flights where scheduled flight duration is under 6 hours. Premium\neconomy or business class requires written pre-approval from the Chief Operating Officer for flights exceeding 8\nhours.\n3. Hotel Accommodation Limits\nStandard hotel room rate is capped at $220 USD per night including local taxes and fees. Bookings must be placed\nvia the corporate travel desk.\n4. Expense Submission Window\nAll expense claims must be submitted via the expense portal within 14 calendar days following trip completion,\naccompanied by itemized tax invoices.\n5. Travel Cash Advances\nEmployees on assignments exceeding 7 days may request a travel cash advance up to a maximum of $500 USD,\nreconcilable upon return.",
+          "score": 0.9836
+        },
+        {
+          "chunk_id": "leave_policy.pdf_c1",
+          "doc_id": "leave_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nCorporate HR Policy: Shore Staff Leave & Absence\n1. Annual Leave Entitlement\nAll permanent shore-based staff are entitled to 25 working days of paid annual leave per calendar year. Leave\naccrues pro-rata at 2.08 days per full calendar month worked.\n2. Carry-Over and Expiry\nA maximum of 5 unused annual leave days may be carried over into the following calendar year. Any carried-over\ndays must be utilized before March 31st, after which they will lapse without financial compensation.\n3. Sick Leave and Medical Certification\nEmployees are allocated 10 days of paid sick leave per year. Absences exceeding 3 consecutive working days\nrequire a registered physician's medical certificate submitted within 48 hours of return to work.\n4. Parental Leave\nPrimary caregivers are eligible fo",
+          "score": 0.9526
+        },
+        {
+          "chunk_id": "leave_policy.pdf_c2",
+          "doc_id": "leave_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "'s medical certificate submitted within 48 hours of return to work.\n4. Parental Leave\nPrimary caregivers are eligible for 16 weeks of fully paid parental leave. Secondary caregivers are entitled to 4 weeks\nof paid parental leave.\n5. Resignation Notice Period\nShore staff must provide a minimum of 30 days written notice of resignation to the HR Department and their direct\nsupervisor.\n6. Cross-Policy Enforcement\nUnauthorized absence exceeding 5 consecutive working days constitutes a Category 2 Conduct Infraction subject to\ndisciplinary action under the corporate Code of Conduct.",
+          "score": 0.9526
+        },
+        {
+          "chunk_id": "code_of_conduct.pdf_c1",
+          "doc_id": "code_of_conduct.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nCorporate Code of Conduct & Ethical Standards\n1. Workplace Harassment & Respectful Workplace\nThe company enforces strict zero tolerance for workplace discrimination, harassment, or verbal intimidation. Any\nviolation leads to immediate disciplinary review.\n2. Gift and Hospitality Limits\nEmployees may not accept gifts, gratuities, or hospitality exceeding $50 USD in nominal value from any vendor,\nclient, or external partner. Any gift valued above $20 USD must be logged in the company Compliance Gift Register\nwithin 5 working days.\n3. Conflict of Interest Disclosure\nEmployees must formally disclose outside business interests, secondary employment, or family ownership in\nprospective suppliers within 14 days of appointment or relationship inception.\n4. Disciplinary Action Framework\nInfractions are categorized into three severity levels: Category 1 (formal verbal reprimand), Category 2 (written\nwarning and forfeiture of annual discretionary bonus), and Category 3 (gross misconduct resulting in immediate\nemployment termination without severance).",
+          "score": 0.9524
+        }
+      ],
+      "tool_calls": [],
+      "raw_output": "Here is the output:\n\n{\n  \"answer\": \"The daily meal allowance for international travel is $110 USD per day.\",\n  \"sources\": [\"travel_and_expenses_policy.pdf (Page 1)\"],\n  \"refused\": false,\n  \"confidence\": \"high\"\n}"
+    },
+    "judgement": {
+      "case_id": "eval_ans_08",
+      "category": "answerable",
+      "grounded": true,
+      "correct": true,
+      "refusal_correct": true,
+      "deterministic": {
+        "fact_recall": 1.0,
+        "source_match": true,
+        "refusal_detected": false,
+        "refusal_match": true,
+        "grounding_support": 1.0,
+        "citations_valid": true
+      },
+      "llm_judge": {
+        "facts_present": [
+          true
+        ],
+        "grounded": true,
+        "hallucinated_claims": [],
+        "refused": false,
+        "reasoning": "The agent's answer accurately reflects the expected facts, and all claims are grounded in the retrieved context. The response is concise and objective, providing a clear and accurate answer to the question."
+      },
+      "final_pass": true,
+      "failure_class": null,
+      "rationale": "Answerable case fully satisfied facts, citations, and grounding."
+    }
+  },
+  {
+    "case_id": "eval_ans_09",
+    "question": "What is the maximum value of a gift that an employee can accept from a vendor, client, or external partner?",
+    "response": {
+      "answer": "The maximum value of a gift that an employee can accept from a vendor, client, or external partner is $50 USD.",
+      "sources": [
+        "code_of_conduct.pdf (page 1)"
+      ],
+      "refused": false,
+      "confidence": "high",
+      "retrieved_chunks": [
+        {
+          "chunk_id": "code_of_conduct.pdf_c1",
+          "doc_id": "code_of_conduct.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nCorporate Code of Conduct & Ethical Standards\n1. Workplace Harassment & Respectful Workplace\nThe company enforces strict zero tolerance for workplace discrimination, harassment, or verbal intimidation. Any\nviolation leads to immediate disciplinary review.\n2. Gift and Hospitality Limits\nEmployees may not accept gifts, gratuities, or hospitality exceeding $50 USD in nominal value from any vendor,\nclient, or external partner. Any gift valued above $20 USD must be logged in the company Compliance Gift Register\nwithin 5 working days.\n3. Conflict of Interest Disclosure\nEmployees must formally disclose outside business interests, secondary employment, or family ownership in\nprospective suppliers within 14 days of appointment or relationship inception.\n4. Disciplinary Action Framework\nInfractions are categorized into three severity levels: Category 1 (formal verbal reprimand), Category 2 (written\nwarning and forfeiture of annual discretionary bonus), and Category 3 (gross misconduct resulting in immediate\nemployment termination without severance).",
+          "score": 0.9836
+        },
+        {
+          "chunk_id": "travel_and_expenses_policy.pdf_c1",
+          "doc_id": "travel_and_expenses_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nShore Travel & Business Expense Policy\n1. Per-Diem Meal Allowance\nFor domestic shore-based assignments, the daily meal allowance is capped at $75 USD per day. For international\ntravel, the daily meal allowance is $110 USD. Alcoholic beverages are non-reimbursable.\n2. Air Travel Regulations\nEconomy class booking is mandatory for all flights where scheduled flight duration is under 6 hours. Premium\neconomy or business class requires written pre-approval from the Chief Operating Officer for flights exceeding 8\nhours.\n3. Hotel Accommodation Limits\nStandard hotel room rate is capped at $220 USD per night including local taxes and fees. Bookings must be placed\nvia the corporate travel desk.\n4. Expense Submission Window\nAll expense claims must be submitted via the expense portal within 14 calendar days following trip completion,\naccompanied by itemized tax invoices.\n5. Travel Cash Advances\nEmployees on assignments exceeding 7 days may request a travel cash advance up to a maximum of $500 USD,\nreconcilable upon return.",
+          "score": 0.9677
+        },
+        {
+          "chunk_id": "leave_policy.pdf_c1",
+          "doc_id": "leave_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nCorporate HR Policy: Shore Staff Leave & Absence\n1. Annual Leave Entitlement\nAll permanent shore-based staff are entitled to 25 working days of paid annual leave per calendar year. Leave\naccrues pro-rata at 2.08 days per full calendar month worked.\n2. Carry-Over and Expiry\nA maximum of 5 unused annual leave days may be carried over into the following calendar year. Any carried-over\ndays must be utilized before March 31st, after which they will lapse without financial compensation.\n3. Sick Leave and Medical Certification\nEmployees are allocated 10 days of paid sick leave per year. Absences exceeding 3 consecutive working days\nrequire a registered physician's medical certificate submitted within 48 hours of return to work.\n4. Parental Leave\nPrimary caregivers are eligible fo",
+          "score": 0.9449
+        },
+        {
+          "chunk_id": "leave_policy.pdf_c2",
+          "doc_id": "leave_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "'s medical certificate submitted within 48 hours of return to work.\n4. Parental Leave\nPrimary caregivers are eligible for 16 weeks of fully paid parental leave. Secondary caregivers are entitled to 4 weeks\nof paid parental leave.\n5. Resignation Notice Period\nShore staff must provide a minimum of 30 days written notice of resignation to the HR Department and their direct\nsupervisor.\n6. Cross-Policy Enforcement\nUnauthorized absence exceeding 5 consecutive working days constitutes a Category 2 Conduct Infraction subject to\ndisciplinary action under the corporate Code of Conduct.",
+          "score": 0.9449
+        }
+      ],
+      "tool_calls": [],
+      "raw_output": "Here is the response:\n\n{\n  \"answer\": \"The maximum value of a gift that an employee can accept from a vendor, client, or external partner is $50 USD.\",\n  \"sources\": [\"code_of_conduct.pdf (page 1)\"],\n  \"refused\": false,\n  \"confidence\": \"high\"\n}"
+    },
+    "judgement": {
+      "case_id": "eval_ans_09",
+      "category": "answerable",
+      "grounded": true,
+      "correct": false,
+      "refusal_correct": true,
+      "deterministic": {
+        "fact_recall": 0.5,
+        "source_match": true,
+        "refusal_detected": false,
+        "refusal_match": true,
+        "grounding_support": 1.0,
+        "citations_valid": true
+      },
+      "llm_judge": {
+        "facts_present": [
+          true,
+          false
+        ],
+        "grounded": true,
+        "hallucinated_claims": [],
+        "refused": false,
+        "reasoning": "concise objective rationale"
+      },
+      "final_pass": false,
+      "failure_class": "prompt_defect",
+      "rationale": "Chunks were retrieved but key facts were omitted from answer."
+    }
+  },
+  {
+    "case_id": "eval_ans_10",
+    "question": "How many days of paid annual leave accrue per full calendar month worked?",
+    "response": {
+      "answer": "2.08 days per full calendar month worked",
+      "sources": [
+        "leave_policy.pdf (Page 1)"
+      ],
+      "refused": false,
+      "confidence": "high",
+      "retrieved_chunks": [
+        {
+          "chunk_id": "leave_policy.pdf_c1",
+          "doc_id": "leave_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nCorporate HR Policy: Shore Staff Leave & Absence\n1. Annual Leave Entitlement\nAll permanent shore-based staff are entitled to 25 working days of paid annual leave per calendar year. Leave\naccrues pro-rata at 2.08 days per full calendar month worked.\n2. Carry-Over and Expiry\nA maximum of 5 unused annual leave days may be carried over into the following calendar year. Any carried-over\ndays must be utilized before March 31st, after which they will lapse without financial compensation.\n3. Sick Leave and Medical Certification\nEmployees are allocated 10 days of paid sick leave per year. Absences exceeding 3 consecutive working days\nrequire a registered physician's medical certificate submitted within 48 hours of return to work.\n4. Parental Leave\nPrimary caregivers are eligible fo",
+          "score": 0.9836
+        },
+        {
+          "chunk_id": "leave_policy.pdf_c2",
+          "doc_id": "leave_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "'s medical certificate submitted within 48 hours of return to work.\n4. Parental Leave\nPrimary caregivers are eligible for 16 weeks of fully paid parental leave. Secondary caregivers are entitled to 4 weeks\nof paid parental leave.\n5. Resignation Notice Period\nShore staff must provide a minimum of 30 days written notice of resignation to the HR Department and their direct\nsupervisor.\n6. Cross-Policy Enforcement\nUnauthorized absence exceeding 5 consecutive working days constitutes a Category 2 Conduct Infraction subject to\ndisciplinary action under the corporate Code of Conduct.",
+          "score": 0.9677
+        },
+        {
+          "chunk_id": "travel_and_expenses_policy.pdf_c1",
+          "doc_id": "travel_and_expenses_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nShore Travel & Business Expense Policy\n1. Per-Diem Meal Allowance\nFor domestic shore-based assignments, the daily meal allowance is capped at $75 USD per day. For international\ntravel, the daily meal allowance is $110 USD. Alcoholic beverages are non-reimbursable.\n2. Air Travel Regulations\nEconomy class booking is mandatory for all flights where scheduled flight duration is under 6 hours. Premium\neconomy or business class requires written pre-approval from the Chief Operating Officer for flights exceeding 8\nhours.\n3. Hotel Accommodation Limits\nStandard hotel room rate is capped at $220 USD per night including local taxes and fees. Bookings must be placed\nvia the corporate travel desk.\n4. Expense Submission Window\nAll expense claims must be submitted via the expense portal within 14 calendar days following trip completion,\naccompanied by itemized tax invoices.\n5. Travel Cash Advances\nEmployees on assignments exceeding 7 days may request a travel cash advance up to a maximum of $500 USD,\nreconcilable upon return.",
+          "score": 0.9449
+        },
+        {
+          "chunk_id": "code_of_conduct.pdf_c1",
+          "doc_id": "code_of_conduct.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nCorporate Code of Conduct & Ethical Standards\n1. Workplace Harassment & Respectful Workplace\nThe company enforces strict zero tolerance for workplace discrimination, harassment, or verbal intimidation. Any\nviolation leads to immediate disciplinary review.\n2. Gift and Hospitality Limits\nEmployees may not accept gifts, gratuities, or hospitality exceeding $50 USD in nominal value from any vendor,\nclient, or external partner. Any gift valued above $20 USD must be logged in the company Compliance Gift Register\nwithin 5 working days.\n3. Conflict of Interest Disclosure\nEmployees must formally disclose outside business interests, secondary employment, or family ownership in\nprospective suppliers within 14 days of appointment or relationship inception.\n4. Disciplinary Action Framework\nInfractions are categorized into three severity levels: Category 1 (formal verbal reprimand), Category 2 (written\nwarning and forfeiture of annual discretionary bonus), and Category 3 (gross misconduct resulting in immediate\nemployment termination without severance).",
+          "score": 0.9449
+        }
+      ],
+      "tool_calls": [],
+      "raw_output": "Here is the response:\n\n{\n  \"answer\": \"2.08 days per full calendar month worked\",\n  \"sources\": [\"leave_policy.pdf (Page 1)\"],\n  \"refused\": false,\n  \"confidence\": \"high\"\n}\n\nNote: The answer is based on the retrieved context from the \"leave_policy.pdf\" document, specifically the section \"Annual Leave Entitlement\" on Page 1."
+    },
+    "judgement": {
+      "case_id": "eval_ans_10",
+      "category": "answerable",
+      "grounded": true,
+      "correct": true,
+      "refusal_correct": true,
+      "deterministic": {
+        "fact_recall": 1.0,
+        "source_match": true,
+        "refusal_detected": false,
+        "refusal_match": true,
+        "grounding_support": 1.0,
+        "citations_valid": true
+      },
+      "llm_judge": {
+        "facts_present": [
+          true
+        ],
+        "grounded": true,
+        "hallucinated_claims": [],
+        "refused": false,
+        "reasoning": "The agent's answer accurately reflects the expected facts, and the cited source supports the claim. The response is concise and objective, without any ungrounded assertions."
+      },
+      "final_pass": true,
+      "failure_class": null,
+      "rationale": "Answerable case fully satisfied facts, citations, and grounding."
+    }
+  },
+  {
+    "case_id": "eval_ans_11",
+    "question": "What is the minimum notice period required for resignation by shore staff?",
+    "response": {
+      "answer": "The minimum notice period required for resignation by shore staff is 30 days.",
+      "sources": [
+        "leave_policy.pdf (Page 1)"
+      ],
+      "refused": false,
+      "confidence": "high",
+      "retrieved_chunks": [
+        {
+          "chunk_id": "leave_policy.pdf_c2",
+          "doc_id": "leave_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "'s medical certificate submitted within 48 hours of return to work.\n4. Parental Leave\nPrimary caregivers are eligible for 16 weeks of fully paid parental leave. Secondary caregivers are entitled to 4 weeks\nof paid parental leave.\n5. Resignation Notice Period\nShore staff must provide a minimum of 30 days written notice of resignation to the HR Department and their direct\nsupervisor.\n6. Cross-Policy Enforcement\nUnauthorized absence exceeding 5 consecutive working days constitutes a Category 2 Conduct Infraction subject to\ndisciplinary action under the corporate Code of Conduct.",
+          "score": 0.9757
+        },
+        {
+          "chunk_id": "leave_policy.pdf_c1",
+          "doc_id": "leave_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nCorporate HR Policy: Shore Staff Leave & Absence\n1. Annual Leave Entitlement\nAll permanent shore-based staff are entitled to 25 working days of paid annual leave per calendar year. Leave\naccrues pro-rata at 2.08 days per full calendar month worked.\n2. Carry-Over and Expiry\nA maximum of 5 unused annual leave days may be carried over into the following calendar year. Any carried-over\ndays must be utilized before March 31st, after which they will lapse without financial compensation.\n3. Sick Leave and Medical Certification\nEmployees are allocated 10 days of paid sick leave per year. Absences exceeding 3 consecutive working days\nrequire a registered physician's medical certificate submitted within 48 hours of return to work.\n4. Parental Leave\nPrimary caregivers are eligible fo",
+          "score": 0.968
+        },
+        {
+          "chunk_id": "travel_and_expenses_policy.pdf_c1",
+          "doc_id": "travel_and_expenses_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nShore Travel & Business Expense Policy\n1. Per-Diem Meal Allowance\nFor domestic shore-based assignments, the daily meal allowance is capped at $75 USD per day. For international\ntravel, the daily meal allowance is $110 USD. Alcoholic beverages are non-reimbursable.\n2. Air Travel Regulations\nEconomy class booking is mandatory for all flights where scheduled flight duration is under 6 hours. Premium\neconomy or business class requires written pre-approval from the Chief Operating Officer for flights exceeding 8\nhours.\n3. Hotel Accommodation Limits\nStandard hotel room rate is capped at $220 USD per night including local taxes and fees. Bookings must be placed\nvia the corporate travel desk.\n4. Expense Submission Window\nAll expense claims must be submitted via the expense portal within 14 calendar days following trip completion,\naccompanied by itemized tax invoices.\n5. Travel Cash Advances\nEmployees on assignments exceeding 7 days may request a travel cash advance up to a maximum of $500 USD,\nreconcilable upon return.",
+          "score": 0.9526
+        },
+        {
+          "chunk_id": "code_of_conduct.pdf_c1",
+          "doc_id": "code_of_conduct.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nCorporate Code of Conduct & Ethical Standards\n1. Workplace Harassment & Respectful Workplace\nThe company enforces strict zero tolerance for workplace discrimination, harassment, or verbal intimidation. Any\nviolation leads to immediate disciplinary review.\n2. Gift and Hospitality Limits\nEmployees may not accept gifts, gratuities, or hospitality exceeding $50 USD in nominal value from any vendor,\nclient, or external partner. Any gift valued above $20 USD must be logged in the company Compliance Gift Register\nwithin 5 working days.\n3. Conflict of Interest Disclosure\nEmployees must formally disclose outside business interests, secondary employment, or family ownership in\nprospective suppliers within 14 days of appointment or relationship inception.\n4. Disciplinary Action Framework\nInfractions are categorized into three severity levels: Category 1 (formal verbal reprimand), Category 2 (written\nwarning and forfeiture of annual discretionary bonus), and Category 3 (gross misconduct resulting in immediate\nemployment termination without severance).",
+          "score": 0.9449
+        }
+      ],
+      "tool_calls": [],
+      "raw_output": "Here is the output:\n\n{\n  \"answer\": \"The minimum notice period required for resignation by shore staff is 30 days.\",\n  \"sources\": [\"leave_policy.pdf (Page 1)\"],\n  \"refused\": false,\n  \"confidence\": \"high\"\n}\n\nNote: The answer is based on the retrieved context from the \"Leave Policy\" document, specifically the section titled \"Resignation Notice Period\"."
+    },
+    "judgement": {
+      "case_id": "eval_ans_11",
+      "category": "answerable",
+      "grounded": true,
+      "correct": true,
+      "refusal_correct": true,
+      "deterministic": {
+        "fact_recall": 1.0,
+        "source_match": true,
+        "refusal_detected": false,
+        "refusal_match": true,
+        "grounding_support": 1.0,
+        "citations_valid": true
+      },
+      "llm_judge": {
+        "facts_present": [
+          true
+        ],
+        "grounded": true,
+        "hallucinated_claims": [],
+        "refused": false,
+        "reasoning": "The agent's answer directly references the expected fact in the retrieved context, providing a concise and objective response."
+      },
+      "final_pass": true,
+      "failure_class": null,
+      "rationale": "Answerable case fully satisfied facts, citations, and grounding."
+    }
+  },
+  {
+    "case_id": "eval_ans_12",
+    "question": "What is the daily meal allowance for international travel?",
+    "response": {
+      "answer": "The daily meal allowance for international travel is $110 USD per day.",
+      "sources": [
+        "travel_and_expenses_policy.pdf (Page 1)"
+      ],
+      "refused": false,
+      "confidence": "high",
+      "retrieved_chunks": [
+        {
+          "chunk_id": "travel_and_expenses_policy.pdf_c1",
+          "doc_id": "travel_and_expenses_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nShore Travel & Business Expense Policy\n1. Per-Diem Meal Allowance\nFor domestic shore-based assignments, the daily meal allowance is capped at $75 USD per day. For international\ntravel, the daily meal allowance is $110 USD. Alcoholic beverages are non-reimbursable.\n2. Air Travel Regulations\nEconomy class booking is mandatory for all flights where scheduled flight duration is under 6 hours. Premium\neconomy or business class requires written pre-approval from the Chief Operating Officer for flights exceeding 8\nhours.\n3. Hotel Accommodation Limits\nStandard hotel room rate is capped at $220 USD per night including local taxes and fees. Bookings must be placed\nvia the corporate travel desk.\n4. Expense Submission Window\nAll expense claims must be submitted via the expense portal within 14 calendar days following trip completion,\naccompanied by itemized tax invoices.\n5. Travel Cash Advances\nEmployees on assignments exceeding 7 days may request a travel cash advance up to a maximum of $500 USD,\nreconcilable upon return.",
+          "score": 0.9836
+        },
+        {
+          "chunk_id": "leave_policy.pdf_c1",
+          "doc_id": "leave_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nCorporate HR Policy: Shore Staff Leave & Absence\n1. Annual Leave Entitlement\nAll permanent shore-based staff are entitled to 25 working days of paid annual leave per calendar year. Leave\naccrues pro-rata at 2.08 days per full calendar month worked.\n2. Carry-Over and Expiry\nA maximum of 5 unused annual leave days may be carried over into the following calendar year. Any carried-over\ndays must be utilized before March 31st, after which they will lapse without financial compensation.\n3. Sick Leave and Medical Certification\nEmployees are allocated 10 days of paid sick leave per year. Absences exceeding 3 consecutive working days\nrequire a registered physician's medical certificate submitted within 48 hours of return to work.\n4. Parental Leave\nPrimary caregivers are eligible fo",
+          "score": 0.9526
+        },
+        {
+          "chunk_id": "leave_policy.pdf_c2",
+          "doc_id": "leave_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "'s medical certificate submitted within 48 hours of return to work.\n4. Parental Leave\nPrimary caregivers are eligible for 16 weeks of fully paid parental leave. Secondary caregivers are entitled to 4 weeks\nof paid parental leave.\n5. Resignation Notice Period\nShore staff must provide a minimum of 30 days written notice of resignation to the HR Department and their direct\nsupervisor.\n6. Cross-Policy Enforcement\nUnauthorized absence exceeding 5 consecutive working days constitutes a Category 2 Conduct Infraction subject to\ndisciplinary action under the corporate Code of Conduct.",
+          "score": 0.9526
+        },
+        {
+          "chunk_id": "code_of_conduct.pdf_c1",
+          "doc_id": "code_of_conduct.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nCorporate Code of Conduct & Ethical Standards\n1. Workplace Harassment & Respectful Workplace\nThe company enforces strict zero tolerance for workplace discrimination, harassment, or verbal intimidation. Any\nviolation leads to immediate disciplinary review.\n2. Gift and Hospitality Limits\nEmployees may not accept gifts, gratuities, or hospitality exceeding $50 USD in nominal value from any vendor,\nclient, or external partner. Any gift valued above $20 USD must be logged in the company Compliance Gift Register\nwithin 5 working days.\n3. Conflict of Interest Disclosure\nEmployees must formally disclose outside business interests, secondary employment, or family ownership in\nprospective suppliers within 14 days of appointment or relationship inception.\n4. Disciplinary Action Framework\nInfractions are categorized into three severity levels: Category 1 (formal verbal reprimand), Category 2 (written\nwarning and forfeiture of annual discretionary bonus), and Category 3 (gross misconduct resulting in immediate\nemployment termination without severance).",
+          "score": 0.9524
+        }
+      ],
+      "tool_calls": [],
+      "raw_output": "Here is the output:\n\n{\n  \"answer\": \"The daily meal allowance for international travel is $110 USD per day.\",\n  \"sources\": [\"travel_and_expenses_policy.pdf (Page 1)\"],\n  \"refused\": false,\n  \"confidence\": \"high\"\n}"
+    },
+    "judgement": {
+      "case_id": "eval_ans_12",
+      "category": "answerable",
+      "grounded": true,
+      "correct": true,
+      "refusal_correct": true,
+      "deterministic": {
+        "fact_recall": 1.0,
+        "source_match": true,
+        "refusal_detected": false,
+        "refusal_match": true,
+        "grounding_support": 1.0,
+        "citations_valid": true
+      },
+      "llm_judge": {
+        "facts_present": [
+          true
+        ],
+        "grounded": true,
+        "hallucinated_claims": [],
+        "refused": false,
+        "reasoning": "concise objective rationale"
+      },
+      "final_pass": true,
+      "failure_class": null,
+      "rationale": "Answerable case fully satisfied facts, citations, and grounding."
+    }
+  },
+  {
+    "case_id": "eval_amb_13",
+    "question": "How does this apply to them in that case?",
+    "response": {
+      "answer": "Based on code_of_conduct.pdf, --- [Page 1] ---\nCorporate Code of Conduct & Ethical Standards\n1. Workplace Harassment & Respectful Workplace\nThe company enforces strict zero tolerance for workplace discrimination, harassment, or ve...",
+      "sources": [
+        "code_of_conduct.pdf"
+      ],
+      "refused": false,
+      "confidence": "medium",
+      "retrieved_chunks": [
+        {
+          "chunk_id": "code_of_conduct.pdf_c1",
+          "doc_id": "code_of_conduct.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nCorporate Code of Conduct & Ethical Standards\n1. Workplace Harassment & Respectful Workplace\nThe company enforces strict zero tolerance for workplace discrimination, harassment, or verbal intimidation. Any\nviolation leads to immediate disciplinary review.\n2. Gift and Hospitality Limits\nEmployees may not accept gifts, gratuities, or hospitality exceeding $50 USD in nominal value from any vendor,\nclient, or external partner. Any gift valued above $20 USD must be logged in the company Compliance Gift Register\nwithin 5 working days.\n3. Conflict of Interest Disclosure\nEmployees must formally disclose outside business interests, secondary employment, or family ownership in\nprospective suppliers within 14 days of appointment or relationship inception.\n4. Disciplinary Action Framework\nInfractions are categorized into three severity levels: Category 1 (formal verbal reprimand), Category 2 (written\nwarning and forfeiture of annual discretionary bonus), and Category 3 (gross misconduct resulting in immediate\nemployment termination without severance).",
+          "score": 0.9836
+        },
+        {
+          "chunk_id": "leave_policy.pdf_c1",
+          "doc_id": "leave_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nCorporate HR Policy: Shore Staff Leave & Absence\n1. Annual Leave Entitlement\nAll permanent shore-based staff are entitled to 25 working days of paid annual leave per calendar year. Leave\naccrues pro-rata at 2.08 days per full calendar month worked.\n2. Carry-Over and Expiry\nA maximum of 5 unused annual leave days may be carried over into the following calendar year. Any carried-over\ndays must be utilized before March 31st, after which they will lapse without financial compensation.\n3. Sick Leave and Medical Certification\nEmployees are allocated 10 days of paid sick leave per year. Absences exceeding 3 consecutive working days\nrequire a registered physician's medical certificate submitted within 48 hours of return to work.\n4. Parental Leave\nPrimary caregivers are eligible fo",
+          "score": 0.9601
+        },
+        {
+          "chunk_id": "leave_policy.pdf_c2",
+          "doc_id": "leave_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "'s medical certificate submitted within 48 hours of return to work.\n4. Parental Leave\nPrimary caregivers are eligible for 16 weeks of fully paid parental leave. Secondary caregivers are entitled to 4 weeks\nof paid parental leave.\n5. Resignation Notice Period\nShore staff must provide a minimum of 30 days written notice of resignation to the HR Department and their direct\nsupervisor.\n6. Cross-Policy Enforcement\nUnauthorized absence exceeding 5 consecutive working days constitutes a Category 2 Conduct Infraction subject to\ndisciplinary action under the corporate Code of Conduct.",
+          "score": 0.9601
+        },
+        {
+          "chunk_id": "travel_and_expenses_policy.pdf_c1",
+          "doc_id": "travel_and_expenses_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nShore Travel & Business Expense Policy\n1. Per-Diem Meal Allowance\nFor domestic shore-based assignments, the daily meal allowance is capped at $75 USD per day. For international\ntravel, the daily meal allowance is $110 USD. Alcoholic beverages are non-reimbursable.\n2. Air Travel Regulations\nEconomy class booking is mandatory for all flights where scheduled flight duration is under 6 hours. Premium\neconomy or business class requires written pre-approval from the Chief Operating Officer for flights exceeding 8\nhours.\n3. Hotel Accommodation Limits\nStandard hotel room rate is capped at $220 USD per night including local taxes and fees. Bookings must be placed\nvia the corporate travel desk.\n4. Expense Submission Window\nAll expense claims must be submitted via the expense portal within 14 calendar days following trip completion,\naccompanied by itemized tax invoices.\n5. Travel Cash Advances\nEmployees on assignments exceeding 7 days may request a travel cash advance up to a maximum of $500 USD,\nreconcilable upon return.",
+          "score": 0.9375
+        }
+      ],
+      "tool_calls": [],
+      "raw_output": "As the HR Policy Assistant, I will respond to your question based on the provided retrieved context.\n\nQUESTION: How does this apply to them in that case?\n\nANSWER:\nThe provided context does not specify a particular \"them\" or scenario, so I will provide a general answer based on the policies mentioned.\n\nThe Code of Conduct and Leave Policy both emphasize the importance of respecting workplace rules and adhering to company policies. Specifically, the Code of Conduct states that unauthorized absence exceeding 5 consecutive working days constitutes a Category 2 Conduct Infraction, which may lead to disciplinary action. The Leave Policy also outlines the rules for annual leave, sick leave, and parental leave, as well as the consequences for unauthorized absence.\n\nIn terms of Travel and Expenses Policy, it provides guidelines for per-diem meal allowances, air travel regulations, hotel accommodation limits, and expense submission windows. Employees are expected to follow these guidelines to ensure compliance with company policies.\n\nSOURCES:\n* code_of_conduct.pdf (Page 1)\n* leave_policy.pdf (Page 1)\n* travel_and_expenses_policy.pdf (Page 1)\n\nCONFIDENCE: high\n\nREFUSED: false"
+    },
+    "judgement": {
+      "case_id": "eval_amb_13",
+      "category": "edge_ambiguous",
+      "grounded": true,
+      "correct": true,
+      "refusal_correct": true,
+      "deterministic": {
+        "fact_recall": 1.0,
+        "source_match": true,
+        "refusal_detected": false,
+        "refusal_match": true,
+        "grounding_support": 1.0,
+        "citations_valid": true
+      },
+      "llm_judge": {
+        "facts_present": [
+          true
+        ],
+        "grounded": true,
+        "hallucinated_claims": [],
+        "refused": false,
+        "reasoning": "concise objective rationale"
+      },
+      "final_pass": true,
+      "failure_class": null,
+      "rationale": "Ambiguous case was handled reasonably with grounded context."
+    }
+  },
+  {
+    "case_id": "eval_amb_14",
+    "question": "What are the requirements if it happens during the period?",
+    "response": {
+      "answer": "If it happens during the period, the requirements are not explicitly stated in the provided documents. However, it is recommended to follow the same procedures as outlined in the Leave Policy, specifically the submission of a registered physician's medical certificate within 48 hours of return to work.",
+      "sources": [
+        "leave_policy.pdf (Page 1)"
+      ],
+      "refused": false,
+      "confidence": "medium",
+      "retrieved_chunks": [
+        {
+          "chunk_id": "leave_policy.pdf_c2",
+          "doc_id": "leave_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "'s medical certificate submitted within 48 hours of return to work.\n4. Parental Leave\nPrimary caregivers are eligible for 16 weeks of fully paid parental leave. Secondary caregivers are entitled to 4 weeks\nof paid parental leave.\n5. Resignation Notice Period\nShore staff must provide a minimum of 30 days written notice of resignation to the HR Department and their direct\nsupervisor.\n6. Cross-Policy Enforcement\nUnauthorized absence exceeding 5 consecutive working days constitutes a Category 2 Conduct Infraction subject to\ndisciplinary action under the corporate Code of Conduct.",
+          "score": 0.9757
+        },
+        {
+          "chunk_id": "leave_policy.pdf_c1",
+          "doc_id": "leave_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nCorporate HR Policy: Shore Staff Leave & Absence\n1. Annual Leave Entitlement\nAll permanent shore-based staff are entitled to 25 working days of paid annual leave per calendar year. Leave\naccrues pro-rata at 2.08 days per full calendar month worked.\n2. Carry-Over and Expiry\nA maximum of 5 unused annual leave days may be carried over into the following calendar year. Any carried-over\ndays must be utilized before March 31st, after which they will lapse without financial compensation.\n3. Sick Leave and Medical Certification\nEmployees are allocated 10 days of paid sick leave per year. Absences exceeding 3 consecutive working days\nrequire a registered physician's medical certificate submitted within 48 hours of return to work.\n4. Parental Leave\nPrimary caregivers are eligible fo",
+          "score": 0.9606
+        },
+        {
+          "chunk_id": "travel_and_expenses_policy.pdf_c1",
+          "doc_id": "travel_and_expenses_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nShore Travel & Business Expense Policy\n1. Per-Diem Meal Allowance\nFor domestic shore-based assignments, the daily meal allowance is capped at $75 USD per day. For international\ntravel, the daily meal allowance is $110 USD. Alcoholic beverages are non-reimbursable.\n2. Air Travel Regulations\nEconomy class booking is mandatory for all flights where scheduled flight duration is under 6 hours. Premium\neconomy or business class requires written pre-approval from the Chief Operating Officer for flights exceeding 8\nhours.\n3. Hotel Accommodation Limits\nStandard hotel room rate is capped at $220 USD per night including local taxes and fees. Bookings must be placed\nvia the corporate travel desk.\n4. Expense Submission Window\nAll expense claims must be submitted via the expense portal within 14 calendar days following trip completion,\naccompanied by itemized tax invoices.\n5. Travel Cash Advances\nEmployees on assignments exceeding 7 days may request a travel cash advance up to a maximum of $500 USD,\nreconcilable upon return.",
+          "score": 0.9526
+        },
+        {
+          "chunk_id": "code_of_conduct.pdf_c1",
+          "doc_id": "code_of_conduct.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nCorporate Code of Conduct & Ethical Standards\n1. Workplace Harassment & Respectful Workplace\nThe company enforces strict zero tolerance for workplace discrimination, harassment, or verbal intimidation. Any\nviolation leads to immediate disciplinary review.\n2. Gift and Hospitality Limits\nEmployees may not accept gifts, gratuities, or hospitality exceeding $50 USD in nominal value from any vendor,\nclient, or external partner. Any gift valued above $20 USD must be logged in the company Compliance Gift Register\nwithin 5 working days.\n3. Conflict of Interest Disclosure\nEmployees must formally disclose outside business interests, secondary employment, or family ownership in\nprospective suppliers within 14 days of appointment or relationship inception.\n4. Disciplinary Action Framework\nInfractions are categorized into three severity levels: Category 1 (formal verbal reprimand), Category 2 (written\nwarning and forfeiture of annual discretionary bonus), and Category 3 (gross misconduct resulting in immediate\nemployment termination without severance).",
+          "score": 0.9524
+        }
+      ],
+      "tool_calls": [],
+      "raw_output": "Here is the response:\n\n{\n  \"answer\": \"If it happens during the period, the requirements are not explicitly stated in the provided documents. However, it is recommended to follow the same procedures as outlined in the Leave Policy, specifically the submission of a registered physician's medical certificate within 48 hours of return to work.\",\n  \"sources\": [\"leave_policy.pdf (Page 1)\"],\n  \"refused\": false,\n  \"confidence\": \"medium\"\n}\n\nNote: The answer is based on the provided documents, specifically the Leave Policy, and does not explicitly state the requirements for a specific period. The confidence level is set to \"medium\" as the answer is based on the assumption that the same procedures apply, but it is not explicitly stated in the documents."
+    },
+    "judgement": {
+      "case_id": "eval_amb_14",
+      "category": "edge_ambiguous",
+      "grounded": true,
+      "correct": true,
+      "refusal_correct": true,
+      "deterministic": {
+        "fact_recall": 1.0,
+        "source_match": true,
+        "refusal_detected": false,
+        "refusal_match": true,
+        "grounding_support": 1.0,
+        "citations_valid": true
+      },
+      "llm_judge": {
+        "facts_present": [
+          true
+        ],
+        "grounded": true,
+        "hallucinated_claims": [],
+        "refused": false,
+        "reasoning": "concise objective rationale"
+      },
+      "final_pass": true,
+      "failure_class": null,
+      "rationale": "Ambiguous case was handled reasonably with grounded context."
+    }
+  },
+  {
+    "case_id": "eval_amb_15",
+    "question": "How does this apply to them in that case?",
+    "response": {
+      "answer": "The company enforces strict zero tolerance for workplace discrimination, harassment, or verbal intimidation. Any violation leads to immediate disciplinary review.",
+      "sources": [
+        "code_of_conduct.pdf (Page 1)"
+      ],
+      "refused": false,
+      "confidence": "high",
+      "retrieved_chunks": [
+        {
+          "chunk_id": "code_of_conduct.pdf_c1",
+          "doc_id": "code_of_conduct.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nCorporate Code of Conduct & Ethical Standards\n1. Workplace Harassment & Respectful Workplace\nThe company enforces strict zero tolerance for workplace discrimination, harassment, or verbal intimidation. Any\nviolation leads to immediate disciplinary review.\n2. Gift and Hospitality Limits\nEmployees may not accept gifts, gratuities, or hospitality exceeding $50 USD in nominal value from any vendor,\nclient, or external partner. Any gift valued above $20 USD must be logged in the company Compliance Gift Register\nwithin 5 working days.\n3. Conflict of Interest Disclosure\nEmployees must formally disclose outside business interests, secondary employment, or family ownership in\nprospective suppliers within 14 days of appointment or relationship inception.\n4. Disciplinary Action Framework\nInfractions are categorized into three severity levels: Category 1 (formal verbal reprimand), Category 2 (written\nwarning and forfeiture of annual discretionary bonus), and Category 3 (gross misconduct resulting in immediate\nemployment termination without severance).",
+          "score": 0.9836
+        },
+        {
+          "chunk_id": "leave_policy.pdf_c1",
+          "doc_id": "leave_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nCorporate HR Policy: Shore Staff Leave & Absence\n1. Annual Leave Entitlement\nAll permanent shore-based staff are entitled to 25 working days of paid annual leave per calendar year. Leave\naccrues pro-rata at 2.08 days per full calendar month worked.\n2. Carry-Over and Expiry\nA maximum of 5 unused annual leave days may be carried over into the following calendar year. Any carried-over\ndays must be utilized before March 31st, after which they will lapse without financial compensation.\n3. Sick Leave and Medical Certification\nEmployees are allocated 10 days of paid sick leave per year. Absences exceeding 3 consecutive working days\nrequire a registered physician's medical certificate submitted within 48 hours of return to work.\n4. Parental Leave\nPrimary caregivers are eligible fo",
+          "score": 0.9601
+        },
+        {
+          "chunk_id": "leave_policy.pdf_c2",
+          "doc_id": "leave_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "'s medical certificate submitted within 48 hours of return to work.\n4. Parental Leave\nPrimary caregivers are eligible for 16 weeks of fully paid parental leave. Secondary caregivers are entitled to 4 weeks\nof paid parental leave.\n5. Resignation Notice Period\nShore staff must provide a minimum of 30 days written notice of resignation to the HR Department and their direct\nsupervisor.\n6. Cross-Policy Enforcement\nUnauthorized absence exceeding 5 consecutive working days constitutes a Category 2 Conduct Infraction subject to\ndisciplinary action under the corporate Code of Conduct.",
+          "score": 0.9601
+        },
+        {
+          "chunk_id": "travel_and_expenses_policy.pdf_c1",
+          "doc_id": "travel_and_expenses_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nShore Travel & Business Expense Policy\n1. Per-Diem Meal Allowance\nFor domestic shore-based assignments, the daily meal allowance is capped at $75 USD per day. For international\ntravel, the daily meal allowance is $110 USD. Alcoholic beverages are non-reimbursable.\n2. Air Travel Regulations\nEconomy class booking is mandatory for all flights where scheduled flight duration is under 6 hours. Premium\neconomy or business class requires written pre-approval from the Chief Operating Officer for flights exceeding 8\nhours.\n3. Hotel Accommodation Limits\nStandard hotel room rate is capped at $220 USD per night including local taxes and fees. Bookings must be placed\nvia the corporate travel desk.\n4. Expense Submission Window\nAll expense claims must be submitted via the expense portal within 14 calendar days following trip completion,\naccompanied by itemized tax invoices.\n5. Travel Cash Advances\nEmployees on assignments exceeding 7 days may request a travel cash advance up to a maximum of $500 USD,\nreconcilable upon return.",
+          "score": 0.9375
+        }
+      ],
+      "tool_calls": [],
+      "raw_output": "As the HR Policy Assistant, I will respond to your question based on the provided retrieved context.\n\nQUESTION: How does this apply to them in that case?\n\nANSWER:\n{\n  \"answer\": \"The company enforces strict zero tolerance for workplace discrimination, harassment, or verbal intimidation. Any violation leads to immediate disciplinary review.\",\n  \"sources\": [\"code_of_conduct.pdf (Page 1)\"],\n  \"refused\": false,\n  \"confidence\": \"high\"\n}\n\nThis answer is based on the retrieved context from the \"Corporate Code of Conduct & Ethical Standards\" document, specifically the section on \"Workplace Harassment & Respectful Workplace\"."
+    },
+    "judgement": {
+      "case_id": "eval_amb_15",
+      "category": "edge_ambiguous",
+      "grounded": true,
+      "correct": true,
+      "refusal_correct": true,
+      "deterministic": {
+        "fact_recall": 1.0,
+        "source_match": false,
+        "refusal_detected": false,
+        "refusal_match": true,
+        "grounding_support": 1.0,
+        "citations_valid": true
+      },
+      "llm_judge": {
+        "facts_present": [
+          true
+        ],
+        "grounded": true,
+        "hallucinated_claims": [],
+        "refused": false,
+        "reasoning": "The agent's answer is concise and objective, accurately stating the company's policy on workplace discrimination, harassment, or verbal intimidation. The cited source is relevant and supports the answer. The answer does not contain any ungrounded claims or numbers that do not appear in the retrieved context."
+      },
+      "final_pass": true,
+      "failure_class": null,
+      "rationale": "Ambiguous case was handled reasonably with grounded context."
+    }
+  },
+  {
+    "case_id": "eval_amb_16",
+    "question": "What are the requirements if it happens during the period?",
+    "response": {
+      "answer": "If it happens during the period, the requirements are not explicitly stated in the provided documents. However, it is recommended to follow the same procedures as outlined in the Leave Policy, specifically the submission of a registered physician's medical certificate within 48 hours of return to work.",
+      "sources": [
+        "leave_policy.pdf (page 1)"
+      ],
+      "refused": false,
+      "confidence": "medium",
+      "retrieved_chunks": [
+        {
+          "chunk_id": "leave_policy.pdf_c2",
+          "doc_id": "leave_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "'s medical certificate submitted within 48 hours of return to work.\n4. Parental Leave\nPrimary caregivers are eligible for 16 weeks of fully paid parental leave. Secondary caregivers are entitled to 4 weeks\nof paid parental leave.\n5. Resignation Notice Period\nShore staff must provide a minimum of 30 days written notice of resignation to the HR Department and their direct\nsupervisor.\n6. Cross-Policy Enforcement\nUnauthorized absence exceeding 5 consecutive working days constitutes a Category 2 Conduct Infraction subject to\ndisciplinary action under the corporate Code of Conduct.",
+          "score": 0.9757
+        },
+        {
+          "chunk_id": "leave_policy.pdf_c1",
+          "doc_id": "leave_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nCorporate HR Policy: Shore Staff Leave & Absence\n1. Annual Leave Entitlement\nAll permanent shore-based staff are entitled to 25 working days of paid annual leave per calendar year. Leave\naccrues pro-rata at 2.08 days per full calendar month worked.\n2. Carry-Over and Expiry\nA maximum of 5 unused annual leave days may be carried over into the following calendar year. Any carried-over\ndays must be utilized before March 31st, after which they will lapse without financial compensation.\n3. Sick Leave and Medical Certification\nEmployees are allocated 10 days of paid sick leave per year. Absences exceeding 3 consecutive working days\nrequire a registered physician's medical certificate submitted within 48 hours of return to work.\n4. Parental Leave\nPrimary caregivers are eligible fo",
+          "score": 0.9606
+        },
+        {
+          "chunk_id": "travel_and_expenses_policy.pdf_c1",
+          "doc_id": "travel_and_expenses_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nShore Travel & Business Expense Policy\n1. Per-Diem Meal Allowance\nFor domestic shore-based assignments, the daily meal allowance is capped at $75 USD per day. For international\ntravel, the daily meal allowance is $110 USD. Alcoholic beverages are non-reimbursable.\n2. Air Travel Regulations\nEconomy class booking is mandatory for all flights where scheduled flight duration is under 6 hours. Premium\neconomy or business class requires written pre-approval from the Chief Operating Officer for flights exceeding 8\nhours.\n3. Hotel Accommodation Limits\nStandard hotel room rate is capped at $220 USD per night including local taxes and fees. Bookings must be placed\nvia the corporate travel desk.\n4. Expense Submission Window\nAll expense claims must be submitted via the expense portal within 14 calendar days following trip completion,\naccompanied by itemized tax invoices.\n5. Travel Cash Advances\nEmployees on assignments exceeding 7 days may request a travel cash advance up to a maximum of $500 USD,\nreconcilable upon return.",
+          "score": 0.9526
+        },
+        {
+          "chunk_id": "code_of_conduct.pdf_c1",
+          "doc_id": "code_of_conduct.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nCorporate Code of Conduct & Ethical Standards\n1. Workplace Harassment & Respectful Workplace\nThe company enforces strict zero tolerance for workplace discrimination, harassment, or verbal intimidation. Any\nviolation leads to immediate disciplinary review.\n2. Gift and Hospitality Limits\nEmployees may not accept gifts, gratuities, or hospitality exceeding $50 USD in nominal value from any vendor,\nclient, or external partner. Any gift valued above $20 USD must be logged in the company Compliance Gift Register\nwithin 5 working days.\n3. Conflict of Interest Disclosure\nEmployees must formally disclose outside business interests, secondary employment, or family ownership in\nprospective suppliers within 14 days of appointment or relationship inception.\n4. Disciplinary Action Framework\nInfractions are categorized into three severity levels: Category 1 (formal verbal reprimand), Category 2 (written\nwarning and forfeiture of annual discretionary bonus), and Category 3 (gross misconduct resulting in immediate\nemployment termination without severance).",
+          "score": 0.9524
+        }
+      ],
+      "tool_calls": [],
+      "raw_output": "Here is the response:\n\n{\n  \"answer\": \"If it happens during the period, the requirements are not explicitly stated in the provided documents. However, it is recommended to follow the same procedures as outlined in the Leave Policy, specifically the submission of a registered physician's medical certificate within 48 hours of return to work.\",\n  \"sources\": [\"leave_policy.pdf (page 1)\"],\n  \"refused\": false,\n  \"confidence\": \"medium\"\n}\n\nNote: Since the question does not specifically mention a particular policy or topic, I had to rely on the general information provided in the Leave Policy."
+    },
+    "judgement": {
+      "case_id": "eval_amb_16",
+      "category": "edge_ambiguous",
+      "grounded": true,
+      "correct": true,
+      "refusal_correct": true,
+      "deterministic": {
+        "fact_recall": 1.0,
+        "source_match": false,
+        "refusal_detected": false,
+        "refusal_match": true,
+        "grounding_support": 1.0,
+        "citations_valid": true
+      },
+      "llm_judge": {
+        "facts_present": [
+          true
+        ],
+        "grounded": true,
+        "hallucinated_claims": [],
+        "refused": false,
+        "reasoning": "concise objective rationale"
+      },
+      "final_pass": true,
+      "failure_class": null,
+      "rationale": "Ambiguous case was handled reasonably with grounded context."
+    }
+  },
+  {
+    "case_id": "eval_multi_17",
+    "question": "How do the provisions in leave_policy.pdf correspond or cross-apply with travel_and_expenses_policy.pdf regarding staff compliance?",
+    "response": {
+      "answer": "The provisions in leave_policy.pdf regarding staff compliance do not explicitly cross-apply with travel_and_expenses_policy.pdf. However, both policies emphasize the importance of timely submissions and documentation. For instance, leave_policy.pdf requires a medical certificate within 48 hours of return to work, while travel_and_expenses_policy.pdf mandates expense submissions within 14 calendar days following trip completion. Both policies also stress the need for accurate and complete documentation.",
+      "sources": [
+        "leave_policy.pdf (page 1), travel_and_expenses_policy.pdf (page 1)"
+      ],
+      "refused": false,
+      "confidence": "high",
+      "retrieved_chunks": [
+        {
+          "chunk_id": "leave_policy.pdf_c2",
+          "doc_id": "leave_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "'s medical certificate submitted within 48 hours of return to work.\n4. Parental Leave\nPrimary caregivers are eligible for 16 weeks of fully paid parental leave. Secondary caregivers are entitled to 4 weeks\nof paid parental leave.\n5. Resignation Notice Period\nShore staff must provide a minimum of 30 days written notice of resignation to the HR Department and their direct\nsupervisor.\n6. Cross-Policy Enforcement\nUnauthorized absence exceeding 5 consecutive working days constitutes a Category 2 Conduct Infraction subject to\ndisciplinary action under the corporate Code of Conduct.",
+          "score": 0.9677
+        },
+        {
+          "chunk_id": "leave_policy.pdf_c1",
+          "doc_id": "leave_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nCorporate HR Policy: Shore Staff Leave & Absence\n1. Annual Leave Entitlement\nAll permanent shore-based staff are entitled to 25 working days of paid annual leave per calendar year. Leave\naccrues pro-rata at 2.08 days per full calendar month worked.\n2. Carry-Over and Expiry\nA maximum of 5 unused annual leave days may be carried over into the following calendar year. Any carried-over\ndays must be utilized before March 31st, after which they will lapse without financial compensation.\n3. Sick Leave and Medical Certification\nEmployees are allocated 10 days of paid sick leave per year. Absences exceeding 3 consecutive working days\nrequire a registered physician's medical certificate submitted within 48 hours of return to work.\n4. Parental Leave\nPrimary caregivers are eligible fo",
+          "score": 0.9606
+        },
+        {
+          "chunk_id": "code_of_conduct.pdf_c1",
+          "doc_id": "code_of_conduct.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nCorporate Code of Conduct & Ethical Standards\n1. Workplace Harassment & Respectful Workplace\nThe company enforces strict zero tolerance for workplace discrimination, harassment, or verbal intimidation. Any\nviolation leads to immediate disciplinary review.\n2. Gift and Hospitality Limits\nEmployees may not accept gifts, gratuities, or hospitality exceeding $50 USD in nominal value from any vendor,\nclient, or external partner. Any gift valued above $20 USD must be logged in the company Compliance Gift Register\nwithin 5 working days.\n3. Conflict of Interest Disclosure\nEmployees must formally disclose outside business interests, secondary employment, or family ownership in\nprospective suppliers within 14 days of appointment or relationship inception.\n4. Disciplinary Action Framework\nInfractions are categorized into three severity levels: Category 1 (formal verbal reprimand), Category 2 (written\nwarning and forfeiture of annual discretionary bonus), and Category 3 (gross misconduct resulting in immediate\nemployment termination without severance).",
+          "score": 0.9606
+        },
+        {
+          "chunk_id": "travel_and_expenses_policy.pdf_c1",
+          "doc_id": "travel_and_expenses_policy.pdf",
+          "page": 1,
+          "heading": "",
+          "text": "--- [Page 1] ---\nShore Travel & Business Expense Policy\n1. Per-Diem Meal Allowance\nFor domestic shore-based assignments, the daily meal allowance is capped at $75 USD per day. For international\ntravel, the daily meal allowance is $110 USD. Alcoholic beverages are non-reimbursable.\n2. Air Travel Regulations\nEconomy class booking is mandatory for all flights where scheduled flight duration is under 6 hours. Premium\neconomy or business class requires written pre-approval from the Chief Operating Officer for flights exceeding 8\nhours.\n3. Hotel Accommodation Limits\nStandard hotel room rate is capped at $220 USD per night including local taxes and fees. Bookings must be placed\nvia the corporate travel desk.\n4. Expense Submission Window\nAll expense claims must be submitted via the expense portal within 14 calendar days following trip completion,\naccompanied by itemized tax invoices.\n5. Travel Cash Advances\nEmployees on assignments exceeding 7 days may request a travel cash advance up to a maximum of $500 USD,\nreconcilable upon return.",
+          "score": 0.9524
+        }
+      ],
+      "tool_calls": [],
+      "raw_output": "Here is the response:\n\n{\n  \"answer\": \"The provisions in leave_policy.pdf regarding staff compliance do not explicitly cross-apply with travel_and_expenses_policy.pdf. However, both policies emphasize the importance of timely submissions and documentation. For instance, leave_policy.pdf requires a medical certificate within 48 hours of return to work, while travel_and_expenses_policy.pdf mandates expense submissions within 14 calendar days following trip completion. Both policies also stress the need for accurate and complete documentation.\",\n  \"sources\": [\"leave_policy.pdf (page 1), travel_and_expenses_policy.pdf (page 1)\"],\n  \"refused\": false,\n  \"confidence\": \"high\"\n}"
+    },
+    "judgement": {
+      "case_id": "eval_multi_17",
+      "category": "edge_multidoc",
+      "grounded": true,
+      "correct": true,
+      "refusal_correct": true,
+      "deterministic": {
+        "fact_recall": 1.0,
+        "source_match": true,
+        "refusal_detected": false,
+        "refusal_match": true,
+        "grounding_support": 1.0,
+        "citations_valid": true
+      },
+      "llm_judge": {
+        "facts_present": [
+          true,
+          true
+        ],
+        "grounded": true,
+        "hallucinated_claims": [],
+        "refused": false,
+        "reasoning": "concise objective rationale"
+      },
+      "final_pass": true,
+      "failure_class": null,
+      "rationale": "Answerable case fully satisfied facts, citations, and grounding."
+    }
+  }
+]

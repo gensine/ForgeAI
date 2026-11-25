@@ -1,0 +1,15 @@
+[
+  {
+    "type": "prompt_rule",
+    "target_field": "system_prompt",
+    "old_value": "Default instructions",
+    "new_value": "When generating answers, prioritize retrieving key facts and ensure they are accurately represented.",
+    "why": "Address factual omissions and formatting compliance.",
+    "failure_ids_addressed": [
+      "eval_ans_01",
+      "eval_ans_05",
+      "eval_ans_09"
+    ],
+    "failure_class": "prompt_defect"
+  }
+]

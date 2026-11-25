@@ -1,0 +1,26 @@
+{
+  "iteration": 3,
+  "agent_version": "v3",
+  "score_before": 0.765,
+  "score_after": 0.824,
+  "category_scores": {},
+  "failures_addressed": [],
+  "changes": [
+    {
+      "type": "prompt_rule",
+      "target_field": "system_prompt",
+      "old_value": "Default instructions",
+      "new_value": "Synthesize all key facts and cite specific page/table references.",
+      "why": "Address factual omissions and formatting compliance.",
+      "failure_ids_addressed": [
+        "eval_ans_01",
+        "eval_ans_02",
+        "eval_ans_05",
+        "eval_ans_09"
+      ],
+      "failure_class": "prompt_defect"
+    }
+  ],
+  "rolled_back": false,
+  "rollback_reason": null
+}

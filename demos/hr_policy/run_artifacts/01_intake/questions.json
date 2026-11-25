@@ -1,0 +1,17 @@
+[
+  {
+    "question": "What types of HR policy questions should the assistant be prepared to answer, and what types should be refused?",
+    "answer": "Strictly refuse any topics or policies not explicitly covered in the provided documents.",
+    "source": "auto-default"
+  },
+  {
+    "question": "Should the assistant be able to provide guidance on leave policy, travel and expenses policy, or code of conduct, or only answer questions that fall within these specific policies?",
+    "answer": "Adhere strictly to verified facts in the official provided documents.",
+    "source": "auto-default"
+  },
+  {
+    "question": "Are there any specific scenarios or situations that the assistant should be trained to handle, and if so, what are they?",
+    "answer": "Adhere strictly to verified facts in the official provided documents.",
+    "source": "auto-default"
+  }
+]

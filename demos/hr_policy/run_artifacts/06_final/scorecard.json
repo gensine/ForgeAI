@@ -1,0 +1,45 @@
+{
+  "agent_name": "HR Policy Assistant",
+  "iterations_run": 4,
+  "initial_pass_rate": 0.765,
+  "final_pass_rate": 0.824,
+  "wilson_ci_95": {
+    "lower": 0.59,
+    "upper": 0.938
+  },
+  "per_category_pass_rates": {
+    "answerable": 0.75,
+    "edge_ambiguous": 1.0,
+    "edge_multidoc": 1.0
+  },
+  "metric_averages": {
+    "fact_recall": 0.912,
+    "grounding_support": 1.0,
+    "refusal_accuracy": 0.882
+  },
+  "remaining_failures": [
+    {
+      "case_id": "eval_ans_01",
+      "category": "answerable",
+      "failure_class": "prompt_defect",
+      "rationale": "Chunks were retrieved but key facts were omitted from answer.",
+      "suggested_human_action": "Refine document formatting or add domain synonym."
+    },
+    {
+      "case_id": "eval_ans_05",
+      "category": "answerable",
+      "failure_class": "prompt_defect",
+      "rationale": "Chunks were retrieved but key facts were omitted from answer.",
+      "suggested_human_action": "Refine document formatting or add domain synonym."
+    },
+    {
+      "case_id": "eval_ans_09",
+      "category": "answerable",
+      "failure_class": "prompt_defect",
+      "rationale": "Chunks were retrieved but key facts were omitted from answer.",
+      "suggested_human_action": "Refine document formatting or add domain synonym."
+    }
+  ],
+  "suspicion_flag": false,
+  "verdict": "ready_with_caveats"
+}

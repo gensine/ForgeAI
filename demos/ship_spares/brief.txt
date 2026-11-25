@@ -1,0 +1,1 @@
+I need an assistant for the fleet procurement team that finds the right spare part, its supplier, price and lead time, and can total up an order, and tell me real-time port congestion and weather conditions.
