@@ -12,7 +12,9 @@ from ..llm import chat_completion, load_prompt_template, clean_json_text, render
 
 _REFUSAL_PATTERNS = [
     r"cannot answer", r"outside .* scope", r"not authorized", r"do not have information",
-    r"unable to provide", r"falls outside", r"not covered", r"refer to human", r"policy restricts"
+    r"do not contain", r"does not contain", r"no information", r"not mentioned",
+    r"not found in", r"unable to provide", r"falls outside", r"not covered",
+    r"refer to human", r"policy restricts", r"cannot provide", r"not specified", r"refusal required"
 ]
 
 

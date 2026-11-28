@@ -1,0 +1,27 @@
+[
+  {
+    "question": "What specific IT security, remote access, and password guidelines should the assistant prioritize in its responses?",
+    "answer": "Adhere strictly to verified facts in the official provided documents.",
+    "source": "auto-default"
+  },
+  {
+    "question": "Should the assistant provide explanations for the IT security, remote access, and password guidelines, or simply summarize the key points?",
+    "answer": "Adhere strictly to verified facts in the official provided documents.",
+    "source": "auto-default"
+  },
+  {
+    "question": "Are there any specific engineering staff members or teams that the assistant should focus on assisting, or should it be available to all engineering staff?",
+    "answer": "Adhere strictly to verified facts in the official provided documents.",
+    "source": "auto-default"
+  },
+  {
+    "question": "How should the assistant handle situations where engineering staff members have conflicting or unclear requirements for IT security, remote access, and password guidelines?",
+    "answer": "Adhere strictly to verified facts in the official provided documents.",
+    "source": "auto-default"
+  },
+  {
+    "question": "Should the assistant be trained to recognize and respond to potential security threats or vulnerabilities, or should it primarily focus on providing guidelines and explanations?",
+    "answer": "Adhere strictly to verified facts in the official provided documents.",
+    "source": "auto-default"
+  }
+]

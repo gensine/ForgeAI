@@ -1,0 +1,11 @@
+{
+  "iteration": 0,
+  "agent_version": "v0",
+  "score_before": 0.846,
+  "score_after": 0.846,
+  "category_scores": {},
+  "failures_addressed": [],
+  "changes": [],
+  "rolled_back": false,
+  "rollback_reason": null
+}

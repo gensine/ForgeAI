@@ -1,0 +1,45 @@
+{
+  "overall_support_rate": 1.0,
+  "total_topics_checked": 3,
+  "supported_topics": [
+    "IT security policies",
+    "Remote VPN policies",
+    "Password guidelines"
+  ],
+  "partial_topics": [],
+  "unsupported_topics": [],
+  "flags": [
+    {
+      "topic": "IT security policies",
+      "status": "supported",
+      "evidence_chunks": [
+        "it_security_policy.pdf_c1",
+        "remote_vpn_policy.pdf_c1"
+      ],
+      "note": "Verified against document chunks.",
+      "verbatim_quote": "Passwords must contain at least 14 characters, one uppercase, one digit, and one symbol. Passwords expire every 90 days."
+    },
+    {
+      "topic": "Remote VPN policies",
+      "status": "supported",
+      "evidence_chunks": [
+        "remote_vpn_policy.pdf_c1",
+        "it_security_policy.pdf_c1"
+      ],
+      "note": "Verified against document chunks.",
+      "verbatim_quote": "Approved VPN: WireGuard and OpenVPN client profiles provided by IT are the only authorized connection methods."
+    },
+    {
+      "topic": "Password guidelines",
+      "status": "supported",
+      "evidence_chunks": [
+        "it_security_policy.pdf_c1",
+        "remote_vpn_policy.pdf_c1"
+      ],
+      "note": "Verified against document chunks.",
+      "verbatim_quote": "Passwords must contain at least 14 characters, one uppercase, one digit, and one symbol. Passwords expire every 90 days."
+    }
+  ],
+  "halt_triggered": false,
+  "halt_reason": null
+}
