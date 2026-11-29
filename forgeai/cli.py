@@ -1,5 +1,6 @@
 """ForgeAI Command Line Interface."""
 
+import os
 import typer
 from pathlib import Path
 from typing import Optional
