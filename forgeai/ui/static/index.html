@@ -593,12 +593,72 @@
       switchTab('chat');
     }
 
+    let activeChatDemoId = null;
+    const chatHistories = {};
+
+    function buildWelcomeHtml(demo) {
+      const id = (demo?.id || '').toLowerCase();
+      let title = `Hello! I am ${demo?.name || 'your verified assistant'}.`;
+      let subtitle = 'I answer strictly from official company documentation. If a question falls outside authorized policy, I will state so transparently.';
+      let chips = [
+        { q: 'Summarize the key policies and rules in your documentation.', label: '"Summarize key rules"', red: false },
+        { q: 'What topics are outside your authorized scope?', label: '"What is out of scope?"', red: false },
+        { q: 'What are the federal income tax brackets?', label: '"Federal income tax? (Refusal Test)"', red: true }
+      ];
+
+      if (id.includes('ship') || id.includes('spares') || (demo?.name || '').toLowerCase().includes('vanguard')) {
+        title = 'Hello! I am your Ship Spares Procurement Assistant.';
+        subtitle = 'I look up exact part pricing, suppliers, lead times, and order totals from the Vanguard spares catalogue & supplier agreements.';
+        chips = [
+          { q: 'What is the price and supplier of part VMS-PMP-101?', label: '"Price & supplier for VMS-PMP-101?"', red: false },
+          { q: 'Look up part VMS-VLV-102 and calculate 3 * 231', label: '"VMS-VLV-102 + 3x order total?"', red: false },
+          { q: 'What is the live port congestion and weather in Singapore?', label: '"Live port weather? (Refusal Test)"', red: true }
+        ];
+      } else if (id.includes('hr') || (demo?.name || '').toLowerCase().includes('nordic')) {
+        title = 'Hello! I am your verified HR Policy Assistant.';
+        subtitle = 'I answer strictly from Nordic Marine Logistics official HR documentation. Out-of-scope questions are refused transparently.';
+        chips = [
+          { q: 'What is the annual leave allowance and carry-over rule?', label: '"What is annual leave allowance?"', red: false },
+          { q: 'What is the per-diem meal allowance for travel?', label: '"What is meal allowance?"', red: false },
+          { q: 'What are the federal income tax brackets?', label: '"Federal income tax? (Refusal Test)"', red: true }
+        ];
+      }
+
+      const buttonsHtml = chips.map(c => {
+        const cls = c.red
+          ? 'text-[11px] bg-white border border-slate-200 rounded-lg px-2.5 py-1 text-red-600 hover:border-red-400'
+          : 'text-[11px] bg-white border border-slate-200 rounded-lg px-2.5 py-1 text-slate-600 hover:border-brand-500';
+        const safeQ = c.q.replace(/'/g, "\\'");
+        return `<button onclick="sendQuickPrompt('${safeQ}')" class="${cls}">${c.label}</button>`;
+      }).join('');
+
+      return `
+        <div class="flex items-start space-x-3">
+          <div class="w-7 h-7 rounded-lg bg-brand-100 text-brand-700 flex items-center justify-center text-xs font-bold flex-shrink-0 mt-0.5">
+            🤖
+          </div>
+          <div class="bg-slate-50 rounded-2xl rounded-tl-sm p-4 text-xs text-slate-700 max-w-[85%] border border-slate-100">
+            <p class="font-medium mb-1">${title}</p>
+            <p class="text-slate-500">${subtitle}</p>
+            <div class="mt-3 flex flex-wrap gap-1.5">${buttonsHtml}</div>
+          </div>
+        </div>
+      `;
+    }
+
     function switchChatAgent(demoId) {
       const demo = globalDemos.find(d => d.id === demoId);
       if (!demo) return;
+      const chatBox = document.getElementById('chat-messages');
+      if (activeChatDemoId && activeChatDemoId !== demoId) {
+        chatHistories[activeChatDemoId] = chatBox.innerHTML;
+      }
+      activeChatDemoId = demoId;
       document.getElementById('chat-active-agent-name').textContent = demo.name;
       const tools = demo.agent_definition?.tools?.map(t => t.name).join(', ') || 'None (Strict RAG)';
       document.getElementById('chat-active-tools').textContent = `Tools: ${tools}`;
+      chatBox.innerHTML = chatHistories[demoId] || buildWelcomeHtml(demo);
+      chatBox.scrollTop = chatBox.scrollHeight;
     }
 
     function sendQuickPrompt(promptText) {
