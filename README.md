@@ -5,28 +5,26 @@
 
 <div align="center">
 
-[![Live on Render](https://img.shields.io/badge/Live%20Demo-Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)](https://forgeai-k58m.onrender.com)
-[![Live on Cloudflare](https://img.shields.io/badge/Live%20Demo-Cloudflare%20Tunnel-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://ccd-heading-approve-frame.trycloudflare.com)
+[![Live on Cloudflare](https://img.shields.io/badge/Live%20Demo-Cloudflare%20Tunnel-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://session-shorts-experience-roughly.trycloudflare.com)
 [![GitHub](https://img.shields.io/badge/Source-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gensine/ForgeAI)
 
 </div>
 
 ---
 
-## 🌐 Live Deployments
+## 🌐 Live Deployment (Cloudflare Tunnel + Local Ollama)
 
-| Platform | URL | Features Available |
-|---|---|---|
-| 🟢 **Render** | [forgeai-k58m.onrender.com](https://forgeai-k58m.onrender.com) | UI, Agents Hub, Evals & Critic, Demo Data |
-| 🟠 **Cloudflare Tunnel** | [ccd-heading-approve-frame.trycloudflare.com](https://ccd-heading-approve-frame.trycloudflare.com) | Full stack incl. Factory Studio & Live Chat (requires local Ollama) |
+- **Live Public URL:** [https://session-shorts-experience-roughly.trycloudflare.com](https://session-shorts-experience-roughly.trycloudflare.com)
+- **Backend:** FastAPI + Uvicorn routed through Cloudflare Tunnel to local Ollama (`llama3:latest`)
+- **Features Live:** Full stack — Agents Hub, Evals & Critic, Live Chat Runner, and Autonomous Factory Studio
 
 > [!NOTE]
-> Render's free tier (512 MB RAM) serves the UI and pre-built demo agents. Factory Studio and Live Chat Runner require a local Ollama instance with `llama3:latest` — use the Cloudflare link when demoing those features live.
+> Because ForgeAI runs local open-weight inference (`llama3:latest` via Ollama), exposing the local server with Cloudflare Tunnel (`cloudflared tunnel --url http://localhost:8000`) gives full GPU-backed live chat and pipeline builds without external API keys.
 
 ---
 
 ## 📑 Table of Contents
-1. [Live Deployments](#-live-deployments)
+1. [Live Deployment](#-live-deployment-cloudflare-tunnel--local-ollama)
 2. [Key Features](#-key-features)
 3. [System Architecture](#-system-architecture)
 4. [Prerequisites & Quickstart](#-prerequisites--quickstart)
