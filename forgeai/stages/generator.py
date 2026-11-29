@@ -101,7 +101,7 @@ def _generate_default_system_prompt(req: Requirements, tools: List[ToolConfig]) 
     tools_str = ", ".join([t.name for t in tools]) if tools else "None"
     refuse_str = "\n".join([f"- {r}" for r in req.must_refuse_topics])
     
-    return f"""You are {req.agent_name}, an expert AI assistant designed for {req.audience}.
+    return f"""You are {req.agent_name}, the authorized reference specialist for {req.audience}.
 Your purpose is: {req.purpose}.
 Tone: {req.tone}.
 

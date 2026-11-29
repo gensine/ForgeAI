@@ -42,7 +42,7 @@ def run_intake(
     raw_questions = intake_out.questions or []
     if not raw_questions:
         raw_questions = [
-            "What is the designated target audience for this assistant?",
+            "What is the primary target audience or user role expected to query this agent?",
             "How should questions regarding policies not covered in the documents be handled?",
             "Are there strict format requirements for citing policy source documents?"
         ]
