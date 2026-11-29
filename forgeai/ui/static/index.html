@@ -378,6 +378,7 @@
           renderDemosList();
           renderActiveEvalDemo();
           updateHeroStats();
+          switchChatAgent(globalDemos[0].id);
         }
       } catch (e) {
         console.error('Failed to load demos:', e);
@@ -662,8 +663,10 @@
     }
 
     function sendQuickPrompt(promptText) {
+      const sendBtn = document.getElementById('chat-send-btn');
+      if (sendBtn.disabled) return;
       document.getElementById('chat-input').value = promptText;
-      document.getElementById('chat-send-btn').click();
+      sendBtn.click();
     }
 
     async function handleChatSubmit(e) {
@@ -673,6 +676,7 @@
       if (!text) return;
 
       const demoId = document.getElementById('chat-agent-select').value;
+      if (!activeChatDemoId) activeChatDemoId = demoId;
       const chatBox = document.getElementById('chat-messages');
 
       // Add user message
@@ -704,7 +708,7 @@
       chatHistories[demoId] = chatBox.innerHTML;
 
       function applyReplyToAgent(targetDemoId, placeholderId, replyNode) {
-        if (activeChatDemoId === targetDemoId) {
+        if (!activeChatDemoId || activeChatDemoId === targetDemoId) {
           document.getElementById(placeholderId)?.remove();
           if (replyNode) chatBox.appendChild(replyNode);
           chatBox.scrollTop = chatBox.scrollHeight;
