@@ -3,16 +3,25 @@
 > **An autonomous agent foundry for local open-weight LLMs (`llama3:latest`)**  
 > Takes a one-paragraph operational brief and a folder of raw documents (PDF, CSV, TXT, MD), and autonomously synthesizes, evaluates, calibrates, and optimizes a production-grade agent — generating system prompts, retrieval parameters, safe tool attachments, declarative output contracts, a 20+ case evaluation matrix, and a self-healing critic–optimizer loop backed by an honest verification scorecard.
 
+<div align="center">
+
+[![Live on Render](https://img.shields.io/badge/Live%20Demo-Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)](https://forgeai-k58m.onrender.com)
+[![Live on Cloudflare](https://img.shields.io/badge/Live%20Demo-Cloudflare%20Tunnel-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://ccd-heading-approve-frame.trycloudflare.com)
+[![GitHub](https://img.shields.io/badge/Source-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gensine/ForgeAI)
+
+</div>
+
 ---
 
 ## 🌐 Live Deployments
 
-The NexusForgeX Studio is deployed and actively available across two live production environments:
-
-| Platform | Live Deployment Link | Purpose & Architecture |
+| Platform | URL | Features Available |
 |---|---|---|
-| **⚡ Cloudflare Edge** | **[https://ccd-heading-approve-frame.trycloudflare.com](https://ccd-heading-approve-frame.trycloudflare.com)** | Direct high-speed edge tunnel connecting to local open-weight Llama 3 8B inference for real-time RAG and refusal testing. |
-| **🚀 Render Cloud** | **[https://forgeai.onrender.com](https://forgeai.onrender.com)** | 24/7 persistent cloud web service with automated CI/CD from GitHub, Docker packaging, and health monitoring. |
+| 🟢 **Render** | [forgeai-k58m.onrender.com](https://forgeai-k58m.onrender.com) | UI, Agents Hub, Evals & Critic, Demo Data |
+| 🟠 **Cloudflare Tunnel** | [ccd-heading-approve-frame.trycloudflare.com](https://ccd-heading-approve-frame.trycloudflare.com) | Full stack incl. Factory Studio & Live Chat (requires local Ollama) |
+
+> [!NOTE]
+> Render's free tier (512 MB RAM) serves the UI and pre-built demo agents. Factory Studio and Live Chat Runner require a local Ollama instance with `llama3:latest` — use the Cloudflare link when demoing those features live.
 
 ---
 
@@ -234,7 +243,7 @@ The repository contains two fully documented, committed enterprise runs under `d
 
 ### 3. Autonomous Regression Rollback in Production (The Iteration 2 Case Study)
 * **The Incident:** During the autonomous optimization of the Nordic Marine Logistics HR Assistant (`demos/hr_policy`), the Iteration 1 agent achieved an **82.4% pass rate**. In Iteration 2, the Critic identified a failure on an ambiguous leave query and generated a prompt patch intended to make the agent more accommodating and flexible.
-* **The Regression:** While the patch resolved the ambiguous edge case, it caused severe collateral damage: the agent became overly permissive and under-refused 2 out-of-scope probe questions (answering general tax advice and executive bonus questions that were not in the policy). The overall pass rate plummeted from **82.4% down to 76.5%**.
+* **The Regression:** While the patch resolved the ambiguous edge case, it caused severe collateral damage: the agent became overly permissive and under-refused 2 out-of-scope probe questions (answering general tax advice and executive bonus questions that were not in the policy). The overall pass rate plummeted from **82.4% down to 76.5%**.mnetion in my readme wht ait si deployed on both render and cloudfare ill give you both the links alos add them in the file https://ccd-heading-approve-frame.trycloudflare.com/
 * **The Rollback:** ForgeAI's optimizer maintains an immutable snapshot of prior agent definitions. Detecting a negative performance delta ($\Delta = -5.9\%$), the optimizer aborted the patch, logged the regression, executed an **autonomous rollback** to the Iteration 1 configuration, and proceeded to attempt a safer, targeted patch in Iteration 3.
 
 ### 4. Mathematical Honesty: Wilson 95% Confidence Intervals
@@ -246,7 +255,7 @@ The repository contains two fully documented, committed enterprise runs under `d
   - Vanguard Fleet Management: `50.0%` evaluated pass rate (95% CI: `[32.1%, 67.9%]`).
   - Both scorecards explicitly catalog remaining failures with suggested human documentation fixes (e.g. adding domain synonyms or cross-referencing multi-part tables).
 
----
+---mnetion in my readme wht ait si deployed on both render and cloudfare ill give you both the links alos add them in the file https://ccd-heading-approve-frame.trycloudflare.com/
 
 ## 📁 Project Directory Structure
 
