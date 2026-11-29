@@ -23,6 +23,22 @@ app.mount("/static", StaticFiles(directory=str(STATIC_DIR)), name="static")
 RUNNERS_CACHE: Dict[str, AgentRunner] = {}
 
 
+@app.on_event("startup")
+def _prewarm_runners():
+    """Pre-build demo RAG indexes in background so first chat is instant."""
+    def _warm():
+        for demo_id in ("hr_policy", "ship_spares"):
+            try:
+                agent_path = Path(f"demos/{demo_id}/run_artifacts/06_final/agent_definition.final.json")
+                docs_path = Path(f"demos/{demo_id}/docs")
+                if agent_path.exists() and docs_path.exists() and demo_id not in RUNNERS_CACHE:
+                    agent_def = AgentDefinition.model_validate(json.loads(agent_path.read_text(encoding="utf-8")))
+                    RUNNERS_CACHE[demo_id] = AgentRunner(definition=agent_def, docs=load_directory(docs_path))
+            except Exception:
+                pass
+    threading.Thread(target=_warm, daemon=True).start()
+
+
 class ChatRequest(BaseModel):
     demo_id: str # "hr_policy" or "ship_spares" or custom path
     question: str

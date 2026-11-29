@@ -719,6 +719,8 @@
       }
 
       try {
+        document.getElementById('chat-send-btn').disabled = true;
+        document.getElementById('chat-send-btn').classList.add('opacity-50');
         const resp = await fetch('/api/chat', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
@@ -750,6 +752,9 @@
       } catch (err) {
         applyReplyToAgent(demoId, thinkingId, null);
         alert('Chat error: ' + err.message);
+      } finally {
+        document.getElementById('chat-send-btn').disabled = false;
+        document.getElementById('chat-send-btn').classList.remove('opacity-50');
       }
     }
 

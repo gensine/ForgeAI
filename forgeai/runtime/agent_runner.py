@@ -149,7 +149,7 @@ You must respond with ONLY valid JSON:
             model=run_model,
             messages=messages,
             temperature=0.1,
-            options={"num_predict": 450, "num_ctx": 4096}
+            options={"num_predict": 200, "num_ctx": 2048}
         )
         
         try:
