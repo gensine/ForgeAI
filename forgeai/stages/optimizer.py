@@ -136,7 +136,7 @@ def apply_targeted_patches(
             {"role": "system", "content": "You are ForgeAI's Agent Optimizer. Output strict JSON."},
             {"role": "user", "content": prompt}
         ]
-        resp = chat_completion(model=model, messages=messages, temperature=0.2)
+        resp = chat_completion(model=model, messages=messages, temperature=0.2, options={"num_predict": 300, "num_ctx": 2048})
         candidate_rule = "Synthesize all key facts and cite specific page/table references."
         try:
             import json

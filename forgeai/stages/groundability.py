@@ -72,7 +72,7 @@ def run_groundability_guard(
             {"role": "user", "content": prompt}
         ]
         
-        resp = chat_completion(model=model, messages=messages, temperature=0.0)
+        resp = chat_completion(model=model, messages=messages, temperature=0.0, options={"num_predict": 150, "num_ctx": 2048})
         status = "supported"
         verbatim_quote = None
         note = "Verified against document chunks."

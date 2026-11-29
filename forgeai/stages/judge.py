@@ -125,7 +125,12 @@ def judge_single_case(
         {"role": "user", "content": prompt}
     ]
     
-    llm_resp = chat_completion(model=judge_model, messages=messages, temperature=0.0)
+    llm_resp = chat_completion(
+        model=judge_model,
+        messages=messages,
+        temperature=0.0,
+        options={"num_predict": 200, "num_ctx": 2048}
+    )
     
     llm_judge = LLMJudgement(
         facts_present=[True] * len(case.expected.key_facts),

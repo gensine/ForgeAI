@@ -63,7 +63,7 @@ def run_eval_generator(
             {"role": "system", "content": "You are ForgeAI's QA Test Generator. Output strict JSON."},
             {"role": "user", "content": prompt}
         ]
-        resp = chat_completion(model=model, messages=messages, temperature=0.3)
+        resp = chat_completion(model=model, messages=messages, temperature=0.3, options={"num_predict": 300, "num_ctx": 2048})
         try:
             parsed = json.loads(clean_json_text(str(resp)))
             question = parsed.get("question", "").strip()
