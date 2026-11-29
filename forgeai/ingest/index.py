@@ -4,6 +4,7 @@ Combines dense and lexical retrieval via Reciprocal Rank Fusion (RRF).
 
 import hashlib
 import re
+import uuid
 from typing import List, Dict, Any, Tuple
 import chromadb
 from rank_bm25 import BM25Okapi
@@ -18,13 +19,9 @@ def _tokenize(text: str) -> List[str]:
 class HybridIndex:
     def __init__(self, collection_name: str = "forgeai_kb"):
         self.client = chromadb.Client()
-        self.collection_name = collection_name
-        # Delete if exists to allow fresh build
-        try:
-            self.client.delete_collection(name=collection_name)
-        except Exception:
-            pass
-        self.chroma_coll = self.client.create_collection(name=collection_name)
+        # Unique suffix prevents concurrent/subsequent builds from deleting an active runner's collection
+        self.collection_name = f"{collection_name}_{uuid.uuid4().hex[:8]}"
+        self.chroma_coll = self.client.create_collection(name=self.collection_name)
         self.chunks: List[Chunk] = []
         self.chunk_by_id: Dict[str, Chunk] = {}
         self.bm25: BM25Okapi = None
@@ -82,8 +79,18 @@ class HybridIndex:
                 })
             return results
 
-        # Dense Chroma scores
-        chroma_res = self.chroma_coll.query(query_texts=[query], n_results=top_k * 2)
+        # Dense Chroma scores (auto-recover collection if ever missing)
+        try:
+            chroma_res = self.chroma_coll.query(query_texts=[query], n_results=top_k * 2)
+        except Exception:
+            self.collection_name = f"{self.collection_name}_{uuid.uuid4().hex[:6]}"
+            self.chroma_coll = self.client.create_collection(name=self.collection_name)
+            self.chroma_coll.add(
+                ids=[c.chunk_id for c in self.chunks],
+                documents=[c.text for c in self.chunks],
+                metadatas=[{"doc_id": c.doc_id, "page": c.page, "heading": c.heading} for c in self.chunks]
+            )
+            chroma_res = self.chroma_coll.query(query_texts=[query], n_results=top_k * 2)
         dense_ids = chroma_res["ids"][0] if chroma_res["ids"] else []
         dense_distances = chroma_res["distances"][0] if chroma_res.get("distances") else []
 

@@ -5,18 +5,21 @@
 
 <div align="center">
 
-[![Live on Cloudflare](https://img.shields.io/badge/Live%20Demo-Cloudflare%20Tunnel-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://session-shorts-experience-roughly.trycloudflare.com)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Cloudflare%20Tunnel-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://session-shorts-experience-roughly.trycloudflare.com/)
+[![Demo Video](https://img.shields.io/badge/Recorded%20Demo-Video-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1fBpOgM3UqhkVXODme2FVANKDUQFcJeRs/view?usp=sharing)
 [![GitHub](https://img.shields.io/badge/Source-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gensine/ForgeAI)
 
 </div>
 
 ---
 
-## 🌐 Live Deployment (Cloudflare Tunnel + Local Ollama)
+## 🔗 Project Links & Live Deployment
 
-- **Live Public URL:** [https://session-shorts-experience-roughly.trycloudflare.com](https://session-shorts-experience-roughly.trycloudflare.com)
-- **Backend:** FastAPI + Uvicorn routed through Cloudflare Tunnel to local Ollama (`llama3:latest`)
-- **Features Live:** Full stack — Agents Hub, Evals & Critic, Live Chat Runner, and Autonomous Factory Studio
+| Resource | Link | Details |
+|---|---|---|
+| 📦 **GitHub Repository** | [https://github.com/gensine/ForgeAI](https://github.com/gensine/ForgeAI) | Full source code, tests, and committed enterprise runs |
+| 🎥 **Recorded Demo Video** | [Watch on Google Drive](https://drive.google.com/file/d/1fBpOgM3UqhkVXODme2FVANKDUQFcJeRs/view?usp=sharing) | Live end-to-end walkthrough of all features |
+| 🟠 **Hosted App (Cloudflare Tunnel)** | [https://session-shorts-experience-roughly.trycloudflare.com/](https://session-shorts-experience-roughly.trycloudflare.com/) | Full stack — Agents Hub, Evals & Critic, Live Chat Runner & Factory Studio (local Ollama `llama3:latest`) |
 
 > [!NOTE]
 > Because ForgeAI runs local open-weight inference (`llama3:latest` via Ollama), exposing the local server with Cloudflare Tunnel (`cloudflared tunnel --url http://localhost:8000`) gives full GPU-backed live chat and pipeline builds without external API keys.
@@ -24,7 +27,7 @@
 ---
 
 ## 📑 Table of Contents
-1. [Live Deployment](#-live-deployment-cloudflare-tunnel--local-ollama)
+1. [Project Links & Live Deployment](#-project-links--live-deployment)
 2. [Key Features](#-key-features)
 3. [System Architecture](#-system-architecture)
 4. [Prerequisites & Quickstart](#-prerequisites--quickstart)
