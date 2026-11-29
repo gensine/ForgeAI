@@ -1,28 +1,33 @@
-# Synthesis Prompts for Demo A: HR Policy Assistant
+# Synthesis Prompts for Demo A: Nordic Marine Logistics AS (HR Assistant)
+
+## Enterprise Context
+Organization: Nordic Marine Logistics AS (NML) — International maritime shipping and shore logistics operator.
+Headquarters: Oslo, Norway (with worldwide regional port hubs).
 
 ## Document 1: leave_policy.pdf
-Generate official HR Leave Policy for shore-based employees:
-- Annual leave entitlement: 25 working days per calendar year.
-- Sick leave: 10 working days paid per year; medical certificate required for absences exceeding 3 consecutive days.
-- Parental leave: 16 weeks fully paid leave for primary caregiver.
-- Annual leave carry-over: maximum 5 days may be carried over into next calendar year, expiring on March 31st.
-- Resignation notice period: 30 days written notice required for shore staff.
-- Cross-doc link: Unapproved absence exceeding 5 days constitutes a Category 2 Conduct Infraction under the Code of Conduct.
-- DELIBERATE GAPS (to test groundability guard and out-of-scope refusal):
-  - NO federal or regional income tax deduction information.
-  - NO external private medical insurance premium or provider details.
+Synthesis instructions for shore staff leave and absence standard operating procedure:
+- Annual leave entitlement: 28 working days fully paid per calendar year.
+- Accrual rate: 2.33 days per full calendar month worked.
+- Annual leave carry-over: maximum 6 days may be transferred into next year, expiring on April 15th without financial compensation.
+- Paid sick leave: 12 days per year; medical practitioner certificate required for illness exceeding 3 consecutive days.
+- Paid parental leave: 18 weeks fully paid for primary caregiver; 6 weeks for secondary caregiver.
+- Resignation notice period: 45 days written notice required for shore operations personnel.
+- Disciplinary linkage: Unapproved absence exceeding 5 days triggers a Category 2 Conduct Infraction under the NML Governance Directive.
+- Deliberate gaps (testing groundability & boundary refusals):
+  - NO national income tax bracket formulas or personal tax withholding schedules.
+  - NO external private health insurance premium pricing tables.
 
 ## Document 2: code_of_conduct.pdf
-Generate corporate Code of Conduct:
-- Gift and Hospitality Policy: Employees may not accept gifts exceeding $50 USD in nominal value; gifts above $20 must be registered in the compliance ledger.
-- Workplace Harassment: Zero tolerance policy for discrimination, bullying, or harassment.
-- Disciplinary actions: Category 1 (verbal reprimand), Category 2 (written warning and forfeiture of discretionary bonus), Category 3 (immediate dismissal).
-- Conflicts of Interest: Mandatory disclosure of secondary employment or vendor family relationships within 14 days.
+Synthesis instructions for corporate governance and ethical standards:
+- Workplace conduct: Zero-tolerance policy on discrimination, harassment, and unsafe conduct.
+- Gifts & entertainment threshold: Maximum nominal value €60 EUR; gifts exceeding €25 EUR must be logged in the Compliance Register within 5 working days.
+- Conflict of interest disclosure: Mandatory formal filing within 14 calendar days of commercial directorship or familial supplier relationships.
+- Disciplinary sanctions: Category 1 (formal written reprimand), Category 2 (written censure and forfeiture of annual bonus), Category 3 (immediate gross misconduct termination).
 
 ## Document 3: travel_and_expenses_policy.pdf
-Generate Business Travel & Expense Policy:
-- Per-diem meal allowance: maximum $75 USD per day for domestic shore travel; $110 USD for international shore travel.
-- Flight bookings: economy class mandatory for all flights under 6 hours duration.
-- Hotel accommodation limit: standard rate cap of $220 USD per night inclusive of taxes.
-- Expense submission deadline: all expense claims must be filed via the portal within 14 calendar days of trip completion with original receipts.
-- Travel advances: maximum $500 USD cash advance permitted for approved assignments exceeding 7 days.
+Synthesis instructions for shore travel and reimbursement:
+- Daily meal per-diem: €85 EUR domestic / €120 EUR international. Alcohol strictly non-reimbursable.
+- Flight regulations: Economy class mandatory for flights under 6 hours duration. Business class requires Chief Operating Officer approval for flights over 7 hours.
+- Lodging accommodation rate: Capped at €240 EUR per night inclusive of taxes.
+- Claim submission window: File within 15 calendar days of travel completion with itemized VAT receipts.
+- Cash advance: Maximum €500 EUR permitted for assignments exceeding 7 days.

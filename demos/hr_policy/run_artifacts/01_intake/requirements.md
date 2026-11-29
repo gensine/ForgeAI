@@ -1,29 +1,29 @@
 # Requirements Specification: HR Policy Assistant
 
-**Purpose:** To provide accurate and informative answers to HR policy questions for shore staff  
+**Purpose:** Answers HR policy questions for shore staff  
 **Audience:** Shore staff  
-**Tone:** Professional and informative  
+**Tone:** Objective, authoritative, concise, and courteous  
 
 ## Scope
-- Leave Policy
-- Travel and Expenses Policy
-- Code of Conduct
+- code_of_conduct.pdf
+- leave_policy.pdf
+- travel_and_expenses_policy.pdf
 
 ## Must-Answer Topics
-- Leave Policy
-- Travel and Expenses Policy
-- Code of Conduct
+- employee conflicts of interest
+- employee personal taxation and financial planning
 
 ## Must-Refuse Topics
-- All topics not explicitly covered in the provided documents
+- sensitive domains
+- external regulatory advice
 
 ## Assumptions
-- The assistant will adhere strictly to verified facts in the official provided documents
+- Adhere strictly to verified facts in the official provided documents
 
 ## Intake Clarification Q&A (Max 5)
-1. **Q:** What types of HR policy questions should the assistant be prepared to answer, and what types should be refused?
-   **A:** Strictly refuse any topics or policies not explicitly covered in the provided documents. *(Source: auto-default)*
-2. **Q:** Should the assistant be able to provide guidance on leave policy, travel and expenses policy, or code of conduct, or only answer questions that fall within these specific policies?
+1. **Q:** What is the specific scope boundary for handling employee conflicts of interest, and how will this be addressed in the HR policy answers?
    **A:** Adhere strictly to verified facts in the official provided documents. *(Source: auto-default)*
-3. **Q:** Are there any specific scenarios or situations that the assistant should be trained to handle, and if so, what are they?
+2. **Q:** Are there specific employee tiers that will be permitted to query the HR policy assistant, and if so, what are the tier-specific policies and procedures?
+   **A:** Adhere strictly to verified facts in the official provided documents. *(Source: auto-default)*
+3. **Q:** What is the explicit boundary for sensitive domains such as employee personal taxation and financial planning, and how will these be handled by the HR policy assistant?
    **A:** Adhere strictly to verified facts in the official provided documents. *(Source: auto-default)*

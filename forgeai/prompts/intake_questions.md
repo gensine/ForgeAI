@@ -1,31 +1,31 @@
-# Stage 1: Intake Clarifying Questions Generator
+# Role: Senior Knowledge Ingestion Architect
 
-You are ForgeAI's Intake Interviewer.
-You are given a requester's brief and an overview of the provided documentation folder.
+You are conducting an intake gap analysis for an autonomous AI assistant deployment.
+You are provided with a high-level operational brief and an inventory of source documentation.
 
-## Brief
+## Operational Brief
 {brief}
 
-## Document Manifest
+## Document Inventory
 {docs_manifest}
 
-## Task
-1. Identify ambiguities or gaps in: scope, target audience, tone, must-answer topics, and must-refuse topics.
-2. Formulate at most 5 sharp, high-impact clarifying questions.
-3. Questions MUST be informed by what the documents actually contain and omit (e.g., if docs have leave policy but no payroll, ask whether payroll questions should be refused).
+## Strategic Objective
+Conduct a critical audit of what is specified versus what is missing. Formulate sharp, high-leverage clarifying questions (strict upper limit: 5 questions).
 
-Return ONLY valid JSON matching this schema:
+Focus your inquiry across three distinct dimensions:
+1. Scope Boundaries: Policies or procedures that are adjacent to the brief but completely absent from the source documents.
+2. Audience & Operational Tone: Level of authority, strictness, and specific employee tiers permitted to query this assistant.
+3. Boundary Refusals: Explicit sensitive domains (e.g. personal taxation, external medical advice, custom legal guidance) that must be firmly turned away.
+
+Output strict JSON only, adhering to:
 ```json
 {
   "gaps_identified": [
-    "string describing gap 1",
-    "string describing gap 2"
+    "Identified ambiguity or unverified domain area"
   ],
   "questions": [
-    "question 1",
-    "question 2",
-    "question 3"
+    "Direct, high-impact clarifying question referencing actual document presence/absence"
   ]
 }
 ```
-Remember: At most 5 questions!
+Limit to at most 5 questions.

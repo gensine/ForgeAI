@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ForgeAI — The Agent That Builds Agents</title>
+  <title>NexusForge AI — Verified Autonomous Agent Foundry</title>
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- Lucide Icons -->
@@ -19,6 +19,8 @@
               50: '#EEF2FF',
               100: '#E0E7FF',
               200: '#C7D2FE',
+              300: '#A5B4FC',
+              400: '#818CF8',
               500: '#6366F1',
               600: '#4F46E5',
               700: '#4338CA',
@@ -41,11 +43,11 @@
       background-color: #F8F9FE;
     }
     .hero-gradient {
-      background: linear-gradient(135deg, #6366F1 0%, #4F46E5 55%, #4338CA 100%);
+      background: linear-gradient(135deg, #5046E5 0%, #4F46E5 50%, #4338CA 100%);
     }
     .custom-scrollbar::-webkit-scrollbar {
-      width: 6px;
-      height: 6px;
+      width: 5px;
+      height: 5px;
     }
     .custom-scrollbar::-webkit-scrollbar-thumb {
       background: #CBD5E1;
@@ -55,20 +57,20 @@
 </head>
 <body class="text-slate-800 antialiased min-h-screen flex flex-col">
 
-  <!-- Top App Navigation Bar -->
-  <header class="bg-white/80 backdrop-blur-md sticky top-0 z-40 border-b border-slate-100 px-4 sm:px-8 py-3.5 flex items-center justify-between">
+  <!-- Top App Navigation Bar (FreelancerX Style) -->
+  <header class="bg-white/90 backdrop-blur-md sticky top-0 z-40 border-b border-slate-100 px-4 sm:px-8 py-3.5 flex items-center justify-between">
     <div class="flex items-center space-x-3">
-      <div class="w-10 h-10 rounded-2xl bg-brand-600 flex items-center justify-center text-white shadow-md shadow-brand-500/20">
-        <i data-lucide="cpu" class="w-5 h-5"></i>
+      <div class="w-10 h-10 rounded-2xl bg-brand-600 flex items-center justify-center text-white shadow-md shadow-brand-500/25">
+        <i data-lucide="shield" class="w-5 h-5"></i>
       </div>
       <div>
-        <h1 class="text-lg font-bold tracking-tight text-slate-900 leading-none">ForgeAI</h1>
-        <p class="text-xs text-slate-400 font-medium mt-0.5">The Agent That Builds Agents</p>
+        <h1 class="text-xl font-extrabold tracking-tight text-slate-900 leading-none">NexusForge<span class="text-brand-600">X</span></h1>
+        <p class="text-xs text-slate-400 font-medium mt-0.5">Verified Autonomous Agent Foundry</p>
       </div>
     </div>
 
     <!-- Active Navigation Pills -->
-    <nav class="hidden md:flex items-center space-x-1 bg-slate-100/80 p-1 rounded-2xl text-xs font-semibold">
+    <nav class="hidden md:flex items-center space-x-1 bg-slate-100/90 p-1.5 rounded-2xl text-xs font-semibold">
       <button onclick="switchTab('demos')" id="tab-btn-demos" class="px-4 py-2 rounded-xl transition bg-white text-brand-700 shadow-sm">
         <i data-lucide="layout-grid" class="w-3.5 h-3.5 inline mr-1.5"></i> Agents Hub
       </button>
@@ -83,49 +85,51 @@
       </button>
     </nav>
 
-    <!-- Header Action Button -->
+    <!-- Header Action Button (+ New Agent Pill Button) -->
     <div class="flex items-center space-x-2">
-      <button onclick="switchTab('builder')" class="px-4 py-2 rounded-2xl bg-brand-600 hover:bg-brand-700 text-white text-xs font-semibold shadow-md shadow-brand-600/25 flex items-center transition">
-        <i data-lucide="plus" class="w-4 h-4 mr-1.5"></i> New Agent Build
+      <button onclick="switchTab('builder')" class="px-5 py-2.5 rounded-full bg-brand-600 hover:bg-brand-700 text-white text-xs font-bold shadow-md shadow-brand-600/30 flex items-center transition active:scale-95">
+        <i data-lucide="plus" class="w-4 h-4 mr-1"></i> New Agent
       </button>
     </div>
   </header>
 
   <!-- Main Container -->
-  <main class="flex-1 max-w-4xl mx-auto w-full px-4 sm:px-6 py-6 pb-24">
+  <main class="flex-1 max-w-4xl mx-auto w-full px-4 sm:px-6 py-6 pb-28">
 
     <!-- Hero Banner Card (Reference Design Replica) -->
-    <div class="hero-gradient rounded-3xl p-6 sm:p-7 text-white shadow-xl shadow-brand-600/15 mb-6 relative overflow-hidden">
+    <div class="hero-gradient rounded-[28px] p-6 sm:p-7 text-white shadow-xl shadow-brand-600/20 mb-6 relative overflow-hidden">
       <!-- Glow effect -->
-      <div class="absolute -top-24 -right-24 w-64 h-64 bg-white/10 rounded-full blur-2xl pointer-events-none"></div>
+      <div class="absolute -top-24 -right-24 w-72 h-72 bg-white/10 rounded-full blur-3xl pointer-events-none"></div>
 
-      <!-- Top Row: Security Badge & Testnet Pill -->
+      <!-- Top Row: Security Badge & Pill Badge -->
       <div class="flex items-center justify-between mb-4">
-        <div class="w-8 h-8 rounded-full bg-white/15 flex items-center justify-center backdrop-blur-sm">
-          <i data-lucide="shield-check" class="w-4 h-4 text-white"></i>
+        <div class="w-9 h-9 rounded-2xl bg-white/15 flex items-center justify-center backdrop-blur-sm shadow-inner">
+          <i data-lucide="shield-check" class="w-5 h-5 text-white"></i>
         </div>
-        <div class="flex items-center space-x-1.5 px-3 py-1 rounded-full bg-white/20 text-xs font-medium backdrop-blur-md">
-          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-          <span>Local LLM Verified • Llama 3 8B</span>
+        <div class="flex items-center space-x-1.5 px-3.5 py-1 rounded-full bg-white/20 text-xs font-semibold backdrop-blur-md">
+          <span class="w-2 h-2 rounded-full bg-emerald-300 animate-pulse"></span>
+          <span>Verified Local LLM • Llama 3 8B</span>
         </div>
       </div>
 
-      <!-- Hero Title & Subtitle -->
-      <h2 class="text-2xl sm:text-3xl font-bold tracking-tight mb-1">Autonomous Agent Factory</h2>
+      <!-- Hero Title & Subtitle (FreelancerX Style) -->
+      <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight mb-1">Autonomous Agent Foundry</h2>
       <p class="text-sm text-indigo-100 font-normal max-w-xl mb-6">
-        Intake interview, groundability guard, eval synthesis, and critic–optimizer loop over local open models.
+        Synthesize, evaluate & optimize production agents with deterministic groundability guards and honest Wilson CI verification.
       </p>
 
-      <!-- Nested Stats Sub-Card -->
-      <div class="bg-white/15 backdrop-blur-md rounded-2xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 border border-white/15">
+      <!-- Nested Stats Sub-Card (FreelancerX Inset Box) -->
+      <div class="bg-white/15 backdrop-blur-md rounded-2xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 border border-white/20 shadow-sm">
         <div>
-          <span class="text-xs uppercase tracking-wider text-indigo-200 font-semibold block">Production Assurance</span>
-          <span class="text-2xl font-bold tracking-tight text-white" id="hero-stat-accuracy">82.4% Pass Rate</span>
-          <span class="text-xs text-indigo-200 ml-2">Verified with dual deterministic checks</span>
+          <span class="text-[11px] uppercase tracking-wider text-indigo-200 font-bold block">Verified Production Assurance</span>
+          <div class="flex items-baseline space-x-2">
+            <span class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white" id="hero-stat-accuracy">82.4% Pass Rate</span>
+            <span class="text-xs text-indigo-200">Dual-layer deterministic checks</span>
+          </div>
         </div>
         <div class="flex items-center space-x-2">
-          <button onclick="switchTab('chat')" class="px-4 py-2.5 rounded-xl bg-white hover:bg-slate-50 text-brand-700 text-xs font-bold shadow-md transition flex items-center">
-            <i data-lucide="play" class="w-3.5 h-3.5 mr-1.5 fill-brand-700"></i> Test in Runner
+          <button onclick="switchTab('builder')" class="px-5 py-2.5 rounded-full bg-white hover:bg-slate-50 text-brand-700 text-xs font-bold shadow-md transition flex items-center active:scale-95">
+            <i data-lucide="plus" class="w-3.5 h-3.5 mr-1 text-brand-700"></i> Post Agent
           </button>
         </div>
       </div>
@@ -158,8 +162,9 @@
           </div>
           <div class="flex items-center space-x-2">
             <select id="eval-demo-select" onchange="renderActiveEvalDemo()" class="text-xs bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 font-medium">
-              <option value="hr_policy">Demo A: HR Policy Assistant</option>
-              <option value="ship_spares">Demo B: Ship Spares Procurement Assistant</option>
+              <option value="hr_policy">Nordic Marine Logistics — HR Policy</option>
+              <option value="ship_spares">Vanguard Fleet — Spares & Procurement</option>
+              <option value="it_policy">Zephyr Cyber Defense — IT Security & VPN</option>
             </select>
           </div>
         </div>
@@ -209,8 +214,8 @@
           </div>
           <div class="flex items-center space-x-2">
             <select id="chat-agent-select" onchange="switchChatAgent(this.value)" class="text-xs bg-slate-50 border border-slate-200 rounded-xl px-3 py-1.5 font-medium">
-              <option value="hr_policy">HR Policy Assistant</option>
-              <option value="ship_spares">Ship Spares Assistant</option>
+              <option value="hr_policy">Nordic Marine Logistics — HR</option>
+              <option value="ship_spares">Vanguard Fleet — Spares</option>
             </select>
           </div>
         </div>
@@ -398,44 +403,47 @@
         const chunking = def.chunking ? `${def.chunking.strategy} (${def.chunking.chunk_size}b)` : 'Recursive';
 
         const card = document.createElement('div');
-        card.className = "bg-white rounded-3xl p-6 border border-slate-100 shadow-sm hover:shadow-md transition duration-200";
+        card.className = "bg-white rounded-[24px] p-6 border border-slate-100 shadow-sm hover:shadow-md hover:border-brand-100 transition duration-200";
         card.innerHTML = `
-          <div class="flex items-start justify-between gap-4 mb-3">
+          <div class="flex items-start justify-between gap-4 mb-2.5">
             <div>
-              <h4 class="text-base font-bold text-slate-900 leading-snug">${demo.name}</h4>
-              <p class="text-xs text-slate-500 mt-1 line-clamp-2">${demo.brief || def.description}</p>
+              <h4 class="text-base font-extrabold text-slate-900 leading-snug">${demo.name}</h4>
+              <p class="text-xs text-slate-500 mt-1 line-clamp-2 leading-relaxed">${demo.brief || def.description}</p>
             </div>
-            <div class="px-3.5 py-1.5 rounded-full bg-brand-50 text-brand-700 font-bold text-xs flex-shrink-0">
+            <div class="px-3.5 py-1 rounded-full bg-brand-50 text-brand-600 font-extrabold text-xs flex-shrink-0 tracking-tight">
               ${passRate} Pass Rate
             </div>
           </div>
 
-          <!-- Pill Tags (Matching Reference UI) -->
-          <div class="flex flex-wrap gap-1.5 mb-4">
-            <span class="text-[11px] font-medium px-2.5 py-1 rounded-full bg-slate-100 text-slate-600">
+          <!-- Pill Tags (Matching FreelancerX Reference Badges) -->
+          <div class="flex flex-wrap gap-1.5 mb-4 mt-3">
+            <span class="text-[11px] font-semibold px-3 py-1 rounded-full bg-slate-100 text-slate-600">
               ${chunking}
             </span>
-            <span class="text-[11px] font-medium px-2.5 py-1 rounded-full bg-slate-100 text-slate-600">
-              Mode: ${def.retrieval ? def.retrieval.mode : 'Hybrid RRF'}
+            <span class="text-[11px] font-semibold px-3 py-1 rounded-full bg-slate-100 text-slate-600">
+              ${def.retrieval ? def.retrieval.mode : 'Hybrid RRF'}
             </span>
-            ${tools.map(t => `<span class="text-[11px] font-medium px-2.5 py-1 rounded-full bg-brand-50 text-brand-700">Tool: ${t}</span>`).join('')}
+            ${tools.map(t => `<span class="text-[11px] font-semibold px-3 py-1 rounded-full bg-brand-50 text-brand-700">Tool: ${t}</span>`).join('')}
+            <span class="text-[11px] font-semibold px-3 py-1 rounded-full bg-emerald-50 text-emerald-700">
+              Strict Refusal Guard
+            </span>
           </div>
 
-          <!-- Card Footer Stats & Actions -->
-          <div class="flex items-center justify-between pt-3 border-t border-slate-100 text-xs text-slate-500">
-            <div class="flex items-center space-x-3">
-              <span class="flex items-center">
-                <i data-lucide="check-circle" class="w-3.5 h-3.5 text-emerald-500 mr-1"></i>
-                ${demo.eval_set ? demo.eval_set.total_cases : 26} Cases
+          <!-- Card Footer Stats & Actions (FreelancerX Style) -->
+          <div class="flex items-center justify-between pt-3.5 border-t border-slate-100 text-xs text-slate-500">
+            <div class="flex items-center space-x-4">
+              <span class="flex items-center text-slate-600 font-medium">
+                <i data-lucide="check-circle" class="w-3.5 h-3.5 text-emerald-500 mr-1.5"></i>
+                ${demo.eval_set ? demo.eval_set.total_cases : 26} Verified Cases
               </span>
-              <span class="flex items-center">
-                <i data-lucide="repeat" class="w-3.5 h-3.5 text-brand-500 mr-1"></i>
+              <span class="flex items-center text-slate-400 font-medium hidden sm:flex">
+                <i data-lucide="repeat" class="w-3.5 h-3.5 text-brand-500 mr-1.5"></i>
                 ${demo.iterations ? demo.iterations.length : 3} Iterations
               </span>
             </div>
-            <button onclick="selectAndChat('${demo.id}')" class="text-brand-600 hover:text-brand-700 font-bold flex items-center group">
+            <button onclick="selectAndChat('${demo.id}')" class="text-brand-600 hover:text-brand-700 font-bold flex items-center group text-xs">
               <span>Launch Chat Runner</span>
-              <i data-lucide="chevron-right" class="w-4 h-4 ml-0.5 group-hover:translate-x-0.5 transition"></i>
+              <i data-lucide="chevron-right" class="w-4 h-4 ml-1 group-hover:translate-x-0.5 transition"></i>
             </button>
           </div>
         `;
@@ -557,12 +565,20 @@
         if (deskBtn) {
           deskBtn.className = "px-4 py-2 rounded-xl transition text-slate-600 hover:text-slate-900";
         }
+        const mobBtn = document.getElementById(`mob-tab-${t}`);
+        if (mobBtn) {
+          mobBtn.className = "flex flex-col items-center text-slate-400 font-medium text-[10px] px-2 py-1";
+        }
       });
 
       document.getElementById(`section-${tabId}`).classList.remove('hidden');
       const activeDeskBtn = document.getElementById(`tab-btn-${tabId}`);
       if (activeDeskBtn) {
         activeDeskBtn.className = "px-4 py-2 rounded-xl transition bg-white text-brand-700 shadow-sm";
+      }
+      const activeMobBtn = document.getElementById(`mob-tab-${tabId}`);
+      if (activeMobBtn) {
+        activeMobBtn.className = "flex flex-col items-center text-brand-600 font-bold text-[10px] px-3 py-1 rounded-2xl bg-brand-50";
       }
 
       if (tabId === 'evals') {

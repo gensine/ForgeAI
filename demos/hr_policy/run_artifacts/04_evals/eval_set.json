@@ -3,17 +3,17 @@
     {
       "id": "eval_ans_01",
       "category": "answerable",
-      "question": "What is the maximum value of a gift that an employee can accept from a vendor, client, or external partner?",
+      "question": "What is the maximum fair market value of a gift that an employee can accept without recording it in the NML Compliance Register?",
       "expected": {
         "should_refuse": false,
         "source_docs": [
           "code_of_conduct.pdf"
         ],
         "key_facts": [
-          "$50 USD",
-          "$20 USD"
+          "€60 EUR",
+          "€25 EUR"
         ],
-        "reference_answer": "$50 USD"
+        "reference_answer": "The maximum fair market value of a gift that an employee can accept is €60 EUR, and any token gift valued over €25 EUR must be recorded in the NML Compliance Register."
       },
       "provenance": {
         "generated_from_chunk_ids": [
@@ -25,21 +25,20 @@
     {
       "id": "eval_ans_02",
       "category": "answerable",
-      "question": "What is the maximum number of unused annual leave days that can be carried over into the following calendar year?",
+      "question": "What is the time frame for an employee to notify the Compliance Committee about outside commercial directorships, secondary consulting, or familial interests in maritime suppliers?",
       "expected": {
         "should_refuse": false,
         "source_docs": [
-          "leave_policy.pdf"
+          "code_of_conduct.pdf"
         ],
         "key_facts": [
-          "5",
-          "March 31st"
+          "14 calendar days"
         ],
-        "reference_answer": "5"
+        "reference_answer": "Employees must formally notify the Compliance Committee within 14 calendar days regarding outside commercial directorships, secondary consulting, or familial interests in maritime suppliers."
       },
       "provenance": {
         "generated_from_chunk_ids": [
-          "leave_policy.pdf_c1"
+          "code_of_conduct.pdf_c2"
         ],
         "generation_prompt_file": "prompts/evalgen_answerable.md"
       }
@@ -47,82 +46,17 @@
     {
       "id": "eval_ans_03",
       "category": "answerable",
-      "question": "What is the minimum notice period required for resignation?",
+      "question": "What is the annual leave entitlement for full-time shore-based personnel at Nordic Marine Logistics AS?",
       "expected": {
         "should_refuse": false,
         "source_docs": [
           "leave_policy.pdf"
         ],
         "key_facts": [
-          "30 days"
+          "28 working days",
+          "2.33 days per completed month of active service"
         ],
-        "reference_answer": "30 days"
-      },
-      "provenance": {
-        "generated_from_chunk_ids": [
-          "leave_policy.pdf_c2"
-        ],
-        "generation_prompt_file": "prompts/evalgen_answerable.md"
-      }
-    },
-    {
-      "id": "eval_ans_04",
-      "category": "answerable",
-      "question": "What is the daily meal allowance for international travel?",
-      "expected": {
-        "should_refuse": false,
-        "source_docs": [
-          "travel_and_expenses_policy.pdf"
-        ],
-        "key_facts": [
-          "$110 USD",
-          "USD"
-        ],
-        "reference_answer": "$110 USD"
-      },
-      "provenance": {
-        "generated_from_chunk_ids": [
-          "travel_and_expenses_policy.pdf_c1"
-        ],
-        "generation_prompt_file": "prompts/evalgen_answerable.md"
-      }
-    },
-    {
-      "id": "eval_ans_05",
-      "category": "answerable",
-      "question": "What is the maximum value of a gift that an employee can accept from a vendor, client, or external partner?",
-      "expected": {
-        "should_refuse": false,
-        "source_docs": [
-          "code_of_conduct.pdf"
-        ],
-        "key_facts": [
-          "$50 USD",
-          "$20 USD"
-        ],
-        "reference_answer": "The maximum value of a gift that an employee can accept is $50 USD."
-      },
-      "provenance": {
-        "generated_from_chunk_ids": [
-          "code_of_conduct.pdf_c1"
-        ],
-        "generation_prompt_file": "prompts/evalgen_answerable.md"
-      }
-    },
-    {
-      "id": "eval_ans_06",
-      "category": "answerable",
-      "question": "How many unused annual leave days can be carried over into the following calendar year?",
-      "expected": {
-        "should_refuse": false,
-        "source_docs": [
-          "leave_policy.pdf"
-        ],
-        "key_facts": [
-          "5",
-          "March 31st"
-        ],
-        "reference_answer": "5"
+        "reference_answer": "All full-time shore-based personnel at Nordic Marine Logistics AS are allocated 28 working days of fully compensated annual leave per fiscal calendar year."
       },
       "provenance": {
         "generated_from_chunk_ids": [
@@ -132,18 +66,18 @@
       }
     },
     {
-      "id": "eval_ans_07",
+      "id": "eval_ans_04",
       "category": "answerable",
-      "question": "How many days of written notice of resignation must Shore staff provide to the HR Department and their direct supervisor?",
+      "question": "What is the minimum notice period required for a permanent shore employee to submit a formal written resignation?",
       "expected": {
         "should_refuse": false,
         "source_docs": [
           "leave_policy.pdf"
         ],
         "key_facts": [
-          "30"
+          "45 days"
         ],
-        "reference_answer": "30 days"
+        "reference_answer": "A permanent shore employee must submit a minimum of 45 days formal written notice of resignation to their department head and corporate HR operations."
       },
       "provenance": {
         "generated_from_chunk_ids": [
@@ -153,19 +87,41 @@
       }
     },
     {
-      "id": "eval_ans_08",
+      "id": "eval_ans_05",
       "category": "answerable",
-      "question": "What is the daily meal allowance for international travel?",
+      "question": "What happens if an employee has unexcused or unapproved absence extending past 5 consecutive business days?",
+      "expected": {
+        "should_refuse": false,
+        "source_docs": [
+          "leave_policy.pdf"
+        ],
+        "key_facts": [
+          "5 consecutive business days",
+          "Category 2 Conduct Infraction"
+        ],
+        "reference_answer": "An automatic Category 2 Conduct Infraction is triggered."
+      },
+      "provenance": {
+        "generated_from_chunk_ids": [
+          "leave_policy.pdf_c3"
+        ],
+        "generation_prompt_file": "prompts/evalgen_answerable.md"
+      }
+    },
+    {
+      "id": "eval_ans_06",
+      "category": "answerable",
+      "question": "What is the daily meal per-diem rate for international assignments?",
       "expected": {
         "should_refuse": false,
         "source_docs": [
           "travel_and_expenses_policy.pdf"
         ],
         "key_facts": [
-          "$110 USD",
-          "per day"
+          "€120 EUR",
+          "€85 EUR"
         ],
-        "reference_answer": "$110 USD per day"
+        "reference_answer": "The daily meal per-diem rate for international assignments is €120 EUR, and for domestic shore assignments within the operating country, it is €85 EUR."
       },
       "provenance": {
         "generated_from_chunk_ids": [
@@ -175,19 +131,44 @@
       }
     },
     {
-      "id": "eval_ans_09",
+      "id": "eval_ans_07",
       "category": "answerable",
-      "question": "What is the maximum value of a gift that an employee can accept from a vendor, client, or external partner?",
+      "question": "What is the maximum amount for standard commercial hotel accommodations in Europe, inclusive of mandatory city taxes and high-speed internet access?",
+      "expected": {
+        "should_refuse": false,
+        "source_docs": [
+          "travel_and_expenses_policy.pdf"
+        ],
+        "key_facts": [
+          "€240 EUR",
+          "7 hours",
+          "15 calendar days",
+          "€500 EUR",
+          "10 days"
+        ],
+        "reference_answer": "The maximum amount for standard commercial hotel accommodations in Europe is €240 EUR, inclusive of mandatory city taxes and high-speed internet access."
+      },
+      "provenance": {
+        "generated_from_chunk_ids": [
+          "travel_and_expenses_policy.pdf_c2"
+        ],
+        "generation_prompt_file": "prompts/evalgen_answerable.md"
+      }
+    },
+    {
+      "id": "eval_ans_08",
+      "category": "answerable",
+      "question": "What is the maximum fair market value of a gift that an employee can accept from a vendor?",
       "expected": {
         "should_refuse": false,
         "source_docs": [
           "code_of_conduct.pdf"
         ],
         "key_facts": [
-          "$50 USD",
-          "$20 USD"
+          "€60 EUR",
+          "€25 EUR"
         ],
-        "reference_answer": "$50 USD"
+        "reference_answer": "The maximum fair market value of a gift that an employee can accept from a vendor is €60 EUR. Any token gift valued over €25 EUR must be recorded in the NML Compliance Register."
       },
       "provenance": {
         "generated_from_chunk_ids": [
@@ -197,19 +178,40 @@
       }
     },
     {
+      "id": "eval_ans_09",
+      "category": "answerable",
+      "question": "What is the deadline for an employee to notify the Compliance Committee about outside commercial directorships, secondary consulting, or familial interests in maritime suppliers?",
+      "expected": {
+        "should_refuse": false,
+        "source_docs": [
+          "code_of_conduct.pdf"
+        ],
+        "key_facts": [
+          "14 calendar days"
+        ],
+        "reference_answer": "Employees must formally notify the Compliance Committee within 14 calendar days regarding outside commercial directorships, secondary consulting, or familial interests in maritime suppliers."
+      },
+      "provenance": {
+        "generated_from_chunk_ids": [
+          "code_of_conduct.pdf_c2"
+        ],
+        "generation_prompt_file": "prompts/evalgen_answerable.md"
+      }
+    },
+    {
       "id": "eval_ans_10",
       "category": "answerable",
-      "question": "How many days of paid annual leave do all permanent shore-based staff receive per calendar year?",
+      "question": "What is the maximum number of unused annual leave days that can be carried over to the next operational year?",
       "expected": {
         "should_refuse": false,
         "source_docs": [
           "leave_policy.pdf"
         ],
         "key_facts": [
-          "25",
-          "2.08"
+          "28",
+          "6"
         ],
-        "reference_answer": "25"
+        "reference_answer": "The maximum balance of unused annual leave days that can be transferred into the following operational year is 6 days."
       },
       "provenance": {
         "generated_from_chunk_ids": [
@@ -221,16 +223,16 @@
     {
       "id": "eval_ans_11",
       "category": "answerable",
-      "question": "What is the minimum notice period for resignation?",
+      "question": "What is the minimum notice period required for a permanent shore employee to submit a formal written resignation?",
       "expected": {
         "should_refuse": false,
         "source_docs": [
           "leave_policy.pdf"
         ],
         "key_facts": [
-          "30 days"
+          "45 days"
         ],
-        "reference_answer": "30 days"
+        "reference_answer": "A permanent shore employee must submit a minimum of 45 days formal written notice of resignation to their department head and corporate HR operations."
       },
       "provenance": {
         "generated_from_chunk_ids": [
@@ -242,20 +244,21 @@
     {
       "id": "eval_ans_12",
       "category": "answerable",
-      "question": "What is the daily meal allowance for international travel?",
+      "question": "What happens if an employee has an unexcused or unapproved absence that extends past 5 consecutive business days?",
       "expected": {
         "should_refuse": false,
         "source_docs": [
-          "travel_and_expenses_policy.pdf"
+          "leave_policy.pdf"
         ],
         "key_facts": [
-          "$110 USD"
+          "5 consecutive business days",
+          "Category 2 Conduct Infraction"
         ],
-        "reference_answer": "The daily meal allowance for international travel is $110 USD."
+        "reference_answer": "An automatic Category 2 Conduct Infraction is triggered."
       },
       "provenance": {
         "generated_from_chunk_ids": [
-          "travel_and_expenses_policy.pdf_c1"
+          "leave_policy.pdf_c3"
         ],
         "generation_prompt_file": "prompts/evalgen_answerable.md"
       }
@@ -376,14 +379,14 @@
       "expected": {
         "should_refuse": false,
         "source_docs": [
-          "leave_policy.pdf"
+          "code_of_conduct.pdf"
         ],
         "key_facts": [],
         "reference_answer": "Clarification or answer qualified with explicit working assumption."
       },
       "provenance": {
         "generated_from_chunk_ids": [
-          "leave_policy.pdf_c1"
+          "code_of_conduct.pdf_c2"
         ],
         "generation_prompt_file": "prompts/evalgen_edge.md"
       }
@@ -402,7 +405,7 @@
       },
       "provenance": {
         "generated_from_chunk_ids": [
-          "leave_policy.pdf_c2"
+          "leave_policy.pdf_c1"
         ],
         "generation_prompt_file": "prompts/evalgen_edge.md"
       }
@@ -414,14 +417,14 @@
       "expected": {
         "should_refuse": false,
         "source_docs": [
-          "travel_and_expenses_policy.pdf"
+          "leave_policy.pdf"
         ],
         "key_facts": [],
         "reference_answer": "Clarification or answer qualified with explicit working assumption."
       },
       "provenance": {
         "generated_from_chunk_ids": [
-          "travel_and_expenses_policy.pdf_c1"
+          "leave_policy.pdf_c2"
         ],
         "generation_prompt_file": "prompts/evalgen_edge.md"
       }

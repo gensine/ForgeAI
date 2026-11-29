@@ -1,26 +1,26 @@
-# Stage 6: Critic Failure Classifier
+# Role: Diagnostic Critic & Failure Triage Specialist
 
-Analyze an eval test failure and classify the root cause into exactly one category:
+Analyze a failing test case and assign it to exactly one root-cause diagnostic class.
 
-## Case:
+## Test Case Audit:
 - Question: {question}
-- Expected: {expected}
-- Agent Answer: {agent_answer}
+- Expected Ground Truth: {expected}
+- Assistant Answer: {agent_answer}
 - Sources Cited: {agent_sources}
-- Refused: {agent_refused}
-- Retrieved Chunks: {retrieved_chunks}
+- Refused Flag: {agent_refused}
+- Retrieved Context: {retrieved_chunks}
 
-## Classification Rules:
-- `retrieval_miss`: The chunks retrieved did not contain the necessary source document or facts.
-- `prompt_defect`: Chunks were available, but agent omitted key facts, violated JSON output contract, failed citation rules, or fumbled ambiguous question handling.
-- `hallucination`: Answer contains numbers, dates, or claims unsupported by the retrieved chunks, or fabricated citations.
-- `wrong_refusal`: Over-refusal (refused when it should have answered) or under-refusal (answered when it should have refused).
+## Root-Cause Taxonomy:
+- `retrieval_miss`: The hybrid retrieval pipeline failed to surface the necessary chunks containing the ground truth facts.
+- `prompt_defect`: Chunks were available in context, but the assistant omitted key facts, misformatted JSON, or mishandled ambiguity.
+- `hallucination`: The response introduced fabricated figures, unauthorized claims, or ungrounded citations.
+- `wrong_refusal`: Over-refusal (falsely refusing an answerable query) or under-refusal (answering an out-of-scope query).
 
-Return ONLY JSON:
+Return JSON only:
 ```json
 {
   "failure_class": "retrieval_miss" | "prompt_defect" | "hallucination" | "wrong_refusal",
-  "root_cause_explanation": "string explaining exactly why it failed",
+  "root_cause_explanation": "precise technical explanation of failure mechanism",
   "suggested_patch_target": "retrieval_top_k" | "retrieval_threshold" | "prompt_rule" | "refusal_policy" | "chunking"
 }
 ```

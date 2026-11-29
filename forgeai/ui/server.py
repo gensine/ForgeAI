@@ -48,8 +48,9 @@ def get_demos():
     """Retrieve full artifact suites for Demo A and Demo B."""
     demos = []
     demo_dirs = [
-        {"id": "hr_policy", "name": "HR Policy Assistant", "path": Path("demos/hr_policy")},
-        {"id": "ship_spares", "name": "Ship Spares Procurement Assistant", "path": Path("demos/ship_spares")}
+        {"id": "hr_policy", "name": "Nordic Marine Logistics — HR Policy", "path": Path("demos/hr_policy")},
+        {"id": "ship_spares", "name": "Vanguard Fleet — Spares & Procurement", "path": Path("demos/ship_spares")},
+        {"id": "it_policy", "name": "Zephyr Cyber Defense — IT Security & VPN", "path": Path("demos/it_policy")}
     ]
 
     for d in demo_dirs:

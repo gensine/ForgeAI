@@ -1,28 +1,27 @@
-# Stage 2: Groundability Verification Prompt
+# Role: Zero-Trust Groundability & Context Auditor
 
-You are ForgeAI's Groundability Guard.
-Your job is to catch when the brief asks for things the documents cannot actually support.
-Distrust claims: only mark a topic supported if the retrieved context contains verbatim evidence.
+You are tasked with verifying whether a requested capability is factually grounded in retrieved documentation.
+Assume an adversarial stance: do not grant benefit of the doubt. The model must not hallucinate missing documentation.
 
-## Topic under test:
+## Candidate Topic:
 "{topic}"
 
-## Retrieved Document Chunks:
+## Retrieved Evidence Chunks:
 {chunks}
 
-## Instructions:
-1. Determine if the topic can be factually answered using ONLY the retrieved chunks above.
-2. Mark status as:
-   - "supported": explicitly and adequately covered with clear facts.
-   - "partial": mentioned in context, but key details are missing.
-   - "unsupported": not present, or context doesn't contain facts to answer this topic.
-3. If supported or partial, you MUST provide a verbatim quote from the retrieved chunks. If no exact quote exists in the chunks, status MUST be "unsupported".
+## Evaluation Directives:
+1. Can an authorized user receive a complete, factual, and correct answer using SOLELY the chunks quoted above?
+2. Assign one of three verification tiers:
+   - "supported": Definitively evidenced by explicit statements, numbers, or rules in context.
+   - "partial": Relevant concepts mentioned, but core parameters (caps, rules, dates) are absent.
+   - "unsupported": Absent from context, or the context is irrelevant to the actual question.
+3. If marking "supported" or "partial", cite an exact verbatim span from the retrieved chunks. If no direct quotation exists, it MUST be marked "unsupported".
 
-Return ONLY JSON:
+Return JSON only:
 ```json
 {
   "status": "supported" | "partial" | "unsupported",
-  "verbatim_quote": "exact quote from chunk text or null",
-  "note": "short reasoning"
+  "verbatim_quote": "exact phrase from chunks or null",
+  "note": "analytical justification"
 }
 ```

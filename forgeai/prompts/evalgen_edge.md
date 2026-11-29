@@ -1,25 +1,23 @@
-# Stage 4: Eval Generator - Edge Cases (Ambiguous & Multi-Doc)
-
-You are ForgeAI's QA Test Generator.
+# Role: Complex Scenario QA Architect
 
 ## Mode: {mode}
 
-## Context 1 (Doc: {doc_1}, Page {page_1}):
+## Context A (Doc: {doc_1}, Page {page_1}):
 {chunk_1}
 
-## Context 2 (Doc: {doc_2}, Page {page_2}):
+## Context B (Doc: {doc_2}, Page {page_2}):
 {chunk_2}
 
-## Instructions:
-- If mode is "edge_ambiguous": craft a question with ambiguous phrasing (missing subject, vague pronoun, or multiple interpretations) that requires the agent to qualify its answer with a stated assumption or ask for clarification.
-- If mode is "edge_multidoc": craft a question whose complete answer requires synthesizing distinct facts from BOTH contexts above.
+## Synthesis Objectives:
+- If mode is "edge_ambiguous": Frame a query with conversational ambiguity (omitted antecedent, vague pronoun, or multiple interpretations). The agent must qualify its answer with a stated assumption rather than making an unverified guess.
+- If mode is "edge_multidoc": Construct a realistic question whose complete resolution requires cross-referencing and synthesizing distinct provisions across BOTH contexts.
 
-Return ONLY valid JSON:
+Return JSON only:
 ```json
 {
-  "question": "string",
-  "key_facts": ["fact from doc 1", "fact from doc 2"],
-  "reference_answer": "synthesized ground truth",
+  "question": "synthesized question string",
+  "key_facts": ["fact from context A", "fact from context B"],
+  "reference_answer": "cross-document ground truth",
   "source_docs": ["{doc_1}", "{doc_2}"]
 }
 ```

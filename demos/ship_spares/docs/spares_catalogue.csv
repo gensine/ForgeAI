@@ -1,151 +1,151 @@
 part_no,description,vessel_class,supplier_id,unit_price,currency,lead_time_days,min_order_qty,in_stock
-SP-PMP-101,Pump Component Model Series-101,Container-Panamax,SUP-B,157.00,USD,8,2,9
-SP-VLV-102,Valve Component Model Series-102,Bulk-Capesize,SUP-A,194.00,USD,13,3,16
-SP-ELE-103,Electrical Component Model Series-103,All-Classes,SUP-B,231.00,USD,18,4,23
-SP-AUX-104,Auxiliary Component Model Series-104,Tanker-VLCC,SUP-A,268.00,USD,23,1,30
-SP-FIL-105,Filter Component Model Series-105,Container-Panamax,SUP-B,305.00,USD,28,2,37
-SP-ENG-106,Engine Component Model Series-106,Bulk-Capesize,SUP-A,342.00,USD,3,3,44
-SP-PMP-107,Pump Component Model Series-107,All-Classes,SUP-B,379.00,USD,8,4,6
-SP-VLV-108,Valve Component Model Series-108,Tanker-VLCC,SUP-A,416.00,USD,13,1,13
-SP-ELE-109,Electrical Component Model Series-109,Container-Panamax,SUP-B,453.00,USD,18,2,20
-SP-AUX-110,Auxiliary Component Model Series-110,Bulk-Capesize,SUP-A,490.00,USD,23,3,27
-SP-FIL-111,Filter Component Model Series-111,All-Classes,SUP-B,527.00,USD,28,4,34
-SP-ENG-112,Engine Component Model Series-112,Tanker-VLCC,SUP-A,564.00,USD,3,1,41
-SP-PMP-113,Pump Component Model Series-113,Container-Panamax,SUP-B,601.00,USD,8,2,3
-SP-VLV-114,Valve Component Model Series-114,Bulk-Capesize,SUP-A,638.00,USD,13,3,10
-SP-ELE-115,Electrical Component Model Series-115,All-Classes,SUP-B,675.00,USD,18,4,17
-SP-AUX-116,Auxiliary Component Model Series-116,Tanker-VLCC,SUP-A,712.00,USD,23,1,24
-SP-FIL-117,Filter Component Model Series-117,Container-Panamax,SUP-B,749.00,USD,28,2,31
-SP-ENG-118,Engine Component Model Series-118,Bulk-Capesize,SUP-A,786.00,USD,3,3,38
-SP-PMP-119,Pump Component Model Series-119,All-Classes,SUP-B,823.00,USD,8,4,45
-SP-VLV-120,Valve Component Model Series-100,Tanker-VLCC,SUP-A,860.00,USD,13,1,7
-SP-ELE-121,Electrical Component Model Series-101,Container-Panamax,SUP-B,897.00,USD,18,2,14
-SP-AUX-122,Auxiliary Component Model Series-102,Bulk-Capesize,SUP-A,934.00,USD,23,3,21
-SP-FIL-123,Filter Component Model Series-103,All-Classes,SUP-B,971.00,USD,28,4,28
-SP-ENG-124,Engine Component Model Series-104,Tanker-VLCC,SUP-A,1008.00,USD,3,1,35
-SP-PMP-125,Pump Component Model Series-105,Container-Panamax,SUP-B,1045.00,USD,8,2,42
-SP-VLV-126,Valve Component Model Series-106,Bulk-Capesize,SUP-A,1082.00,USD,13,3,4
-SP-ELE-127,Electrical Component Model Series-107,All-Classes,SUP-B,1119.00,USD,18,4,11
-SP-AUX-128,Auxiliary Component Model Series-108,Tanker-VLCC,SUP-A,1156.00,USD,23,1,18
-SP-FIL-129,Filter Component Model Series-109,Container-Panamax,SUP-B,1193.00,USD,28,2,25
-SP-ENG-130,Engine Component Model Series-110,Bulk-Capesize,SUP-A,1230.00,USD,3,3,32
-SP-PMP-131,Pump Component Model Series-111,All-Classes,SUP-B,1267.00,USD,8,4,39
-SP-VLV-132,Valve Component Model Series-112,Tanker-VLCC,SUP-A,1304.00,USD,13,1,46
-SP-ELE-133,Electrical Component Model Series-113,Container-Panamax,SUP-B,1341.00,USD,18,2,8
-SP-AUX-134,Auxiliary Component Model Series-114,Bulk-Capesize,SUP-A,1378.00,USD,23,3,15
-SP-FIL-135,Filter Component Model Series-115,All-Classes,SUP-B,1415.00,USD,28,4,22
-SP-ENG-136,Engine Component Model Series-116,Tanker-VLCC,SUP-A,1452.00,USD,3,1,29
-SP-PMP-137,Pump Component Model Series-117,Container-Panamax,SUP-B,1489.00,USD,8,2,36
-SP-VLV-138,Valve Component Model Series-118,Bulk-Capesize,SUP-A,1526.00,USD,13,3,43
-SP-ELE-139,Electrical Component Model Series-119,All-Classes,SUP-B,1563.00,USD,18,4,5
-SP-AUX-140,Auxiliary Component Model Series-100,Tanker-VLCC,SUP-A,1600.00,USD,23,1,12
-SP-FIL-141,Filter Component Model Series-101,Container-Panamax,SUP-B,1637.00,USD,28,2,19
-SP-ENG-142,Engine Component Model Series-102,Bulk-Capesize,SUP-A,1674.00,USD,3,3,26
-SP-PMP-143,Pump Component Model Series-103,All-Classes,SUP-B,1711.00,USD,8,4,33
-SP-VLV-144,Valve Component Model Series-104,Tanker-VLCC,SUP-A,1748.00,USD,13,1,40
-SP-ELE-145,Electrical Component Model Series-105,Container-Panamax,SUP-B,1785.00,USD,18,2,2
-SP-AUX-146,Auxiliary Component Model Series-106,Bulk-Capesize,SUP-A,1822.00,USD,23,3,9
-SP-FIL-147,Filter Component Model Series-107,All-Classes,SUP-B,1859.00,USD,28,4,16
-SP-ENG-148,Engine Component Model Series-108,Tanker-VLCC,SUP-A,1896.00,USD,3,1,23
-SP-PMP-149,Pump Component Model Series-109,Container-Panamax,SUP-B,1933.00,USD,8,2,30
-SP-VLV-150,Valve Component Model Series-110,Bulk-Capesize,SUP-A,1970.00,USD,13,3,37
-SP-ELE-151,Electrical Component Model Series-111,All-Classes,SUP-B,2007.00,USD,18,4,44
-SP-AUX-152,Auxiliary Component Model Series-112,Tanker-VLCC,SUP-A,2044.00,USD,23,1,6
-SP-FIL-153,Filter Component Model Series-113,Container-Panamax,SUP-B,2081.00,USD,28,2,13
-SP-ENG-154,Engine Component Model Series-114,Bulk-Capesize,SUP-A,2118.00,USD,3,3,20
-SP-PMP-155,Pump Component Model Series-115,All-Classes,SUP-B,2155.00,USD,8,4,27
-SP-VLV-156,Valve Component Model Series-116,Tanker-VLCC,SUP-A,2192.00,USD,13,1,34
-SP-ELE-157,Electrical Component Model Series-117,Container-Panamax,SUP-B,2229.00,USD,18,2,41
-SP-AUX-158,Auxiliary Component Model Series-118,Bulk-Capesize,SUP-A,2266.00,USD,23,3,3
-SP-FIL-159,Filter Component Model Series-119,All-Classes,SUP-B,2303.00,USD,28,4,10
-SP-ENG-160,Engine Component Model Series-100,Tanker-VLCC,SUP-A,2340.00,USD,3,1,17
-SP-PMP-161,Pump Component Model Series-101,Container-Panamax,SUP-B,2377.00,USD,8,2,24
-SP-VLV-162,Valve Component Model Series-102,Bulk-Capesize,SUP-A,2414.00,USD,13,3,31
-SP-ELE-163,Electrical Component Model Series-103,All-Classes,SUP-B,2451.00,USD,18,4,38
-SP-AUX-164,Auxiliary Component Model Series-104,Tanker-VLCC,SUP-A,2488.00,USD,23,1,45
-SP-FIL-165,Filter Component Model Series-105,Container-Panamax,SUP-B,2525.00,USD,28,2,7
-SP-ENG-166,Engine Component Model Series-106,Bulk-Capesize,SUP-A,2562.00,USD,3,3,14
-SP-PMP-167,Pump Component Model Series-107,All-Classes,SUP-B,2599.00,USD,8,4,21
-SP-VLV-168,Valve Component Model Series-108,Tanker-VLCC,SUP-A,136.00,USD,13,1,28
-SP-ELE-169,Electrical Component Model Series-109,Container-Panamax,SUP-B,173.00,USD,18,2,35
-SP-AUX-170,Auxiliary Component Model Series-110,Bulk-Capesize,SUP-A,210.00,USD,23,3,42
-SP-FIL-171,Filter Component Model Series-111,All-Classes,SUP-B,247.00,USD,28,4,4
-SP-ENG-172,Engine Component Model Series-112,Tanker-VLCC,SUP-A,284.00,USD,3,1,11
-SP-PMP-173,Pump Component Model Series-113,Container-Panamax,SUP-B,321.00,USD,8,2,18
-SP-VLV-174,Valve Component Model Series-114,Bulk-Capesize,SUP-A,358.00,USD,13,3,25
-SP-ELE-175,Electrical Component Model Series-115,All-Classes,SUP-B,395.00,USD,18,4,32
-SP-AUX-176,Auxiliary Component Model Series-116,Tanker-VLCC,SUP-A,432.00,USD,23,1,39
-SP-FIL-177,Filter Component Model Series-117,Container-Panamax,SUP-B,469.00,USD,28,2,46
-SP-ENG-178,Engine Component Model Series-118,Bulk-Capesize,SUP-A,506.00,USD,3,3,8
-SP-PMP-179,Pump Component Model Series-119,All-Classes,SUP-B,543.00,USD,8,4,15
-SP-VLV-180,Valve Component Model Series-100,Tanker-VLCC,SUP-A,580.00,USD,13,1,22
-SP-ELE-181,Electrical Component Model Series-101,Container-Panamax,SUP-B,617.00,USD,18,2,29
-SP-AUX-182,Auxiliary Component Model Series-102,Bulk-Capesize,SUP-A,654.00,USD,23,3,36
-SP-FIL-183,Filter Component Model Series-103,All-Classes,SUP-B,691.00,USD,28,4,43
-SP-ENG-184,Engine Component Model Series-104,Tanker-VLCC,SUP-A,728.00,USD,3,1,5
-SP-PMP-185,Pump Component Model Series-105,Container-Panamax,SUP-B,765.00,USD,8,2,12
-SP-VLV-186,Valve Component Model Series-106,Bulk-Capesize,SUP-A,802.00,USD,13,3,19
-SP-ELE-187,Electrical Component Model Series-107,All-Classes,SUP-B,839.00,USD,18,4,26
-SP-AUX-188,Auxiliary Component Model Series-108,Tanker-VLCC,SUP-A,876.00,USD,23,1,33
-SP-FIL-189,Filter Component Model Series-109,Container-Panamax,SUP-B,913.00,USD,28,2,40
-SP-ENG-190,Engine Component Model Series-110,Bulk-Capesize,SUP-A,950.00,USD,3,3,2
-SP-PMP-191,Pump Component Model Series-111,All-Classes,SUP-B,987.00,USD,8,4,9
-SP-VLV-192,Valve Component Model Series-112,Tanker-VLCC,SUP-A,1024.00,USD,13,1,16
-SP-ELE-193,Electrical Component Model Series-113,Container-Panamax,SUP-B,1061.00,USD,18,2,23
-SP-AUX-194,Auxiliary Component Model Series-114,Bulk-Capesize,SUP-A,1098.00,USD,23,3,30
-SP-FIL-195,Filter Component Model Series-115,All-Classes,SUP-B,1135.00,USD,28,4,37
-SP-ENG-196,Engine Component Model Series-116,Tanker-VLCC,SUP-A,1172.00,USD,3,1,44
-SP-PMP-197,Pump Component Model Series-117,Container-Panamax,SUP-B,1209.00,USD,8,2,6
-SP-VLV-198,Valve Component Model Series-118,Bulk-Capesize,SUP-A,1246.00,USD,13,3,13
-SP-ELE-199,Electrical Component Model Series-119,All-Classes,SUP-B,1283.00,USD,18,4,20
-SP-AUX-200,Auxiliary Component Model Series-100,Tanker-VLCC,SUP-A,1320.00,USD,23,1,27
-SP-FIL-201,Filter Component Model Series-101,Container-Panamax,SUP-B,1357.00,USD,28,2,34
-SP-ENG-202,Engine Component Model Series-102,Bulk-Capesize,SUP-A,1394.00,USD,3,3,41
-SP-PMP-203,Pump Component Model Series-103,All-Classes,SUP-B,1431.00,USD,8,4,3
-SP-VLV-204,Valve Component Model Series-104,Tanker-VLCC,SUP-A,1468.00,USD,13,1,10
-SP-ELE-205,Electrical Component Model Series-105,Container-Panamax,SUP-B,1505.00,USD,18,2,17
-SP-AUX-206,Auxiliary Component Model Series-106,Bulk-Capesize,SUP-A,1542.00,USD,23,3,24
-SP-FIL-207,Filter Component Model Series-107,All-Classes,SUP-B,1579.00,USD,28,4,31
-SP-ENG-208,Engine Component Model Series-108,Tanker-VLCC,SUP-A,1616.00,USD,3,1,38
-SP-PMP-209,Pump Component Model Series-109,Container-Panamax,SUP-B,1653.00,USD,8,2,45
-SP-VLV-210,Valve Component Model Series-110,Bulk-Capesize,SUP-A,1690.00,USD,13,3,7
-SP-ELE-211,Electrical Component Model Series-111,All-Classes,SUP-B,1727.00,USD,18,4,14
-SP-AUX-212,Auxiliary Component Model Series-112,Tanker-VLCC,SUP-A,1764.00,USD,23,1,21
-SP-FIL-213,Filter Component Model Series-113,Container-Panamax,SUP-B,1801.00,USD,28,2,28
-SP-ENG-214,Engine Component Model Series-114,Bulk-Capesize,SUP-A,1838.00,USD,3,3,35
-SP-PMP-215,Pump Component Model Series-115,All-Classes,SUP-B,1875.00,USD,8,4,42
-SP-VLV-216,Valve Component Model Series-116,Tanker-VLCC,SUP-A,1912.00,USD,13,1,4
-SP-ELE-217,Electrical Component Model Series-117,Container-Panamax,SUP-B,1949.00,USD,18,2,11
-SP-AUX-218,Auxiliary Component Model Series-118,Bulk-Capesize,SUP-A,1986.00,USD,23,3,18
-SP-FIL-219,Filter Component Model Series-119,All-Classes,SUP-B,2023.00,USD,28,4,25
-SP-ENG-220,Engine Component Model Series-100,Tanker-VLCC,SUP-A,2060.00,USD,3,1,32
-SP-PMP-221,Pump Component Model Series-101,Container-Panamax,SUP-B,2097.00,USD,8,2,39
-SP-VLV-222,Valve Component Model Series-102,Bulk-Capesize,SUP-A,2134.00,USD,13,3,46
-SP-ELE-223,Electrical Component Model Series-103,All-Classes,SUP-B,2171.00,USD,18,4,8
-SP-AUX-224,Auxiliary Component Model Series-104,Tanker-VLCC,SUP-A,2208.00,USD,23,1,15
-SP-FIL-225,Filter Component Model Series-105,Container-Panamax,SUP-B,2245.00,USD,28,2,22
-SP-ENG-226,Engine Component Model Series-106,Bulk-Capesize,SUP-A,2282.00,USD,3,3,29
-SP-PMP-227,Pump Component Model Series-107,All-Classes,SUP-B,2319.00,USD,8,4,36
-SP-VLV-228,Valve Component Model Series-108,Tanker-VLCC,SUP-A,2356.00,USD,13,1,43
-SP-ELE-229,Electrical Component Model Series-109,Container-Panamax,SUP-B,2393.00,USD,18,2,5
-SP-AUX-230,Auxiliary Component Model Series-110,Bulk-Capesize,SUP-A,2430.00,USD,23,3,12
-SP-FIL-231,Filter Component Model Series-111,All-Classes,SUP-B,2467.00,USD,28,4,19
-SP-ENG-232,Engine Component Model Series-112,Tanker-VLCC,SUP-A,2504.00,USD,3,1,26
-SP-PMP-233,Pump Component Model Series-113,Container-Panamax,SUP-B,2541.00,USD,8,2,33
-SP-VLV-234,Valve Component Model Series-114,Bulk-Capesize,SUP-A,2578.00,USD,13,3,40
-SP-ELE-235,Electrical Component Model Series-115,All-Classes,SUP-B,2615.00,USD,18,4,2
-SP-AUX-236,Auxiliary Component Model Series-116,Tanker-VLCC,SUP-A,152.00,USD,23,1,9
-SP-FIL-237,Filter Component Model Series-117,Container-Panamax,SUP-B,189.00,USD,28,2,16
-SP-ENG-238,Engine Component Model Series-118,Bulk-Capesize,SUP-A,226.00,USD,3,3,23
-SP-PMP-239,Pump Component Model Series-119,All-Classes,SUP-B,263.00,USD,8,4,30
-SP-VLV-240,Valve Component Model Series-100,Tanker-VLCC,SUP-A,300.00,USD,13,1,37
-SP-ELE-241,Electrical Component Model Series-101,Container-Panamax,SUP-B,337.00,USD,18,2,44
-SP-AUX-242,Auxiliary Component Model Series-102,Bulk-Capesize,SUP-A,374.00,USD,23,3,6
-SP-FIL-243,Filter Component Model Series-103,All-Classes,SUP-B,411.00,USD,28,4,13
-SP-ENG-244,Engine Component Model Series-104,Tanker-VLCC,SUP-A,448.00,USD,3,1,20
-SP-PMP-245,Pump Component Model Series-105,Container-Panamax,SUP-B,485.00,USD,8,2,27
-SP-VLV-246,Valve Component Model Series-106,Bulk-Capesize,SUP-A,522.00,USD,13,3,34
-SP-ELE-247,Electrical Component Model Series-107,All-Classes,SUP-B,559.00,USD,18,4,41
-SP-AUX-248,Auxiliary Component Model Series-108,Tanker-VLCC,SUP-A,596.00,USD,23,1,3
-SP-FIL-249,Filter Component Model Series-109,Container-Panamax,SUP-B,633.00,USD,28,2,10
-SP-ENG-250,Engine Component Model Series-110,Bulk-Capesize,SUP-A,670.00,USD,3,3,17
+VMS-PMP-101,Centrifugal Ballast Pump Impeller Grade-M101,Post-Panamax-DualFuel,SUP-RVS,188.00,USD,10,2,11
+VMS-VLV-102,High-Pressure Hydraulic Safety Valve Grade-M102,Capesize-LNG,SUP-BDC,231.00,USD,16,3,19
+VMS-ELE-103,Switchboard Circuit Breaker 630A Grade-M103,All-Vessel-Classes,SUP-RVS,274.00,USD,22,1,27
+VMS-AUX-104,Desalination RO Membrane Cartridge Grade-M104,Suezmax-Eco,SUP-BDC,317.00,USD,28,2,35
+VMS-FIL-105,Heavy Fuel Oil Duplex Filter Element Grade-M105,Post-Panamax-DualFuel,SUP-RVS,360.00,USD,34,3,43
+VMS-ENG-106,Fuel Injection Valve Assembly Grade-M106,Capesize-LNG,SUP-BDC,403.00,USD,8,1,51
+VMS-PMP-107,Centrifugal Ballast Pump Impeller Grade-M107,All-Vessel-Classes,SUP-RVS,446.00,USD,14,2,9
+VMS-VLV-108,High-Pressure Hydraulic Safety Valve Grade-M108,Suezmax-Eco,SUP-BDC,489.00,USD,20,3,17
+VMS-ELE-109,Switchboard Circuit Breaker 630A Grade-M109,Post-Panamax-DualFuel,SUP-RVS,532.00,USD,26,1,25
+VMS-AUX-110,Desalination RO Membrane Cartridge Grade-M110,Capesize-LNG,SUP-BDC,575.00,USD,32,2,33
+VMS-FIL-111,Heavy Fuel Oil Duplex Filter Element Grade-M111,All-Vessel-Classes,SUP-RVS,618.00,USD,6,3,41
+VMS-ENG-112,Fuel Injection Valve Assembly Grade-M112,Suezmax-Eco,SUP-BDC,661.00,USD,12,1,49
+VMS-PMP-113,Centrifugal Ballast Pump Impeller Grade-M113,Post-Panamax-DualFuel,SUP-RVS,704.00,USD,18,2,7
+VMS-VLV-114,High-Pressure Hydraulic Safety Valve Grade-M114,Capesize-LNG,SUP-BDC,747.00,USD,24,3,15
+VMS-ELE-115,Switchboard Circuit Breaker 630A Grade-M115,All-Vessel-Classes,SUP-RVS,790.00,USD,30,1,23
+VMS-AUX-116,Desalination RO Membrane Cartridge Grade-M116,Suezmax-Eco,SUP-BDC,833.00,USD,4,2,31
+VMS-FIL-117,Heavy Fuel Oil Duplex Filter Element Grade-M117,Post-Panamax-DualFuel,SUP-RVS,876.00,USD,10,3,39
+VMS-ENG-118,Fuel Injection Valve Assembly Grade-M118,Capesize-LNG,SUP-BDC,919.00,USD,16,1,47
+VMS-PMP-119,Centrifugal Ballast Pump Impeller Grade-M119,All-Vessel-Classes,SUP-RVS,962.00,USD,22,2,5
+VMS-VLV-120,High-Pressure Hydraulic Safety Valve Grade-M120,Suezmax-Eco,SUP-BDC,1005.00,USD,28,3,13
+VMS-ELE-121,Switchboard Circuit Breaker 630A Grade-M121,Post-Panamax-DualFuel,SUP-RVS,1048.00,USD,34,1,21
+VMS-AUX-122,Desalination RO Membrane Cartridge Grade-M122,Capesize-LNG,SUP-BDC,1091.00,USD,8,2,29
+VMS-FIL-123,Heavy Fuel Oil Duplex Filter Element Grade-M123,All-Vessel-Classes,SUP-RVS,1134.00,USD,14,3,37
+VMS-ENG-124,Fuel Injection Valve Assembly Grade-M124,Suezmax-Eco,SUP-BDC,1177.00,USD,20,1,45
+VMS-PMP-125,Centrifugal Ballast Pump Impeller Grade-M100,Post-Panamax-DualFuel,SUP-RVS,1220.00,USD,26,2,3
+VMS-VLV-126,High-Pressure Hydraulic Safety Valve Grade-M101,Capesize-LNG,SUP-BDC,1263.00,USD,32,3,11
+VMS-ELE-127,Switchboard Circuit Breaker 630A Grade-M102,All-Vessel-Classes,SUP-RVS,1306.00,USD,6,1,19
+VMS-AUX-128,Desalination RO Membrane Cartridge Grade-M103,Suezmax-Eco,SUP-BDC,1349.00,USD,12,2,27
+VMS-FIL-129,Heavy Fuel Oil Duplex Filter Element Grade-M104,Post-Panamax-DualFuel,SUP-RVS,1392.00,USD,18,3,35
+VMS-ENG-130,Fuel Injection Valve Assembly Grade-M105,Capesize-LNG,SUP-BDC,1435.00,USD,24,1,43
+VMS-PMP-131,Centrifugal Ballast Pump Impeller Grade-M106,All-Vessel-Classes,SUP-RVS,1478.00,USD,30,2,51
+VMS-VLV-132,High-Pressure Hydraulic Safety Valve Grade-M107,Suezmax-Eco,SUP-BDC,1521.00,USD,4,3,9
+VMS-ELE-133,Switchboard Circuit Breaker 630A Grade-M108,Post-Panamax-DualFuel,SUP-RVS,1564.00,USD,10,1,17
+VMS-AUX-134,Desalination RO Membrane Cartridge Grade-M109,Capesize-LNG,SUP-BDC,1607.00,USD,16,2,25
+VMS-FIL-135,Heavy Fuel Oil Duplex Filter Element Grade-M110,All-Vessel-Classes,SUP-RVS,1650.00,USD,22,3,33
+VMS-ENG-136,Fuel Injection Valve Assembly Grade-M111,Suezmax-Eco,SUP-BDC,1693.00,USD,28,1,41
+VMS-PMP-137,Centrifugal Ballast Pump Impeller Grade-M112,Post-Panamax-DualFuel,SUP-RVS,1736.00,USD,34,2,49
+VMS-VLV-138,High-Pressure Hydraulic Safety Valve Grade-M113,Capesize-LNG,SUP-BDC,1779.00,USD,8,3,7
+VMS-ELE-139,Switchboard Circuit Breaker 630A Grade-M114,All-Vessel-Classes,SUP-RVS,1822.00,USD,14,1,15
+VMS-AUX-140,Desalination RO Membrane Cartridge Grade-M115,Suezmax-Eco,SUP-BDC,1865.00,USD,20,2,23
+VMS-FIL-141,Heavy Fuel Oil Duplex Filter Element Grade-M116,Post-Panamax-DualFuel,SUP-RVS,1908.00,USD,26,3,31
+VMS-ENG-142,Fuel Injection Valve Assembly Grade-M117,Capesize-LNG,SUP-BDC,1951.00,USD,32,1,39
+VMS-PMP-143,Centrifugal Ballast Pump Impeller Grade-M118,All-Vessel-Classes,SUP-RVS,1994.00,USD,6,2,47
+VMS-VLV-144,High-Pressure Hydraulic Safety Valve Grade-M119,Suezmax-Eco,SUP-BDC,2037.00,USD,12,3,5
+VMS-ELE-145,Switchboard Circuit Breaker 630A Grade-M120,Post-Panamax-DualFuel,SUP-RVS,2080.00,USD,18,1,13
+VMS-AUX-146,Desalination RO Membrane Cartridge Grade-M121,Capesize-LNG,SUP-BDC,2123.00,USD,24,2,21
+VMS-FIL-147,Heavy Fuel Oil Duplex Filter Element Grade-M122,All-Vessel-Classes,SUP-RVS,2166.00,USD,30,3,29
+VMS-ENG-148,Fuel Injection Valve Assembly Grade-M123,Suezmax-Eco,SUP-BDC,2209.00,USD,4,1,37
+VMS-PMP-149,Centrifugal Ballast Pump Impeller Grade-M124,Post-Panamax-DualFuel,SUP-RVS,2252.00,USD,10,2,45
+VMS-VLV-150,High-Pressure Hydraulic Safety Valve Grade-M100,Capesize-LNG,SUP-BDC,2295.00,USD,16,3,3
+VMS-ELE-151,Switchboard Circuit Breaker 630A Grade-M101,All-Vessel-Classes,SUP-RVS,2338.00,USD,22,1,11
+VMS-AUX-152,Desalination RO Membrane Cartridge Grade-M102,Suezmax-Eco,SUP-BDC,2381.00,USD,28,2,19
+VMS-FIL-153,Heavy Fuel Oil Duplex Filter Element Grade-M103,Post-Panamax-DualFuel,SUP-RVS,2424.00,USD,34,3,27
+VMS-ENG-154,Fuel Injection Valve Assembly Grade-M104,Capesize-LNG,SUP-BDC,2467.00,USD,8,1,35
+VMS-PMP-155,Centrifugal Ballast Pump Impeller Grade-M105,All-Vessel-Classes,SUP-RVS,2510.00,USD,14,2,43
+VMS-VLV-156,High-Pressure Hydraulic Safety Valve Grade-M106,Suezmax-Eco,SUP-BDC,2553.00,USD,20,3,51
+VMS-ELE-157,Switchboard Circuit Breaker 630A Grade-M107,Post-Panamax-DualFuel,SUP-RVS,2596.00,USD,26,1,9
+VMS-AUX-158,Desalination RO Membrane Cartridge Grade-M108,Capesize-LNG,SUP-BDC,2639.00,USD,32,2,17
+VMS-FIL-159,Heavy Fuel Oil Duplex Filter Element Grade-M109,All-Vessel-Classes,SUP-RVS,2682.00,USD,6,3,25
+VMS-ENG-160,Fuel Injection Valve Assembly Grade-M110,Suezmax-Eco,SUP-BDC,2725.00,USD,12,1,33
+VMS-PMP-161,Centrifugal Ballast Pump Impeller Grade-M111,Post-Panamax-DualFuel,SUP-RVS,2768.00,USD,18,2,41
+VMS-VLV-162,High-Pressure Hydraulic Safety Valve Grade-M112,Capesize-LNG,SUP-BDC,2811.00,USD,24,3,49
+VMS-ELE-163,Switchboard Circuit Breaker 630A Grade-M113,All-Vessel-Classes,SUP-RVS,2854.00,USD,30,1,7
+VMS-AUX-164,Desalination RO Membrane Cartridge Grade-M114,Suezmax-Eco,SUP-BDC,2897.00,USD,4,2,15
+VMS-FIL-165,Heavy Fuel Oil Duplex Filter Element Grade-M115,Post-Panamax-DualFuel,SUP-RVS,2940.00,USD,10,3,23
+VMS-ENG-166,Fuel Injection Valve Assembly Grade-M116,Capesize-LNG,SUP-BDC,2983.00,USD,16,1,31
+VMS-PMP-167,Centrifugal Ballast Pump Impeller Grade-M117,All-Vessel-Classes,SUP-RVS,176.00,USD,22,2,39
+VMS-VLV-168,High-Pressure Hydraulic Safety Valve Grade-M118,Suezmax-Eco,SUP-BDC,219.00,USD,28,3,47
+VMS-ELE-169,Switchboard Circuit Breaker 630A Grade-M119,Post-Panamax-DualFuel,SUP-RVS,262.00,USD,34,1,5
+VMS-AUX-170,Desalination RO Membrane Cartridge Grade-M120,Capesize-LNG,SUP-BDC,305.00,USD,8,2,13
+VMS-FIL-171,Heavy Fuel Oil Duplex Filter Element Grade-M121,All-Vessel-Classes,SUP-RVS,348.00,USD,14,3,21
+VMS-ENG-172,Fuel Injection Valve Assembly Grade-M122,Suezmax-Eco,SUP-BDC,391.00,USD,20,1,29
+VMS-PMP-173,Centrifugal Ballast Pump Impeller Grade-M123,Post-Panamax-DualFuel,SUP-RVS,434.00,USD,26,2,37
+VMS-VLV-174,High-Pressure Hydraulic Safety Valve Grade-M124,Capesize-LNG,SUP-BDC,477.00,USD,32,3,45
+VMS-ELE-175,Switchboard Circuit Breaker 630A Grade-M100,All-Vessel-Classes,SUP-RVS,520.00,USD,6,1,3
+VMS-AUX-176,Desalination RO Membrane Cartridge Grade-M101,Suezmax-Eco,SUP-BDC,563.00,USD,12,2,11
+VMS-FIL-177,Heavy Fuel Oil Duplex Filter Element Grade-M102,Post-Panamax-DualFuel,SUP-RVS,606.00,USD,18,3,19
+VMS-ENG-178,Fuel Injection Valve Assembly Grade-M103,Capesize-LNG,SUP-BDC,649.00,USD,24,1,27
+VMS-PMP-179,Centrifugal Ballast Pump Impeller Grade-M104,All-Vessel-Classes,SUP-RVS,692.00,USD,30,2,35
+VMS-VLV-180,High-Pressure Hydraulic Safety Valve Grade-M105,Suezmax-Eco,SUP-BDC,735.00,USD,4,3,43
+VMS-ELE-181,Switchboard Circuit Breaker 630A Grade-M106,Post-Panamax-DualFuel,SUP-RVS,778.00,USD,10,1,51
+VMS-AUX-182,Desalination RO Membrane Cartridge Grade-M107,Capesize-LNG,SUP-BDC,821.00,USD,16,2,9
+VMS-FIL-183,Heavy Fuel Oil Duplex Filter Element Grade-M108,All-Vessel-Classes,SUP-RVS,864.00,USD,22,3,17
+VMS-ENG-184,Fuel Injection Valve Assembly Grade-M109,Suezmax-Eco,SUP-BDC,907.00,USD,28,1,25
+VMS-PMP-185,Centrifugal Ballast Pump Impeller Grade-M110,Post-Panamax-DualFuel,SUP-RVS,950.00,USD,34,2,33
+VMS-VLV-186,High-Pressure Hydraulic Safety Valve Grade-M111,Capesize-LNG,SUP-BDC,993.00,USD,8,3,41
+VMS-ELE-187,Switchboard Circuit Breaker 630A Grade-M112,All-Vessel-Classes,SUP-RVS,1036.00,USD,14,1,49
+VMS-AUX-188,Desalination RO Membrane Cartridge Grade-M113,Suezmax-Eco,SUP-BDC,1079.00,USD,20,2,7
+VMS-FIL-189,Heavy Fuel Oil Duplex Filter Element Grade-M114,Post-Panamax-DualFuel,SUP-RVS,1122.00,USD,26,3,15
+VMS-ENG-190,Fuel Injection Valve Assembly Grade-M115,Capesize-LNG,SUP-BDC,1165.00,USD,32,1,23
+VMS-PMP-191,Centrifugal Ballast Pump Impeller Grade-M116,All-Vessel-Classes,SUP-RVS,1208.00,USD,6,2,31
+VMS-VLV-192,High-Pressure Hydraulic Safety Valve Grade-M117,Suezmax-Eco,SUP-BDC,1251.00,USD,12,3,39
+VMS-ELE-193,Switchboard Circuit Breaker 630A Grade-M118,Post-Panamax-DualFuel,SUP-RVS,1294.00,USD,18,1,47
+VMS-AUX-194,Desalination RO Membrane Cartridge Grade-M119,Capesize-LNG,SUP-BDC,1337.00,USD,24,2,5
+VMS-FIL-195,Heavy Fuel Oil Duplex Filter Element Grade-M120,All-Vessel-Classes,SUP-RVS,1380.00,USD,30,3,13
+VMS-ENG-196,Fuel Injection Valve Assembly Grade-M121,Suezmax-Eco,SUP-BDC,1423.00,USD,4,1,21
+VMS-PMP-197,Centrifugal Ballast Pump Impeller Grade-M122,Post-Panamax-DualFuel,SUP-RVS,1466.00,USD,10,2,29
+VMS-VLV-198,High-Pressure Hydraulic Safety Valve Grade-M123,Capesize-LNG,SUP-BDC,1509.00,USD,16,3,37
+VMS-ELE-199,Switchboard Circuit Breaker 630A Grade-M124,All-Vessel-Classes,SUP-RVS,1552.00,USD,22,1,45
+VMS-AUX-200,Desalination RO Membrane Cartridge Grade-M100,Suezmax-Eco,SUP-BDC,1595.00,USD,28,2,3
+VMS-FIL-201,Heavy Fuel Oil Duplex Filter Element Grade-M101,Post-Panamax-DualFuel,SUP-RVS,1638.00,USD,34,3,11
+VMS-ENG-202,Fuel Injection Valve Assembly Grade-M102,Capesize-LNG,SUP-BDC,1681.00,USD,8,1,19
+VMS-PMP-203,Centrifugal Ballast Pump Impeller Grade-M103,All-Vessel-Classes,SUP-RVS,1724.00,USD,14,2,27
+VMS-VLV-204,High-Pressure Hydraulic Safety Valve Grade-M104,Suezmax-Eco,SUP-BDC,1767.00,USD,20,3,35
+VMS-ELE-205,Switchboard Circuit Breaker 630A Grade-M105,Post-Panamax-DualFuel,SUP-RVS,1810.00,USD,26,1,43
+VMS-AUX-206,Desalination RO Membrane Cartridge Grade-M106,Capesize-LNG,SUP-BDC,1853.00,USD,32,2,51
+VMS-FIL-207,Heavy Fuel Oil Duplex Filter Element Grade-M107,All-Vessel-Classes,SUP-RVS,1896.00,USD,6,3,9
+VMS-ENG-208,Fuel Injection Valve Assembly Grade-M108,Suezmax-Eco,SUP-BDC,1939.00,USD,12,1,17
+VMS-PMP-209,Centrifugal Ballast Pump Impeller Grade-M109,Post-Panamax-DualFuel,SUP-RVS,1982.00,USD,18,2,25
+VMS-VLV-210,High-Pressure Hydraulic Safety Valve Grade-M110,Capesize-LNG,SUP-BDC,2025.00,USD,24,3,33
+VMS-ELE-211,Switchboard Circuit Breaker 630A Grade-M111,All-Vessel-Classes,SUP-RVS,2068.00,USD,30,1,41
+VMS-AUX-212,Desalination RO Membrane Cartridge Grade-M112,Suezmax-Eco,SUP-BDC,2111.00,USD,4,2,49
+VMS-FIL-213,Heavy Fuel Oil Duplex Filter Element Grade-M113,Post-Panamax-DualFuel,SUP-RVS,2154.00,USD,10,3,7
+VMS-ENG-214,Fuel Injection Valve Assembly Grade-M114,Capesize-LNG,SUP-BDC,2197.00,USD,16,1,15
+VMS-PMP-215,Centrifugal Ballast Pump Impeller Grade-M115,All-Vessel-Classes,SUP-RVS,2240.00,USD,22,2,23
+VMS-VLV-216,High-Pressure Hydraulic Safety Valve Grade-M116,Suezmax-Eco,SUP-BDC,2283.00,USD,28,3,31
+VMS-ELE-217,Switchboard Circuit Breaker 630A Grade-M117,Post-Panamax-DualFuel,SUP-RVS,2326.00,USD,34,1,39
+VMS-AUX-218,Desalination RO Membrane Cartridge Grade-M118,Capesize-LNG,SUP-BDC,2369.00,USD,8,2,47
+VMS-FIL-219,Heavy Fuel Oil Duplex Filter Element Grade-M119,All-Vessel-Classes,SUP-RVS,2412.00,USD,14,3,5
+VMS-ENG-220,Fuel Injection Valve Assembly Grade-M120,Suezmax-Eco,SUP-BDC,2455.00,USD,20,1,13
+VMS-PMP-221,Centrifugal Ballast Pump Impeller Grade-M121,Post-Panamax-DualFuel,SUP-RVS,2498.00,USD,26,2,21
+VMS-VLV-222,High-Pressure Hydraulic Safety Valve Grade-M122,Capesize-LNG,SUP-BDC,2541.00,USD,32,3,29
+VMS-ELE-223,Switchboard Circuit Breaker 630A Grade-M123,All-Vessel-Classes,SUP-RVS,2584.00,USD,6,1,37
+VMS-AUX-224,Desalination RO Membrane Cartridge Grade-M124,Suezmax-Eco,SUP-BDC,2627.00,USD,12,2,45
+VMS-FIL-225,Heavy Fuel Oil Duplex Filter Element Grade-M100,Post-Panamax-DualFuel,SUP-RVS,2670.00,USD,18,3,3
+VMS-ENG-226,Fuel Injection Valve Assembly Grade-M101,Capesize-LNG,SUP-BDC,2713.00,USD,24,1,11
+VMS-PMP-227,Centrifugal Ballast Pump Impeller Grade-M102,All-Vessel-Classes,SUP-RVS,2756.00,USD,30,2,19
+VMS-VLV-228,High-Pressure Hydraulic Safety Valve Grade-M103,Suezmax-Eco,SUP-BDC,2799.00,USD,4,3,27
+VMS-ELE-229,Switchboard Circuit Breaker 630A Grade-M104,Post-Panamax-DualFuel,SUP-RVS,2842.00,USD,10,1,35
+VMS-AUX-230,Desalination RO Membrane Cartridge Grade-M105,Capesize-LNG,SUP-BDC,2885.00,USD,16,2,43
+VMS-FIL-231,Heavy Fuel Oil Duplex Filter Element Grade-M106,All-Vessel-Classes,SUP-RVS,2928.00,USD,22,3,51
+VMS-ENG-232,Fuel Injection Valve Assembly Grade-M107,Suezmax-Eco,SUP-BDC,2971.00,USD,28,1,9
+VMS-PMP-233,Centrifugal Ballast Pump Impeller Grade-M108,Post-Panamax-DualFuel,SUP-RVS,164.00,USD,34,2,17
+VMS-VLV-234,High-Pressure Hydraulic Safety Valve Grade-M109,Capesize-LNG,SUP-BDC,207.00,USD,8,3,25
+VMS-ELE-235,Switchboard Circuit Breaker 630A Grade-M110,All-Vessel-Classes,SUP-RVS,250.00,USD,14,1,33
+VMS-AUX-236,Desalination RO Membrane Cartridge Grade-M111,Suezmax-Eco,SUP-BDC,293.00,USD,20,2,41
+VMS-FIL-237,Heavy Fuel Oil Duplex Filter Element Grade-M112,Post-Panamax-DualFuel,SUP-RVS,336.00,USD,26,3,49
+VMS-ENG-238,Fuel Injection Valve Assembly Grade-M113,Capesize-LNG,SUP-BDC,379.00,USD,32,1,7
+VMS-PMP-239,Centrifugal Ballast Pump Impeller Grade-M114,All-Vessel-Classes,SUP-RVS,422.00,USD,6,2,15
+VMS-VLV-240,High-Pressure Hydraulic Safety Valve Grade-M115,Suezmax-Eco,SUP-BDC,465.00,USD,12,3,23
+VMS-ELE-241,Switchboard Circuit Breaker 630A Grade-M116,Post-Panamax-DualFuel,SUP-RVS,508.00,USD,18,1,31
+VMS-AUX-242,Desalination RO Membrane Cartridge Grade-M117,Capesize-LNG,SUP-BDC,551.00,USD,24,2,39
+VMS-FIL-243,Heavy Fuel Oil Duplex Filter Element Grade-M118,All-Vessel-Classes,SUP-RVS,594.00,USD,30,3,47
+VMS-ENG-244,Fuel Injection Valve Assembly Grade-M119,Suezmax-Eco,SUP-BDC,637.00,USD,4,1,5
+VMS-PMP-245,Centrifugal Ballast Pump Impeller Grade-M120,Post-Panamax-DualFuel,SUP-RVS,680.00,USD,10,2,13
+VMS-VLV-246,High-Pressure Hydraulic Safety Valve Grade-M121,Capesize-LNG,SUP-BDC,723.00,USD,16,3,21
+VMS-ELE-247,Switchboard Circuit Breaker 630A Grade-M122,All-Vessel-Classes,SUP-RVS,766.00,USD,22,1,29
+VMS-AUX-248,Desalination RO Membrane Cartridge Grade-M123,Suezmax-Eco,SUP-BDC,809.00,USD,28,2,37
+VMS-FIL-249,Heavy Fuel Oil Duplex Filter Element Grade-M124,Post-Panamax-DualFuel,SUP-RVS,852.00,USD,34,3,45
+VMS-ENG-250,Fuel Injection Valve Assembly Grade-M100,Capesize-LNG,SUP-BDC,895.00,USD,8,1,3
