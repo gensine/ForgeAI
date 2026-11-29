@@ -5,20 +5,32 @@
 
 ---
 
+## 🌐 Live Deployments
+
+The NexusForgeX Studio is deployed and actively available across two live production environments:
+
+| Platform | Live Deployment Link | Purpose & Architecture |
+|---|---|---|
+| **⚡ Cloudflare Edge** | **[https://ccd-heading-approve-frame.trycloudflare.com](https://ccd-heading-approve-frame.trycloudflare.com)** | Direct high-speed edge tunnel connecting to local open-weight Llama 3 8B inference for real-time RAG and refusal testing. |
+| **🚀 Render Cloud** | **[https://forgeai.onrender.com](https://forgeai.onrender.com)** | 24/7 persistent cloud web service with automated CI/CD from GitHub, Docker packaging, and health monitoring. |
+
+---
+
 ## 📑 Table of Contents
-1. [Key Features](#-key-features)
-2. [System Architecture](#-system-architecture)
-3. [Prerequisites & Quickstart](#-prerequisites--quickstart)
-4. [How to Run](#-how-to-run)
+1. [Live Deployments](#-live-deployments)
+2. [Key Features](#-key-features)
+3. [System Architecture](#-system-architecture)
+4. [Prerequisites & Quickstart](#-prerequisites--quickstart)
+5. [How to Run](#-how-to-run)
    - [A. Web UI Studio (Recommended)](#a-web-ui-studio-recommended)
    - [B. Automated Autonomous Builder (CLI)](#b-automated-autonomous-builder-cli)
    - [C. Interactive Terminal Chat Runner](#c-interactive-terminal-chat-runner)
    - [D. Regression Evaluation CLI](#d-regression-evaluation-cli)
-5. [How to Test & Verify Every Feature](#-how-to-test--verify-every-feature)
-6. [The "Distrust List" — Defenses Against Open LLM Failure Modes](#-the-distrust-list--defenses-against-open-llm-failure-modes)
-7. [Enterprise Demonstrations Committed](#-enterprise-demonstrations-committed)
-8. [Engineering Log & Technical Decisions](#-engineering-log--technical-decisions)
-9. [Project Directory Structure](#-project-directory-structure)
+6. [How to Test & Verify Every Feature](#-how-to-test--verify-every-feature)
+7. [The "Distrust List" — Defenses Against Open LLM Failure Modes](#-the-distrust-list--defenses-against-open-llm-failure-modes)
+8. [Enterprise Demonstrations Committed](#-enterprise-demonstrations-committed)
+9. [Engineering Log & Technical Decisions](#-engineering-log--technical-decisions)
+10. [Project Directory Structure](#-project-directory-structure)
 
 ---
 
