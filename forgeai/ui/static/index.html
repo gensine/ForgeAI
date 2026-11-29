@@ -688,7 +688,7 @@
       chatBox.scrollTop = chatBox.scrollHeight;
 
       // Add thinking placeholder
-      const thinkingId = 'thinking-' + Date.now();
+      const thinkingId = 'thinking-' + Date.now() + '-' + Math.random().toString(36).slice(2, 7);
       const thinkingMsg = document.createElement('div');
       thinkingMsg.id = thinkingId;
       thinkingMsg.className = "flex items-start space-x-3";
@@ -701,6 +701,22 @@
       `;
       chatBox.appendChild(thinkingMsg);
       chatBox.scrollTop = chatBox.scrollHeight;
+      chatHistories[demoId] = chatBox.innerHTML;
+
+      function applyReplyToAgent(targetDemoId, placeholderId, replyNode) {
+        if (activeChatDemoId === targetDemoId) {
+          document.getElementById(placeholderId)?.remove();
+          if (replyNode) chatBox.appendChild(replyNode);
+          chatBox.scrollTop = chatBox.scrollHeight;
+          chatHistories[targetDemoId] = chatBox.innerHTML;
+        } else if (chatHistories[targetDemoId]) {
+          const temp = document.createElement('div');
+          temp.innerHTML = chatHistories[targetDemoId];
+          temp.querySelector('#' + placeholderId)?.remove();
+          if (replyNode) temp.appendChild(replyNode);
+          chatHistories[targetDemoId] = temp.innerHTML;
+        }
+      }
 
       try {
         const resp = await fetch('/api/chat', {
@@ -710,10 +726,7 @@
         });
         const data = await resp.json();
 
-        // Remove placeholder
-        document.getElementById(thinkingId)?.remove();
-
-        // Append Assistant response
+        // Build Assistant response
         const botMsg = document.createElement('div');
         botMsg.className = "flex items-start space-x-3";
 
@@ -733,10 +746,9 @@
             ${sourcesPill}
           </div>
         `;
-        chatBox.appendChild(botMsg);
-        chatBox.scrollTop = chatBox.scrollHeight;
+        applyReplyToAgent(demoId, thinkingId, botMsg);
       } catch (err) {
-        document.getElementById(thinkingId)?.remove();
+        applyReplyToAgent(demoId, thinkingId, null);
         alert('Chat error: ' + err.message);
       }
     }
