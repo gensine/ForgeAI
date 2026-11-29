@@ -120,6 +120,7 @@ RETRIEVED CONTEXT:
 {tool_results_text}
 
 OUTPUT CONTRACT:
+Include all exact numbers, dates, prices, part codes, and policy rules from the context, or refuse cleanly if unsupported.
 You must respond with ONLY valid JSON:
 {{
   "answer": "Clear factual answer or formal refusal statement",
@@ -148,7 +149,7 @@ You must respond with ONLY valid JSON:
             model=run_model,
             messages=messages,
             temperature=0.1,
-            options={"num_predict": 250, "num_ctx": 2048}
+            options={"num_predict": 450, "num_ctx": 4096}
         )
         
         try:
