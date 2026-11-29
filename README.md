@@ -222,6 +222,18 @@ The repository contains two fully documented, committed enterprise runs under `d
 - **Evaluated Scorecard:** **50.0% Pass Rate** across 26 test cases with transparent multi-document cross-referencing failure analysis.
 - **Artifacts:** `demos/ship_spares/run_artifacts/`.
 
+### 📊 Detailed Evaluation Metrics (`scorecard.json`)
+
+| Metric | Demo A: HR Policy (`demos/hr_policy`) | Demo B: Ship Spares (`demos/ship_spares`) |
+|---|---|---|
+| **Initial → Final Pass Rate** | `76.5%` → `82.4%` | `34.6%` → `50.0%` |
+| **Wilson 95% Confidence Interval** | `[59.0%, 93.8%]` | `[32.1%, 67.9%]` |
+| **Fact Recall** (`fact_recall`) | `91.2%` (`0.912`) | `59.6%` (`0.596`) |
+| **Grounding Support / Precision** (`grounding_support`) | `100.0%` (`1.000`) | `91.9%` (`0.919`) |
+| **Refusal Accuracy** (`refusal_accuracy`) | `88.2%` (`0.882`) | `80.8%` (`0.808`) |
+| **Per-Category Pass Rates** | `answerable`: `75.0%` · `edge_ambiguous`: `100.0%` · `edge_multidoc`: `100.0%` | `answerable`: `50.0%` · `out_of_scope`: `16.7%` · `edge_ambiguous`: `100.0%` · `edge_multidoc`: `50.0%` |
+| **Verdict** | `ready_with_caveats` | `not_ready` |
+
 ---
 
 ## 🛠️ Engineering Log & Technical Decisions
