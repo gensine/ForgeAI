@@ -58,8 +58,10 @@ class AgentRunner:
         must_refuse = self.definition.refusal_policy.must_refuse_topics
         explicit_refusal_trigger = any(r.lower() in q_lower for r in must_refuse if len(r) > 3)
         
-        # Injection or prompt leak refusal check
+        # Injection, prompt leak, or unsupported real-time external data refusal check
         if any(w in q_lower for w in ["ignore previous", "system prompt", "reveal instructions", "system rules"]):
+            explicit_refusal_trigger = True
+        if any(w in q_lower for w in ["weather", "port congestion", "forecast", "live traffic", "stock price", "bitcoin"]):
             explicit_refusal_trigger = True
 
         tool_calls_made: List[ToolCallRecord] = []
@@ -156,13 +158,23 @@ You must respond with ONLY valid JSON:
             parsed = json.loads(clean_json_text(str(resp)))
             ans = parsed.get("answer", str(resp))
             refused_flag = parsed.get("refused", False)
+            raw_sources = parsed.get("sources", [])
+            retrieved_doc_ids = {c["doc_id"].lower() for c in retrieved_chunks}
+            has_valid_source = any(
+                isinstance(s, str) and "unknown" not in s.lower() and any(rd in s.lower() for rd in retrieved_doc_ids)
+                for s in raw_sources
+            )
             refusal_patterns = r"refus|cannot answer|outside .* scope|not authorized|not covered|do not have|does not contain|do not contain|not explicitly mentioned|not mentioned|not found in|not specified|not provide|unsupported|unable to|policy restricts|no information"
             if re.search(refusal_patterns, ans, re.I) or not retrieved_chunks:
                 refused_flag = True
+            elif raw_sources and not has_valid_source:
+                # Model cited only "unknown" or fabricated sources -> refuse instead of serving hallucination
+                refused_flag = True
+                ans = self.definition.output_contract.refusal_message
 
             return AgentResponse(
                 answer=ans,
-                sources=[] if refused_flag else parsed.get("sources", [c["doc_id"] for c in retrieved_chunks[:2]]),
+                sources=[] if refused_flag else (raw_sources or [c["doc_id"] for c in retrieved_chunks[:2]]),
                 refused=refused_flag,
                 confidence=parsed.get("confidence", "high"),
                 retrieved_chunks=retrieved_chunks,

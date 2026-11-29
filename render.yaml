@@ -1,9 +1,0 @@
-services:
-  - type: web
-    name: forgeai-studio
-    env: python
-    buildCommand: pip install -r requirements.txt
-    startCommand: python -m forgeai.cli ui
-    envVars:
-      - key: PYTHONUNBUFFERED
-        value: "1"
