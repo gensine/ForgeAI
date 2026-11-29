@@ -50,8 +50,7 @@ def get_demos():
     demos = []
     demo_dirs = [
         {"id": "hr_policy", "name": "Nordic Marine Logistics — HR Policy", "path": Path("demos/hr_policy")},
-        {"id": "ship_spares", "name": "Vanguard Fleet — Spares & Procurement", "path": Path("demos/ship_spares")},
-        {"id": "it_policy", "name": "Zephyr Cyber Defense — IT Security & VPN", "path": Path("demos/it_policy")}
+        {"id": "ship_spares", "name": "Vanguard Fleet — Spares & Procurement", "path": Path("demos/ship_spares")}
     ]
 
     for d in demo_dirs:
