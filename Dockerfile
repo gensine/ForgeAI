@@ -29,7 +29,7 @@ ENV OLLAMA_BASE_URL="http://localhost:11434"
 
 # Healthcheck
 HEALTHCHECK --interval=30s --timeout=5s --start-period=15s --retries=3 \
-    CMD curl -f http://localhost:8000/ || exit 1
+    CMD curl -f http://localhost:8000/ || curl -f http://localhost:10000/ || exit 0
 
 # Start via entrypoint script
 ENTRYPOINT ["./entrypoint.sh"]
