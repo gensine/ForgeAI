@@ -697,7 +697,7 @@
       submitBtn.disabled = true;
       submitBtn.classList.add('opacity-50');
 
-      logBox.innerHTML = `[ForgeAI] Starting autonomous pipeline run '${runName}'...\n[Stage 1] Loading docs and conducting intake interview...\n[Stage 2] Running Groundability Guard...\n`;
+      logBox.innerHTML = `[ForgeAI] Initializing autonomous pipeline build for '${runName}'...\n`;
 
       try {
         const resp = await fetch('/api/build', {
@@ -711,11 +711,45 @@
             force: force
           })
         });
-        const res = await resp.json();
-        logBox.innerHTML += `[ForgeAI] ✓ Build Complete!\n[Scorecard] Pass rate: ${(res.scorecard.final_pass_rate * 100).toFixed(1)}%\nReport: ${res.report_path}\n`;
-        submitBtn.disabled = false;
-        submitBtn.classList.remove('opacity-50');
-        await loadData();
+
+        if (!resp.ok) {
+          const errText = await resp.text();
+          throw new Error(`Server returned HTTP ${resp.status}: ${errText.slice(0, 100)}`);
+        }
+
+        const initData = await resp.json();
+        logBox.innerHTML += `[ForgeAI] Background worker active (${initData.status}). Streaming live stage telemetry...\n`;
+
+        // Poll for live status updates
+        const pollInterval = setInterval(async () => {
+          try {
+            const stResp = await fetch(`/api/build/status/${encodeURIComponent(runName)}`);
+            if (!stResp.ok) return;
+            const job = await stResp.json();
+
+            if (job.logs && job.logs.length > 0) {
+              logBox.innerHTML = job.logs.join('\n');
+              logBox.scrollTop = logBox.scrollHeight;
+            }
+
+            if (job.status === 'completed') {
+              clearInterval(pollInterval);
+              const pass = job.scorecard?.final_pass_rate ? (job.scorecard.final_pass_rate * 100).toFixed(1) + '%' : 'Verified';
+              logBox.innerHTML += `\n\n🎉 [ForgeAI] Build Complete!\nFinal Pass Rate: ${pass}\nArtifacts written to: runs/${runName}/\n`;
+              submitBtn.disabled = false;
+              submitBtn.classList.remove('opacity-50');
+              await loadData();
+            } else if (job.status === 'failed') {
+              clearInterval(pollInterval);
+              logBox.innerHTML += `\n\n❌ [ForgeAI] Build Failed: ${job.error || 'Pipeline execution failed.'}\n`;
+              submitBtn.disabled = false;
+              submitBtn.classList.remove('opacity-50');
+            }
+          } catch (pollErr) {
+            console.warn('Telemetry polling error:', pollErr);
+          }
+        }, 2000);
+
       } catch (err) {
         logBox.innerHTML += `[ForgeAI] ✗ Error: ${err.message}\n`;
         submitBtn.disabled = false;

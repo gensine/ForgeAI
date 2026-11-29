@@ -34,7 +34,8 @@ class ForgeAIPipeline:
         force: bool = False,
         model: str = "llama3:latest",
         max_iterations: int = 3,
-        target_score: float = 0.90
+        target_score: float = 0.90,
+        status_callback: Optional[Any] = None
     ):
         self.brief_path = Path(brief_path)
         self.docs_dir = Path(docs_dir)
@@ -44,6 +45,7 @@ class ForgeAIPipeline:
         self.model = model
         self.max_iterations = max_iterations
         self.target_score = target_score
+        self.status_callback = status_callback
         
         # Setup run directories matching build plan
         self.dirs = {
@@ -63,30 +65,38 @@ class ForgeAIPipeline:
 
     def run(self) -> Dict[str, Any]:
         """Execute full pipeline end-to-end."""
-        print(f"🚀 [ForgeAI] Initializing Autonomous Build Pipeline...")
-        print(f"   Brief: {self.brief_path}")
-        print(f"   Docs:  {self.docs_dir}")
-        print(f"   Mode:  {self.mode}")
+        def emit(msg: str):
+            print(msg)
+            if self.status_callback:
+                try:
+                    self.status_callback(msg)
+                except Exception:
+                    pass
+
+        emit(f"🚀 [ForgeAI] Initializing Autonomous Build Pipeline...")
+        emit(f"   Brief: {self.brief_path}")
+        emit(f"   Docs:  {self.docs_dir}")
+        emit(f"   Mode:  {self.mode}")
 
         brief_text = self.brief_path.read_text(encoding="utf-8").strip()
         (self.dirs["input"] / "brief.txt").write_text(brief_text, encoding="utf-8")
 
         # 1. Ingest Documents
-        print(f"\n📂 [Stage 0] Loading documents...")
+        emit(f"\n📂 [Stage 0] Loading documents...")
         docs = load_directory(self.docs_dir)
         manifest = [{"filename": d.filename, "type": d.doc_type, "summary": d.summary} for d in docs]
         (self.dirs["input"] / "docs_manifest.json").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
-        print(f"   Loaded {len(docs)} document(s): {', '.join([d.filename for d in docs])}")
+        emit(f"   Loaded {len(docs)} document(s): {', '.join([d.filename for d in docs])}")
 
         # 2. Stage 1: Intake Interviewer
-        print(f"\n📋 [Stage 1] Running Intake Interviewer (≤5 clarifying questions)...")
+        emit(f"\n📋 [Stage 1] Running Intake Interviewer (≤5 clarifying questions)...")
         requirements = run_intake(brief=brief_text, docs=docs, mode=self.mode, model=self.model)
         (self.dirs["intake"] / "requirements.json").write_text(requirements.model_dump_json(indent=2), encoding="utf-8")
         (self.dirs["intake"] / "requirements.md").write_text(render_requirements_markdown(requirements), encoding="utf-8")
         (self.dirs["intake"] / "questions.json").write_text(
             json.dumps([c.model_dump() for c in requirements.clarifications], indent=2), encoding="utf-8"
         )
-        print(f"   Synthesized requirements for '{requirements.agent_name}' with {len(requirements.clarifications)} clarification(s).")
+        emit(f"   Synthesized requirements for '{requirements.agent_name}' with {len(requirements.clarifications)} clarification(s).")
 
         # 3. Build Initial Index
         chunks: List[Chunk] = []
@@ -96,7 +106,7 @@ class ForgeAIPipeline:
         index.build(chunks)
 
         # 4. Stage 2: Groundability Guard
-        print(f"\n🛡️ [Stage 2] Running Groundability Guard...")
+        emit(f"\n🛡️ [Stage 2] Running Groundability Guard...")
         requirements, groundability = run_groundability_guard(
             requirements=requirements,
             index=index,
@@ -104,28 +114,28 @@ class ForgeAIPipeline:
             model=self.model
         )
         (self.dirs["groundability"] / "groundability_report.json").write_text(groundability.model_dump_json(indent=2), encoding="utf-8")
-        print(f"   Groundability support rate: {groundability.overall_support_rate * 100:.1f}%")
+        emit(f"   Groundability support rate: {groundability.overall_support_rate * 100:.1f}%")
         if groundability.unsupported_topics:
-            print(f"   ⚠️  Flagged unsupported topics moved to refusal: {', '.join(groundability.unsupported_topics)}")
+            emit(f"   ⚠️  Flagged unsupported topics moved to refusal: {', '.join(groundability.unsupported_topics)}")
         if groundability.halt_triggered:
             raise RuntimeError(f"Build halted by Groundability Guard: {groundability.halt_reason}")
 
         # 5. Stage 3: Agent Generator
-        print(f"\n🤖 [Stage 3] Generating declarative Agent Definition (v0)...")
+        emit(f"\n🤖 [Stage 3] Generating declarative Agent Definition (v0)...")
         agent_def = run_generator(requirements=requirements, docs=docs, model=self.model)
         (self.dirs["agent"] / "agent_definition.v0.json").write_text(agent_def.model_dump_json(indent=2), encoding="utf-8")
         tools_list = [t.name for t in agent_def.tools] or ["None"]
-        print(f"   Agent v0 generated. Tools attached: {', '.join(tools_list)}")
+        emit(f"   Agent v0 generated. Tools attached: {', '.join(tools_list)}")
 
         # 6. Stage 4: Eval Generator
-        print(f"\n🧪 [Stage 4] Generating test evaluation suite (≥20 cases across 4 categories)...")
+        emit(f"\n🧪 [Stage 4] Generating test evaluation suite (≥20 cases across 4 categories)...")
         eval_set = run_eval_generator(requirements=requirements, chunks=chunks, index=index, model=self.model)
         (self.dirs["evals"] / "eval_set.json").write_text(eval_set.model_dump_json(indent=2), encoding="utf-8")
         (self.dirs["evals"] / "generation_log.json").write_text(json.dumps(eval_set.generation_log, indent=2), encoding="utf-8")
-        print(f"   Generated {eval_set.total_cases} test cases: {eval_set.categories_breakdown}")
+        emit(f"   Generated {eval_set.total_cases} test cases: {eval_set.categories_breakdown}")
 
         # 7. Stages 5 & 6: Iteration 0 Evaluation and Critic-Optimizer Loop
-        print(f"\n⚖️ [Stage 5 & 6] Executing Critic–Optimizer Evaluation Loop (Max {self.max_iterations} iterations)...")
+        emit(f"\n⚖️ [Stage 5 & 6] Executing Critic–Optimizer Evaluation Loop (Max {self.max_iterations} iterations)...")
         iteration_logs: List[IterationLog] = []
         best_agent_def = agent_def
         best_score = 0.0
@@ -242,7 +252,7 @@ class ForgeAIPipeline:
             current_def = patched_def
 
         # 8. Stage 7: Final Reporting & Artifacts
-        print(f"\n📊 [Stage 7] Generating Honest Quality Report & Scorecard...")
+        emit(f"\n📊 [Stage 7] Generating Honest Quality Report & Scorecard...")
         (self.dirs["final"] / "agent_definition.final.json").write_text(
             best_agent_def.model_dump_json(indent=2), encoding="utf-8"
         )
@@ -257,9 +267,9 @@ class ForgeAIPipeline:
         )
         (self.dirs["final"] / "scorecard.json").write_text(scorecard.model_dump_json(indent=2), encoding="utf-8")
         (self.dirs["final"] / "report.md").write_text(report_md, encoding="utf-8")
-        print(f"   Final pass rate: {scorecard.final_pass_rate * 100:.1f}%")
-        print(f"   Report written to: {self.dirs['final'] / 'report.md'}")
-        print(f"✨ [ForgeAI] Build Complete!")
+        emit(f"   Final pass rate: {scorecard.final_pass_rate * 100:.1f}%")
+        emit(f"   Report written to: {self.dirs['final'] / 'report.md'}")
+        emit(f"✨ [ForgeAI] Build Complete!")
 
         return {
             "agent_definition": best_agent_def,

@@ -1,6 +1,7 @@
 """FastAPI backend server for ForgeAI UI."""
 
 import json
+import threading
 from pathlib import Path
 from typing import List, Dict, Any, Optional
 from fastapi import FastAPI, HTTPException
@@ -156,27 +157,75 @@ def chat_with_agent(req: ChatRequest):
     return response.model_dump()
 
 
+BUILD_JOBS: Dict[str, Dict[str, Any]] = {}
+
+
+def _run_pipeline_worker(req: BuildRequest):
+    run_name = req.run_name
+    BUILD_JOBS[run_name] = {
+        "status": "running",
+        "logs": [f"[ForgeAI] Autonomous build worker started for '{run_name}'..."],
+        "error": None,
+        "scorecard": None,
+        "report_path": None
+    }
+
+    def log_cb(msg: str):
+        if run_name in BUILD_JOBS:
+            BUILD_JOBS[run_name]["logs"].append(msg.strip())
+
+    try:
+        out_dir = Path("runs") / req.run_name
+        brief_file = out_dir / "brief.txt"
+        out_dir.mkdir(parents=True, exist_ok=True)
+        brief_file.write_text(req.brief, encoding="utf-8")
+
+        pipeline = ForgeAIPipeline(
+            brief_path=brief_file,
+            docs_dir=Path(req.docs_folder),
+            output_dir=out_dir,
+            mode="auto" if req.auto else "interactive",
+            force=req.force,
+            status_callback=log_cb
+        )
+        result = pipeline.run()
+        BUILD_JOBS[run_name]["status"] = "completed"
+        BUILD_JOBS[run_name]["scorecard"] = result["scorecard"].model_dump()
+        BUILD_JOBS[run_name]["report_path"] = str(result["report_path"])
+        log_cb("[ForgeAI] ✓ Autonomous build finished successfully!")
+    except Exception as e:
+        BUILD_JOBS[run_name]["status"] = "failed"
+        BUILD_JOBS[run_name]["error"] = str(e)
+        log_cb(f"[ForgeAI] ✗ Pipeline Error: {str(e)}")
+
+
 @app.post("/api/build")
 def trigger_build(req: BuildRequest):
-    """Trigger a new autonomous build."""
-    out_dir = Path("runs") / req.run_name
-    brief_file = out_dir / "brief.txt"
-    out_dir.mkdir(parents=True, exist_ok=True)
-    brief_file.write_text(req.brief, encoding="utf-8")
+    """Trigger a new autonomous build asynchronously in background."""
+    run_name = req.run_name
+    if run_name in BUILD_JOBS and BUILD_JOBS[run_name].get("status") == "running":
+        return JSONResponse({"status": "running", "message": "Build already in progress", "run_name": run_name})
 
-    pipeline = ForgeAIPipeline(
-        brief_path=brief_file,
-        docs_dir=Path(req.docs_folder),
-        output_dir=out_dir,
-        mode="auto" if req.auto else "interactive",
-        force=req.force
-    )
-    result = pipeline.run()
-    return {
-        "status": "completed",
-        "scorecard": result["scorecard"].model_dump(),
-        "report_path": str(result["report_path"])
-    }
+    worker = threading.Thread(target=_run_pipeline_worker, args=(req,), daemon=True)
+    worker.start()
+    return {"status": "started", "message": "Autonomous build started", "run_name": run_name}
+
+
+@app.get("/api/build/status/{run_name}")
+def get_build_status(run_name: str):
+    """Get live telemetry and status of an ongoing or completed build."""
+    job = BUILD_JOBS.get(run_name)
+    if not job:
+        final_sc = Path("runs") / run_name / "06_final" / "scorecard.json"
+        if final_sc.exists():
+            return {
+                "status": "completed",
+                "logs": ["[ForgeAI] Run artifacts located on disk."],
+                "scorecard": json.loads(final_sc.read_text(encoding="utf-8")),
+                "error": None
+            }
+        return {"status": "not_found", "logs": [], "error": f"Run '{run_name}' not found."}
+    return job
 
 
 def start_server(port: int = 8000):
