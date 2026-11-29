@@ -1,3 +1,13 @@
+---
+title: NexusForge AI Studio
+emoji: ⚡
+colorFrom: indigo
+colorTo: purple
+sdk: docker
+app_port: 8000
+pinned: false
+---
+
 # ForgeAI — Autonomous Meta-Agent Architecture
 
 > **An autonomous agent foundry for local open-weight LLMs (`llama3:latest`)**  
