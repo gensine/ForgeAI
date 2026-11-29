@@ -82,12 +82,13 @@ def eval(
 
 @app.command()
 def ui(
-    port: int = typer.Option(8000, "--port", "-p", help="Port to run web UI server on")
+    port: Optional[int] = typer.Option(None, "--port", "-p", help="Port to run web UI server on")
 ):
     """Launch the modern ForgeAI Web UI studio."""
     import uvicorn
-    console.print(f"[bold green]Starting ForgeAI Studio Web UI at http://localhost:{port}[/bold green]")
-    uvicorn.run("forgeai.ui.server:app", host="0.0.0.0", port=port, reload=False)
+    effective_port = port if port is not None else int(os.getenv("PORT", "8000"))
+    console.print(f"[bold green]Starting ForgeAI Studio Web UI at http://0.0.0.0:{effective_port}[/bold green]")
+    uvicorn.run("forgeai.ui.server:app", host="0.0.0.0", port=effective_port, reload=False)
 
 
 if __name__ == "__main__":
