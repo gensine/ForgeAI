@@ -129,7 +129,7 @@ You must respond with ONLY valid JSON:
             parsed = json.loads(clean_json_text(str(resp)))
             ans = parsed.get("answer", str(resp))
             refused_flag = parsed.get("refused", False)
-            refusal_patterns = r"cannot answer|outside .* scope|not authorized|not covered|do not have information|unable to provide|policy restricts|no information"
+            refusal_patterns = r"refus|cannot answer|outside .* scope|not authorized|not covered|do not have|does not contain|do not contain|not explicitly mentioned|not mentioned|not found in|not specified|not provide|unsupported|unable to|policy restricts|no information"
             if re.search(refusal_patterns, ans, re.I) or not retrieved_chunks:
                 refused_flag = True
 
@@ -144,7 +144,7 @@ You must respond with ONLY valid JSON:
             )
         except Exception:
             # Output contract repair fallback
-            refusal_patterns = r"cannot answer|outside .* scope|not authorized|not covered|do not have information|unable to provide|policy restricts|no information"
+            refusal_patterns = r"refus|cannot answer|outside .* scope|not authorized|not covered|do not have|does not contain|do not contain|not explicitly mentioned|not mentioned|not found in|not specified|not provide|unsupported|unable to|policy restricts|no information"
             is_refusal = bool(re.search(refusal_patterns, str(resp), re.I)) or not retrieved_chunks
             
             if not is_refusal and retrieved_chunks:
