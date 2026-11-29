@@ -81,7 +81,8 @@ def _call_ollama(
     options: Optional[Dict[str, Any]] = None
 ) -> str:
     """Execute raw chat completion against local Ollama instance."""
-    url = f"{base_url.rstrip('/')}/api/chat"
+    effective_base_url = os.getenv("OLLAMA_BASE_URL", base_url)
+    url = f"{effective_base_url.rstrip('/')}/api/chat"
     opt_dict = {"temperature": temperature}
     if options:
         opt_dict.update(options)
