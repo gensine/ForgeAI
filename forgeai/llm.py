@@ -77,16 +77,18 @@ def _call_ollama(
     messages: List[Dict[str, str]],
     temperature: float = 0.2,
     base_url: str = "http://localhost:11434",
-    timeout: float = 60.0
+    timeout: float = 60.0,
+    options: Optional[Dict[str, Any]] = None
 ) -> str:
     """Execute raw chat completion against local Ollama instance."""
     url = f"{base_url.rstrip('/')}/api/chat"
+    opt_dict = {"temperature": temperature}
+    if options:
+        opt_dict.update(options)
     payload = {
         "model": model,
         "messages": messages,
-        "options": {
-            "temperature": temperature
-        },
+        "options": opt_dict,
         "stream": False
     }
     with httpx.Client(timeout=timeout) as client:
@@ -102,7 +104,8 @@ def chat_completion(
     temperature: float = 0.2,
     schema_cls: Optional[Type[T]] = None,
     base_url: str = "http://localhost:11434",
-    retry_on_validation_failure: bool = True
+    retry_on_validation_failure: bool = True,
+    options: Optional[Dict[str, Any]] = None
 ) -> Any:
     """High-level chat completion with JSON parsing, Pydantic validation, and repair retry."""
     start_time = time.time()
@@ -121,7 +124,7 @@ def chat_completion(
 
     if not is_mock:
         try:
-            raw_content = _call_ollama(model=model, messages=messages, temperature=temperature, base_url=base_url)
+            raw_content = _call_ollama(model=model, messages=messages, temperature=temperature, base_url=base_url, options=options)
         except Exception as e:
             error_msg = f"Ollama call error: {str(e)}"
             # If Ollama is offline or model fails, we don't crash the pipeline, we record and fallback

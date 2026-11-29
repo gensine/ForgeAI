@@ -73,13 +73,34 @@ class AgentRunner:
             csv_docs = [d for d in self.docs if d.doc_type == "csv"]
             if csv_docs:
                 csv_runner = get_tool_runner("csv_lookup")
-                # Extract candidate lookup word from query
-                words = [w for w in re.findall(r"\w+", question) if len(w) > 3]
-                lookup_word = words[-1] if words else ""
-                t_res = csv_runner(rows=csv_docs[0].table_data, query=lookup_word, max_results=3)
+                # 1. Try finding alphanumeric code with hyphens (e.g. VMS-PMP-101, SUP-BDC)
+                code_matches = re.findall(r"[A-Za-z0-9]+(?:-[A-Za-z0-9]+)+", question)
+                lookup_word = ""
+                t_res = {"result": []}
+                for cm in code_matches:
+                    res_candidate = csv_runner(rows=csv_docs[0].table_data, query=cm, max_results=3)
+                    if res_candidate.get("result"):
+                        t_res = res_candidate
+                        lookup_word = cm
+                        break
+
+                # 2. If no code match, search key descriptive words (e.g. pump, valve, impeller)
+                if not t_res.get("result"):
+                    stop_words = {"what", "which", "where", "price", "unit", "supplier", "part", "parts", "find", "show", "cost", "give"}
+                    words = [w for w in re.findall(r"\w+", question) if len(w) > 3 and w.lower() not in stop_words]
+                    for w in words:
+                        res_candidate = csv_runner(rows=csv_docs[0].table_data, query=w, max_results=3)
+                        if res_candidate.get("result"):
+                            t_res = res_candidate
+                            lookup_word = w
+                            break
+                    if not lookup_word and words:
+                        lookup_word = words[-1]
+                        t_res = csv_runner(rows=csv_docs[0].table_data, query=lookup_word, max_results=3)
+
                 tool_calls_made.append(ToolCallRecord(tool="csv_lookup", args={"query": lookup_word}, result=t_res["result"]))
                 if t_res["result"]:
-                    tool_results_text += f"\n[CSV Lookup Results]:\n{json.dumps(t_res['result'], indent=2)}\n"
+                    tool_results_text += f"\n[CSV Lookup Results for '{lookup_word}']:\n{json.dumps(t_res['result'], indent=2)}\n"
 
         if "calculator" in available_tools:
             # Extract simple arithmetic expressions if present
@@ -123,7 +144,12 @@ You must respond with ONLY valid JSON:
                 raw_output='{"refused": true}'
             )
 
-        resp = chat_completion(model=run_model, messages=messages, temperature=0.1)
+        resp = chat_completion(
+            model=run_model,
+            messages=messages,
+            temperature=0.1,
+            options={"num_predict": 250, "num_ctx": 2048}
+        )
         
         try:
             parsed = json.loads(clean_json_text(str(resp)))
