@@ -1,6 +1,6 @@
-# ForgeAI — Demonstration Runs Summary (Requirement 9)
+# ForgeAI — Enterprise Demonstration Runs
 
-This folder contains the complete, committed artifacts for two deliberately different factory runs. Both runs were executed autonomously using ForgeAI over small local open models (`llama3:latest` via Ollama + `all-MiniLM-L6-v2` dense embeddings + `rank_bm25` lexical retrieval).
+This directory contains the complete, committed artifacts for two deliberately different enterprise runs. Both runs were executed autonomously using ForgeAI over small local open models (`llama3:latest` via Ollama + `all-MiniLM-L6-v2` dense embeddings + `rank_bm25` lexical retrieval).
 
 ---
 

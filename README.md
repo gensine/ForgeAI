@@ -1,7 +1,7 @@
 # ForgeAI — The Agent That Builds Agents
 
-> **OceanAI Jr. GenAI Engineer Assignment — Campus Recruitment**  
-> Autonomous system that takes a one-paragraph brief plus a folder of documents, and autonomously produces a working, tested agent — system prompt, retrieval configuration, tool selection, output contract, auto-generated eval set, and critic-optimizer improvement loop — backed by an honest verification scorecard.
+> **Autonomous Meta-Agent Architecture for Enterprise Open-Weight LLMs**  
+> An autonomous system that takes a one-paragraph brief plus a folder of documents, and autonomously produces a working, tested agent — system prompt, retrieval configuration, tool selection, output contract, auto-generated eval set, and critic-optimizer improvement loop — backed by an honest verification scorecard.
 
 ---
 
