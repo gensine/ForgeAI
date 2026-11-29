@@ -6,7 +6,8 @@
 <div align="center">
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-Cloudflare%20Tunnel-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://session-shorts-experience-roughly.trycloudflare.com/)
-[![Demo Video](https://img.shields.io/badge/Recorded%20Demo-Video-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1fBpOgM3UqhkVXODme2FVANKDUQFcJeRs/view?usp=sharing)
+[![Demo Video](https://img.shields.io/badge/Recorded%20Demo-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/4w_Ac7mfeqs)
+[![Drive Mirror](https://img.shields.io/badge/Video%20Mirror-Google%20Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1fBpOgM3UqhkVXODme2FVANKDUQFcJeRs/view?usp=sharing)
 [![GitHub](https://img.shields.io/badge/Source-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gensine/ForgeAI)
 
 </div>
@@ -18,7 +19,8 @@
 | Resource | Link | Details |
 |---|---|---|
 | 📦 **GitHub Repository** | [https://github.com/gensine/ForgeAI](https://github.com/gensine/ForgeAI) | Full source code, tests, and committed enterprise runs |
-| 🎥 **Recorded Demo Video** | [Watch on Google Drive](https://drive.google.com/file/d/1fBpOgM3UqhkVXODme2FVANKDUQFcJeRs/view?usp=sharing) | Live end-to-end walkthrough of all features |
+| 🎥 **Recorded Demo Video (YouTube)** | [https://youtu.be/4w_Ac7mfeqs](https://youtu.be/4w_Ac7mfeqs) | Live end-to-end walkthrough of all features |
+| 💾 **Demo Video Mirror (Google Drive)** | [https://drive.google.com/file/d/1fBpOgM3UqhkVXODme2FVANKDUQFcJeRs/view?usp=sharing](https://drive.google.com/file/d/1fBpOgM3UqhkVXODme2FVANKDUQFcJeRs/view?usp=sharing) | Downloadable MP4 backup copy |
 | 🟠 **Hosted App (Cloudflare Tunnel)** | [https://session-shorts-experience-roughly.trycloudflare.com/](https://session-shorts-experience-roughly.trycloudflare.com/) | Full stack — Agents Hub, Evals & Critic, Live Chat Runner & Factory Studio (local Ollama `llama3:latest`) |
 
 > [!NOTE]
